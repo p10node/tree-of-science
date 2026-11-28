@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { formatYear, type Graph, type Trace } from '../lib/graph';
-import type { Hover, MapController } from '../map/controller';
+import { LENS_BELOW, type Hover, type MapController } from '../map/controller';
 import { NAME_MAX } from '../map/render';
 import { FONT_SCALE, INK, KIND_STYLE, LANE_FILL, LINK_STYLE, PAPER } from '../theme';
 import { LinkSample } from './Glyphs';
@@ -25,6 +25,11 @@ export function ZoomBar({ controller }: { controller: MapController }) {
       <button type="button" className="zoom-fit" onClick={() => controller.fit()}>
         Whole map
       </button>
+      {percent < LENS_BELOW * 100 && (
+        <span className="zoom-hint">
+          Hold <kbd>Alt</kbd> to magnify
+        </span>
+      )}
     </div>
   );
 }

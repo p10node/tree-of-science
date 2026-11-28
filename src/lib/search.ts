@@ -1,6 +1,7 @@
 import type { Graph } from './graph';
 
-const fold = (s: string) =>
+/** Lower case, accents removed: how text is compared in the search field and the index filter. */
+export const fold = (s: string) =>
   s
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')

@@ -58,12 +58,14 @@ export interface Trace {
   nodes: Map<number, number>;
   edges: Map<number, number>;
   maxDepth: number;
-  /** Selected node, or -1 when a link is selected. */
+  /** Selected node, or -1 when a link or a category is selected. */
   focus: number;
+  /** Many cards lit at once (a category): no ring around each of them. */
+  quiet?: boolean;
 }
 
 export function buildTrace(graph: Graph, sel: Selection, mode: TraceMode, hidden: ReadonlySet<LinkType>): Trace | null {
-  if (!sel) return null;
+  if (!sel || sel.type === 'group') return null; // a category is lit by buildGroupTrace
   const { scene, ea, eb, incoming, outgoing } = graph;
   const nodes = new Map<number, number>();
   const edges = new Map<number, number>();
@@ -114,6 +116,17 @@ export function buildTrace(graph: Graph, sel: Selection, mode: TraceMode, hidden
   return { nodes, edges, maxDepth, focus };
 }
 
+/** Lights every card of a category, and the links that run between two of its cards. */
+export function buildGroupTrace(graph: Graph, members: number[], hidden: ReadonlySet<LinkType>): Trace {
+  const nodes = new Map<number, number>();
+  for (const i of members) nodes.set(i, 0);
+  const edges = new Map<number, number>();
+  graph.scene.edges.forEach((e, i) => {
+    if (!hidden.has(e.type) && nodes.has(graph.ea[i]) && nodes.has(graph.eb[i])) edges.set(i, 0);
+  });
+  return { nodes, edges, maxDepth: 0, focus: -1, quiet: true };
+}
+
 export interface Relations {
   builtOn: number[];
   ledTo: number[];
@@ -155,17 +168,19 @@ export function formatYear(year: number): string {
   return year < 0 ? `${-year} BC` : String(year);
 }
 
-/** Selection ⇄ the part of the URL after #, so a card or a link can be shared. */
+/** Selection ⇄ the part of the URL after #, so a card, a link or a category can be shared. */
 export function selectionToHash(graph: Graph, sel: Selection): string {
   if (!sel) return '';
   if (sel.type === 'node') return `#${sel.id}`;
+  if (sel.type === 'group') return `#/${sel.id}`;
   const e = graph.scene.edges[sel.index];
   return e ? `#${e.a}~${e.b}` : '';
 }
 
+/** Reads a card (#id) or a link (#source~target). Addresses that start with #/ are pages: see lib/route.ts. */
 export function hashToSelection(graph: Graph, hash: string): Selection {
   const raw = decodeURIComponent(hash.replace(/^#/, ''));
-  if (!raw) return null;
+  if (!raw || raw.startsWith('/')) return null;
   if (raw.includes('~')) {
     const [a, b] = raw.split('~');
     const index = graph.scene.edges.findIndex((e) => (e.a === a && e.b === b) || (e.a === b && e.b === a));

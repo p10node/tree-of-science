@@ -75,6 +75,11 @@ ul {
   list-style: none;
 }
 
+/* A page that is not shown takes no room, whatever display its class sets. */
+[hidden] {
+  display: none !important;
+}
+
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -207,25 +212,40 @@ ul {
   color: var(--ink-3);
 }
 
+.bar-nav,
 .bar-actions {
   display: flex;
   gap: 4px;
+}
+
+.bar-actions {
   margin-left: auto;
 }
 
 .bar-btn {
+  display: inline-flex;
+  align-items: center;
   height: 34px;
   padding: 0 12px;
   border: 1px solid transparent;
   border-radius: 7px;
   background: none;
+  color: var(--ink);
   font-weight: 500;
+  text-decoration: none;
 }
 
 .bar-btn:hover,
 .bar-btn[aria-expanded='true'] {
   background: var(--paper);
   border-color: var(--line);
+}
+
+/* The page you are on: an ink rule under its name, like a tab. */
+.bar-btn[aria-current='page'] {
+  border-radius: 0;
+  box-shadow: inset 0 -2px 0 var(--ink);
+  font-weight: 600;
 }
 
 .stage {
@@ -373,6 +393,17 @@ ul {
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 12px;
+}
+
+.intro .intro-more {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-2);
+  font-size: 14px;
+}
+
+.intro-more a {
+  color: var(--accent);
 }
 
 /* ───────── key ───────── */
@@ -668,6 +699,25 @@ ul {
   font: italic 600 22px/1.2 var(--serif);
 }
 
+.group-title {
+  font: italic 600 25px/1.15 var(--serif);
+  letter-spacing: -0.005em;
+}
+
+/* An inline variant of the segmented control, sized by its labels. */
+.seg-inline {
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-template-columns: none;
+  grid-auto-columns: auto;
+  margin-top: 0;
+}
+
+.seg-inline button {
+  padding: 6px 12px;
+  white-space: nowrap;
+}
+
 .link-ends {
   display: grid;
   gap: 2px;
@@ -751,6 +801,34 @@ ul {
   border-left: 1px solid var(--line);
   font-size: 14px;
   font-weight: 500;
+}
+
+.zoom-hint {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 100%;
+  padding: 0 12px;
+  border-left: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.zoom-hint kbd {
+  padding: 0 5px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--header);
+  font: 500 11px/17px var(--mono);
+  color: var(--ink);
+}
+
+/* The magnifier needs a pointer that can hover and a keyboard. */
+@media (hover: none), (pointer: coarse), (max-width: 760px) {
+  .zoom-hint {
+    display: none;
+  }
 }
 
 .minimap {
@@ -907,6 +985,285 @@ ul {
   color: var(--accent);
 }
 
+/* ───────── index ─────────
+   The back of the atlas: a table of contents with dotted leaders, then one list per category. */
+
+.ix {
+  min-height: 0;
+  overflow: auto;
+  background: var(--paper);
+  overscroll-behavior: contain;
+}
+
+.ix-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 36px 28px 56px;
+}
+
+.ix a {
+  color: var(--ink);
+}
+
+.ix-eyebrow,
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font: 600 11.5px/1.3 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.crumbs a {
+  color: var(--ink-2);
+}
+
+.ix h1 {
+  margin-top: 10px;
+  font: italic 600 46px/1.04 var(--serif);
+  letter-spacing: -0.015em;
+  outline: none;
+}
+
+.ix-note {
+  max-width: 64ch;
+  margin-top: 12px;
+  font-size: 17px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.ix-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.toc {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.15fr) minmax(0, 1.15fr);
+  gap: 36px 44px;
+  margin-top: 36px;
+  align-items: start;
+}
+
+.toc h2 {
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--ink);
+  font: 600 11.5px/1 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.toc-fields > ul {
+  columns: 2;
+  column-gap: 36px;
+}
+
+.toc-fields > ul > li {
+  break-inside: avoid;
+  padding-bottom: 8px;
+}
+
+.toc-line {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 7px 0 3px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.toc-line .glyph {
+  align-self: center;
+}
+
+.toc-line:hover .toc-name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.toc-dots {
+  flex: 1;
+  min-width: 14px;
+  border-bottom: 1px dotted var(--ink-3);
+  transform: translateY(-4px);
+}
+
+.toc-subs {
+  padding-left: 16px;
+}
+
+.toc-subs .toc-line {
+  padding: 2px 0;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--ink-2);
+}
+
+.ix-tools {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-top: 24px;
+  padding: 10px 0;
+  background: var(--paper);
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.ix-filter {
+  flex: 0 1 230px;
+  min-width: 140px;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.ix-filter::placeholder {
+  color: var(--ink-3);
+  opacity: 1;
+}
+
+.ix-filter:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px rgb(37 70 210 / 0.2);
+}
+
+.ix-show {
+  margin-left: auto;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.ix a.ix-show {
+  color: var(--surface);
+}
+
+.ix-empty {
+  margin-top: 24px;
+  font-size: 17px;
+}
+
+.shelf {
+  margin-top: 26px;
+}
+
+.shelf h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  font: italic 600 22px/1.2 var(--serif);
+}
+
+.shelf h2 a {
+  text-decoration: none;
+}
+
+.shelf h2 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.shelf ul {
+  columns: 2;
+  column-gap: 36px;
+  margin-top: 6px;
+}
+
+.shelf li {
+  break-inside: avoid;
+}
+
+.ix-row {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 10px;
+  min-height: 40px;
+  padding: 4px 8px 4px 4px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.ix-row:hover {
+  background: var(--surface);
+}
+
+.ix-row img {
+  width: 26px;
+  height: 32px;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--header);
+}
+
+.ix-row .glyph {
+  justify-self: center;
+}
+
+.ix-text {
+  display: grid;
+  min-width: 0;
+}
+
+.ix-title {
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.ix-sub {
+  overflow: hidden;
+  font-size: 13.5px;
+  line-height: 1.3;
+  color: var(--ink-2);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ix-year {
+  font: 400 11.5px/1.4 var(--mono);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.ix-foot {
+  margin-top: 56px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-2);
+}
+
+.ix-foot a {
+  color: var(--accent);
+}
+
+@media (min-width: 1500px) {
+  .ix-inner {
+    max-width: 1440px;
+  }
+
+  .shelf ul {
+    columns: 3;
+  }
+}
+
 /* ───────── loading ───────── */
 
 .splash {
@@ -945,7 +1302,38 @@ ul {
   }
 
   .brand-name {
-    font-size: 19px;
+    font-size: 18px;
+  }
+
+  .bar-btn {
+    padding: 0 8px;
+  }
+
+  .bar-nav,
+  .bar-actions {
+    gap: 0;
+  }
+
+  .ix-inner {
+    padding: 22px 16px 40px;
+  }
+
+  .ix h1 {
+    font-size: 34px;
+  }
+
+  .toc {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .toc-fields > ul,
+  .shelf ul {
+    columns: 1;
+  }
+
+  .ix-show {
+    margin-left: 0;
   }
 
   .search {
@@ -995,9 +1383,23 @@ ul {
   }
 }
 
-@media (max-width: 420px) {
+@media (max-width: 1020px) {
   .brand-span {
     display: none;
+  }
+
+  .bar {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .bar-btn {
+    padding: 0 6px;
   }
 }
 

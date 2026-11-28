@@ -73,6 +73,10 @@ export function KeyCard({ graph, hidden, onToggle, onShowAll, onClose }: Props) 
           source and says what was passed on. Links run forward in time, except “refutes / replaces”, which points back at
           the older theory. A dashed line with “?” is one historians still dispute.
         </p>
+        <p className="key-note">
+          From far away, hold Alt over the map for a magnifier. Rest the pointer on the time ruler or the field rail to read
+          it larger.
+        </p>
       </div>
     </section>
   );

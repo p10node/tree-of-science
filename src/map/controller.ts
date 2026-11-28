@@ -1,6 +1,6 @@
 import type { Graph, Trace } from '../lib/graph';
 import type { LinkType, Selection } from '../types';
-import { BOX_ZOOM, RAIL_W, RULER_H, Renderer, waveDuration, type Camera } from './render';
+import { BOX_ZOOM, RAIL_W, RULER_H, Renderer, waveDuration, type Camera, type LensSpec } from './render';
 
 export interface View {
   x: number;
@@ -19,6 +19,17 @@ export interface Insets {
 }
 
 const K_MAX = 2.4;
+
+/** Zoom inside the magnifier: the smallest cards' titles come out at about 11 px. */
+const LENS_ZOOM = 0.62;
+/** Alt brings out the magnifier on the map only when the map is zoomed out further than this. */
+export const LENS_BELOW = 0.45;
+const LENS_SIZE = 320;
+/** Rest on a ruler this long (ms) before its magnifier opens, so crossing it on the way to the toolbar shows nothing. */
+const RULER_DWELL = 110;
+
+/** Where the magnifier is out: over the map (Alt), or on the time ruler / field rail (pointer resting there). */
+type LensMode = 'none' | 'map' | 'time' | 'field';
 const clamp = (v: number, lo: number, hi: number) => (v < lo ? lo : v > hi ? hi : v);
 const easeInOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
@@ -56,8 +67,15 @@ export class MapController {
   private fly: { cx0: number; cy0: number; k0: number; cx1: number; cy1: number; k1: number; t0: number; ms: number; arc: number } | null =
     null;
   private readonly pointers = new Map<number, { x: number; y: number }>();
-  private drag: { x0: number; y0: number; moved: boolean } | null = null;
+  /** `pick`: releasing without moving selects what is under the pointer (left button and touch only). */
+  private drag: { x0: number; y0: number; moved: boolean; pick: boolean } | null = null;
   private pinch: { dist: number; cx: number; cy: number } | null = null;
+  /** Last position of a mouse or pen over the canvas, in canvas pixels. */
+  private pointer = { x: 0, y: 0, inside: false };
+  private alt = false;
+  private lensMode: LensMode = 'none';
+  private lensWanted: LensMode = 'none';
+  private lensTimer = 0;
   private readonly viewListeners = new Set<() => void>();
   private readonly hoverListeners = new Set<(hover: Hover, clientX: number, clientY: number) => void>();
   private lastView = '';
@@ -90,7 +108,12 @@ export class MapController {
     canvas.addEventListener('pointerleave', this.onPointerLeave);
     canvas.addEventListener('wheel', this.onWheel, opts);
     canvas.addEventListener('dblclick', this.onDoubleClick);
+    canvas.addEventListener('contextmenu', this.onContextMenu);
+    canvas.addEventListener('mousedown', this.onMouseDown);
     canvas.addEventListener('keydown', this.onKeyDown);
+    window.addEventListener('keydown', this.onAlt);
+    window.addEventListener('keyup', this.onAlt);
+    window.addEventListener('blur', this.onBlur);
     this.resize();
     return () => {
       observer.disconnect();
@@ -102,7 +125,15 @@ export class MapController {
       canvas.removeEventListener('pointerleave', this.onPointerLeave);
       canvas.removeEventListener('wheel', this.onWheel, opts);
       canvas.removeEventListener('dblclick', this.onDoubleClick);
+      canvas.removeEventListener('contextmenu', this.onContextMenu);
+      canvas.removeEventListener('mousedown', this.onMouseDown);
       canvas.removeEventListener('keydown', this.onKeyDown);
+      window.removeEventListener('keydown', this.onAlt);
+      window.removeEventListener('keyup', this.onAlt);
+      window.removeEventListener('blur', this.onBlur);
+      window.clearTimeout(this.lensTimer);
+      this.pointer.inside = false;
+      this.lensMode = this.lensWanted = 'none';
       cancelAnimationFrame(this.raf);
       this.raf = 0;
       this.pointers.clear();
@@ -137,6 +168,16 @@ export class MapController {
 
   private pendingStart: (() => void) | null = null;
 
+  /**
+   * The canvas has no size while another page is shown (or before the first layout). A camera move
+   * asked for then is kept and made, without animation, as soon as the canvas appears.
+   */
+  private later(move: () => void): boolean {
+    if (this.placed) return false;
+    this.pendingStart = move;
+    return true;
+  }
+
   /** Where to look once the canvas has a size, instead of the whole map. */
   startAt(sel: Selection): void {
     const go = () => {
@@ -145,7 +186,7 @@ export class MapController {
       else this.home(false);
     };
     if (this.placed) go();
-    else this.pendingStart = go;
+    else this.pendingStart ??= go; // a move asked for meanwhile wins over the opening view
   }
 
   // ───────────────────────── state from the interface ─────────────────────────
@@ -232,6 +273,7 @@ export class MapController {
    * strip, so the rows fill the height instead and the view starts at the beginning of time.
    */
   home(animate = true): void {
+    if (this.later(() => this.home(false))) return;
     const m = this.graph.scene.meta;
     const pad = 28;
     const free = Math.max(60, this.width - RAIL_W - this.insets.right);
@@ -245,12 +287,14 @@ export class MapController {
 
   /** Show the whole map. */
   fit(animate = true): void {
+    if (this.later(() => this.fit(false))) return;
     const m = this.graph.scene.meta;
     this.fitBox(m.x0, m.y0, m.x1, m.y1, K_MAX, animate);
   }
 
   /** Show everything that is lit. */
-  fitTrace(): void {
+  fitTrace(animate = true): void {
+    if (this.later(() => this.fitTrace(false))) return;
     const trace = this.trace;
     if (!trace) return;
     const { nodes } = this.graph.scene;
@@ -265,10 +309,11 @@ export class MapController {
       x1 = Math.max(x1, n.x + n.w + 40);
       y1 = Math.max(y1, n.y + n.h + 40);
     }
-    if (x0 < x1) this.fitBox(x0, y0, x1, y1, 0.85, true);
+    if (x0 < x1) this.fitBox(x0, y0, x1, y1, 0.85, animate);
   }
 
   flyToNode(index: number, animate = true): void {
+    if (this.later(() => this.flyToNode(index, false))) return;
     const n = this.graph.scene.nodes[index];
     if (!n) return;
     const k = this.cam.k >= 0.55 && this.cam.k <= 1.3 && animate ? this.cam.k : 0.8;
@@ -276,6 +321,7 @@ export class MapController {
   }
 
   flyToEdge(index: number, animate = true): void {
+    if (this.later(() => this.flyToEdge(index, false))) return;
     const o = index * 4;
     const b = this.graph.edgeBox;
     if (o + 3 >= b.length) return;
@@ -334,7 +380,9 @@ export class MapController {
         again = true;
       }
     }
+    if (this.lensMode === 'map' && this.cam.k >= LENS_BELOW) this.lensMode = this.lensWanted = 'none'; // zoomed in meanwhile
     this.renderer.draw({
+      lens: this.lensSpec(),
       ctx,
       dpr: this.dpr,
       width: this.width,
@@ -359,9 +407,10 @@ export class MapController {
   private pickAt(px: number, py: number): Hover {
     if (py < RULER_H || px < RAIL_W) return null;
     const { scene, edgeBox } = this.graph;
-    const k = this.cam.k;
-    const wx = this.cam.x + px / k;
-    const wy = this.cam.y + py / k;
+    const wx = this.cam.x + px / this.cam.k;
+    const wy = this.cam.y + py / this.cam.k;
+    // Under the magnifier the reader aims at what the magnifier shows, so its zoom sets the tolerances.
+    const k = this.lensMode === 'map' ? LENS_ZOOM : this.cam.k;
     const pad = k < 0.2 ? 3 / k : 0; // far out, a card is a few pixels tall: be generous
     for (let i = 0; i < scene.nodes.length; i++) {
       const n = scene.nodes[i];
@@ -403,8 +452,83 @@ export class MapController {
       if (this.canvas) this.canvas.style.cursor = hover ? 'pointer' : '';
       this.invalidate();
     }
-    if (changed || hover) for (const listener of this.hoverListeners) listener(hover, clientX, clientY);
+    // No tooltip while the magnifier is out: it already shows the names, and it sits where the tooltip would.
+    const told = this.lensMode === 'none' ? hover : null;
+    if (changed || hover) for (const listener of this.hoverListeners) listener(told, clientX, clientY);
   }
+
+  // ───────────────────────── magnifier ─────────────────────────
+
+  private updateLens(): void {
+    const p = this.pointer;
+    let want: LensMode = 'none';
+    if (p.inside && !this.pointers.size) {
+      if (p.y < RULER_H) want = p.x > RAIL_W ? 'time' : 'none';
+      else if (p.x < RAIL_W) want = 'field';
+      else if (this.alt && this.cam.k < LENS_BELOW) want = 'map';
+    }
+    if (want === this.lensWanted) return;
+    this.lensWanted = want;
+    window.clearTimeout(this.lensTimer);
+    const onRuler = (m: LensMode) => m === 'time' || m === 'field';
+    if (onRuler(want) && !onRuler(this.lensMode)) this.lensTimer = window.setTimeout(() => this.setLens(want), RULER_DWELL);
+    else this.setLens(want);
+  }
+
+  private setLens(mode: LensMode): void {
+    if (mode === this.lensMode) return;
+    this.lensMode = mode;
+    if (mode !== 'none') for (const listener of this.hoverListeners) listener(null, 0, 0);
+    this.invalidate();
+  }
+
+  private lensSpec(): LensSpec | undefined {
+    const mode = this.lensMode;
+    if (mode === 'none') return undefined;
+    const size = Math.min(LENS_SIZE, Math.floor(Math.min(this.width - RAIL_W, this.height - RULER_H) - 20));
+    if (size < 160) return undefined;
+    const { x: px, y: py } = this.pointer;
+    const k = this.cam.k;
+    // Readable from far away; and still a magnifier (never a same-size copy) once the map itself is readable.
+    const zoom = clamp(k * 1.6, LENS_ZOOM, K_MAX);
+    const wx = this.cam.x + px / k;
+    const wy = this.cam.y + py / k;
+    if (mode === 'map') {
+      // A loupe: what is under the pointer on the map is under the pointer in the square.
+      const x = clamp(px - size / 2, 0, this.width - size);
+      const y = clamp(py - size / 2, 0, this.height - size);
+      return { x, y, size, rulerScale: 1.15, guide: 'none', guideAt: 0, cam: { x: wx - (px - x) / zoom, y: wy - (py - y) / zoom, k: zoom } };
+    }
+    const rulerScale = 1.55;
+    const m = this.graph.scene.meta;
+    if (mode === 'time') {
+      // Hangs below the ruler: the pointer's moment in time, and the rows that start right under the
+      // ruler (the first rows of the map, when the view begins above it).
+      const x = clamp(px - size / 2, RAIL_W + 6, this.width - size - 6);
+      const camY = Math.max(this.cam.y + RULER_H / k, m.y0 - 24) - (RULER_H * rulerScale) / zoom;
+      return { x, y: RULER_H + 8, size, rulerScale, guide: 'x', guideAt: px - x, cam: { x: wx - (px - x) / zoom, y: camY, k: zoom } };
+    }
+    // Beside the rail: the pointer's row, and the columns that start right beside the rail (the first
+    // columns of the map, when the view begins left of it).
+    const y = clamp(py - size / 2, RULER_H + 6, this.height - size - 6);
+    const camX = Math.max(this.cam.x + RAIL_W / k, m.x0 - 12) - (RAIL_W * rulerScale) / zoom;
+    return { x: RAIL_W + 8, y, size, rulerScale, guide: 'y', guideAt: py - y, cam: { x: camX, y: wy - (py - y) / zoom, k: zoom } };
+  }
+
+  private readonly onAlt = (e: KeyboardEvent): void => {
+    if (e.key !== 'Alt') return;
+    // Pressed alone, Alt would otherwise move the focus to the browser's menu bar on Windows and Linux.
+    if (this.pointer.inside) e.preventDefault();
+    const down = e.type === 'keydown';
+    if (down === this.alt) return;
+    this.alt = down;
+    this.updateLens();
+  };
+
+  private readonly onBlur = (): void => {
+    this.alt = false;
+    this.updateLens();
+  };
 
   private local(e: { clientX: number; clientY: number }): [number, number] {
     const rect = this.canvas!.getBoundingClientRect();
@@ -419,12 +543,14 @@ export class MapController {
   }
 
   private readonly onPointerDown = (e: PointerEvent): void => {
-    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    // Left, middle and right button all drag the map. Only the left one selects.
+    if (e.pointerType === 'mouse' && e.button > 2) return;
     this.canvas?.setPointerCapture(e.pointerId);
     this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     this.fly = null;
+    this.updateLens(); // no magnifier while a button is down
     if (this.pointers.size === 1) {
-      this.drag = { x0: e.clientX, y0: e.clientY, moved: false };
+      this.drag = { x0: e.clientX, y0: e.clientY, moved: false, pick: e.pointerType !== 'mouse' || e.button === 0 };
     } else if (this.pointers.size === 2) {
       this.pinch = this.measurePinch();
       if (this.drag) this.drag.moved = true;
@@ -434,7 +560,13 @@ export class MapController {
   private readonly onPointerMove = (e: PointerEvent): void => {
     const p = this.pointers.get(e.pointerId);
     if (!p) {
-      if (e.pointerType === 'mouse') this.setHover(this.pickAt(...this.local(e)), e.clientX, e.clientY);
+      if (e.pointerType === 'touch') return;
+      const [x, y] = this.local(e);
+      this.pointer = { x, y, inside: true };
+      this.alt = e.altKey;
+      this.updateLens();
+      this.setHover(this.pickAt(x, y), e.clientX, e.clientY);
+      if (this.lensMode !== 'none') this.invalidate(); // the magnifier follows the pointer
       return;
     }
     const dx = e.clientX - p.x;
@@ -466,9 +598,14 @@ export class MapController {
   private readonly onPointerUp = (e: PointerEvent): void => {
     if (!this.pointers.delete(e.pointerId)) return;
     if (this.pointers.size === 0) {
-      const click = this.drag && !this.drag.moved && e.type === 'pointerup';
+      const click = this.drag && !this.drag.moved && this.drag.pick && e.type === 'pointerup';
       this.drag = null;
       this.pinch = null;
+      if (e.pointerType !== 'touch' && e.type === 'pointerup') {
+        const [x, y] = this.local(e);
+        this.pointer = { x, y, inside: true };
+        this.updateLens();
+      }
       if (this.canvas) this.canvas.style.cursor = this.hover ? 'pointer' : '';
       if (click) {
         const hit = this.pickAt(...this.local(e));
@@ -480,11 +617,23 @@ export class MapController {
       // One finger of a pinch is still down: keep panning with it, but it is no longer a tap.
       this.pinch = null;
       const rest = [...this.pointers.values()][0];
-      this.drag = { x0: rest.x, y0: rest.y, moved: true };
+      this.drag = { x0: rest.x, y0: rest.y, moved: true, pick: false };
     }
   };
 
+  /** The right button drags the map, so its menu must not open (on macOS it opens on press, before any drag). */
+  private readonly onContextMenu = (e: MouseEvent): void => {
+    e.preventDefault();
+  };
+
+  /** Keeps the middle button from starting the browser's auto-scroll. */
+  private readonly onMouseDown = (e: MouseEvent): void => {
+    if (e.button === 1) e.preventDefault();
+  };
+
   private readonly onPointerLeave = (): void => {
+    this.pointer.inside = false;
+    this.updateLens();
     if (!this.pointers.size) this.setHover(null, 0, 0);
   };
 

@@ -1,11 +1,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { About } from './components/About';
+import { IndexPage } from './components/IndexPage';
 import { KeyCard } from './components/KeyCard';
 import { Minimap, Tooltip, ZoomBar } from './components/MapWidgets';
 import { Panel } from './components/Panel';
 import { Search } from './components/Search';
 import { installFonts } from './fonts';
-import { buildGraph, buildTrace, formatYear, hashToSelection, selectionToHash, type Graph } from './lib/graph';
+import { buildGraph, buildGroupTrace, buildTrace, formatYear, selectionToHash, type Graph } from './lib/graph';
+import { buildGroups } from './lib/groups';
+import { ALL, parseRoute, routeToHash } from './lib/route';
 import { buildSearch } from './lib/search';
 import { MapController } from './map/controller';
 import type { LinkType, Scene, Selection, TraceMode } from './types';
@@ -15,6 +18,7 @@ const NARROW = '(max-width: 760px)';
 /** Cards whose whole ancestry the introduction offers to light up. */
 const STARTERS = ['gr1915', 'double_helix', 'llm'];
 const INTRO_KEY = 'tree-of-science:intro-seen';
+const SITE = 'The Tree of Science';
 
 type Load = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; graph: Graph };
 
@@ -46,7 +50,7 @@ export function App() {
   if (load.status === 'ready') return <Explorer graph={load.graph} />;
   return (
     <div className="splash" role="status">
-      <p className="splash-name">The Tree of Science</p>
+      <p className="splash-name">{SITE}</p>
       {load.status === 'loading' ? (
         <p className="splash-note">Drawing the map…</p>
       ) : (
@@ -91,18 +95,30 @@ function Explorer({ graph }: { graph: Graph }) {
   const { scene } = graph;
   const controller = useMemo(() => new MapController(graph, `${BASE}portraits/`), [graph]);
   const search = useMemo(() => buildSearch(graph), [graph]);
+  const groups = useMemo(() => buildGroups(graph), [graph]);
   const canvas = useRef<HTMLCanvasElement>(null);
   const narrow = useMediaQuery(NARROW);
 
-  const [selection, setSelection] = useState<Selection>(() => hashToSelection(graph, window.location.hash));
+  // Where the address points when the page opens. Later changes arrive through `hashchange`.
+  const [opening] = useState(() => parseRoute(graph, groups, window.location.hash));
+  const [page, setPage] = useState<'map' | 'index'>(opening.page);
+  /** Which list the index shows: a group id, 'all', or null for its table of contents. */
+  const [indexList, setIndexList] = useState<string | null>(opening.page === 'index' ? opening.list : null);
+  /** The index is built the first time it is opened, then kept, so it is found again as it was left. */
+  const [indexOpened, setIndexOpened] = useState(opening.page === 'index');
+  const [selection, setSelection] = useState<Selection>(opening.page === 'map' ? opening.selection : null);
   const [mode, setMode] = useState<TraceMode>('direct');
   const [hidden, setHidden] = useState<ReadonlySet<LinkType>>(() => new Set());
   const [keyOpen, setKeyOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
-  const [intro, setIntro] = useState(() => !selection && !introSeen());
-  const fitTraceNext = useRef(false);
+  const [intro, setIntro] = useState(() => opening.page === 'map' && !opening.selection && !introSeen());
+  const fitTraceNext = useRef(opening.page === 'map' && opening.selection?.type === 'group');
 
-  const trace = useMemo(() => buildTrace(graph, selection, mode, hidden), [graph, selection, mode, hidden]);
+  const group = selection?.type === 'group' ? (groups.byId.get(selection.id) ?? null) : null;
+  const trace = useMemo(
+    () => (group ? buildGroupTrace(graph, group.nodes, hidden) : buildTrace(graph, selection, mode, hidden)),
+    [graph, group, selection, mode, hidden],
+  );
   const firstYear = useMemo(() => Math.min(...scene.nodes.map((n) => n.year)), [scene]);
 
   const insetsFor = useCallback(
@@ -120,14 +136,18 @@ function Explorer({ graph }: { graph: Graph }) {
     }
   }, []);
 
-  /** Select a card or a link. `fly` moves the camera to it; a click on the map itself does not need that. */
+  /**
+   * Show the map with a card, a link or a category selected (or nothing). `fly` moves the camera to
+   * it; a click on the map itself does not need that.
+   */
   const select = useCallback(
     (next: Selection, fly: boolean, nextMode: TraceMode = 'direct') => {
+      setPage('map');
       setSelection(next);
       setMode(nextMode);
       controller.setInsets(insetsFor(next !== null));
       if (next) dismissIntro();
-      if (nextMode !== 'direct') fitTraceNext.current = true;
+      if (nextMode !== 'direct' || (fly && next?.type === 'group')) fitTraceNext.current = true;
       else if (fly && next?.type === 'node') controller.flyToNode(graph.index.get(next.id) ?? -1);
       else if (fly && next?.type === 'edge') controller.flyToEdge(next.index);
     },
@@ -138,13 +158,13 @@ function Explorer({ graph }: { graph: Graph }) {
   useEffect(() => {
     const el = canvas.current;
     if (!el) return;
-    const initial = hashToSelection(graph, window.location.hash);
+    const initial = opening.page === 'map' ? opening.selection : null;
     controller.setInsets(insetsFor(initial !== null));
     controller.startAt(initial);
     return controller.attach(el);
     // insetsFor is left out on purpose: it only matters for the first frame, and re-attaching the canvas
     // when the screen crosses the narrow breakpoint would reset the view.
-  }, [controller, graph]);
+  }, [controller, opening]);
 
   useEffect(() => {
     controller.onPick = (picked) => select(picked, false);
@@ -162,36 +182,52 @@ function Explorer({ graph }: { graph: Graph }) {
     }
   }, [controller, trace, hidden]);
 
-  // Address and tab title follow the selection, so a card or a link can be shared.
+  // Address and tab title follow what is shown, so any view can be shared.
   useEffect(() => {
-    const hash = selectionToHash(graph, selection);
+    const hash = routeToHash(graph, page === 'index' ? { page, list: indexList } : { page, selection });
     if (hash !== window.location.hash) {
       window.history.replaceState(null, '', hash || window.location.pathname + window.location.search);
     }
-    const name =
-      selection?.type === 'node'
-        ? scene.nodes[graph.index.get(selection.id) ?? -1]?.short
-        : selection?.type === 'edge'
-          ? `${scene.nodes[graph.ea[selection.index]].short} → ${scene.nodes[graph.eb[selection.index]].short}`
-          : null;
-    document.title = name ? `${name} · The Tree of Science` : 'The Tree of Science';
-  }, [graph, scene, selection]);
+    let name: string | null | undefined;
+    if (page === 'index') {
+      const listName = indexList === ALL ? 'All cards' : indexList ? groups.byId.get(indexList)?.label : null;
+      name = listName ? `${listName} · Index` : 'Index';
+    } else if (selection?.type === 'node') {
+      name = scene.nodes[graph.index.get(selection.id) ?? -1]?.short;
+    } else if (selection?.type === 'edge') {
+      name = `${scene.nodes[graph.ea[selection.index]].short} → ${scene.nodes[graph.eb[selection.index]].short}`;
+    } else if (selection?.type === 'group') {
+      name = group?.label;
+    }
+    document.title = name ? `${name} · ${SITE}` : SITE;
+  }, [graph, scene, groups, page, indexList, selection, group]);
 
+  // Links inside the site are plain addresses (#…): following one, or going back, lands here.
   useEffect(() => {
-    const onHash = () => select(hashToSelection(graph, window.location.hash), true);
+    const onHash = () => {
+      const route = parseRoute(graph, groups, window.location.hash);
+      if (route.page === 'index') {
+        setPage('index');
+        setIndexList(route.list);
+        setIndexOpened(true);
+        setKeyOpen(false);
+      } else {
+        select(route.selection, true);
+      }
+    };
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
-  }, [graph, select]);
+  }, [graph, groups, select]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key !== 'Escape' || aboutOpen) return;
+      if (e.key !== 'Escape' || aboutOpen || page !== 'map') return;
       if (keyOpen) setKeyOpen(false);
       else if (selection) select(null, false);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [aboutOpen, keyOpen, selection, select]);
+  }, [aboutOpen, keyOpen, page, selection, select]);
 
   const changeMode = (next: TraceMode) => {
     if (next !== 'direct') fitTraceNext.current = true;
@@ -201,6 +237,7 @@ function Explorer({ graph }: { graph: Graph }) {
   const showSelection = () => {
     if (selection?.type === 'node') controller.flyToNode(graph.index.get(selection.id) ?? -1);
     else if (selection?.type === 'edge') controller.flyToEdge(selection.index);
+    else if (selection?.type === 'group') controller.fitTrace();
   };
 
   const toggleType = (type: LinkType) =>
@@ -222,27 +259,37 @@ function Explorer({ graph }: { graph: Graph }) {
             controller.fit();
           }}
         >
-          <span className="brand-name">The Tree of Science</span>
+          <span className="brand-name">{SITE}</span>
           <span className="brand-span">{formatYear(firstYear)} → today</span>
         </button>
+        <nav className="bar-nav" aria-label="Pages">
+          <a className="bar-btn" href={selectionToHash(graph, selection) || '#'} aria-current={page === 'map' ? 'page' : undefined}>
+            Map
+          </a>
+          <a className="bar-btn" href="#/index" aria-current={page === 'index' ? 'page' : undefined}>
+            Index
+          </a>
+        </nav>
         <Search graph={graph} search={search} onChoose={(index) => select({ type: 'node', id: scene.nodes[index].id }, true)} />
-        <nav className="bar-actions" aria-label="Help">
-          <button type="button" className="bar-btn" aria-expanded={keyOpen} onClick={() => setKeyOpen((v) => !v)}>
-            Key
-          </button>
+        <div className="bar-actions">
+          {page === 'map' && (
+            <button type="button" className="bar-btn" aria-expanded={keyOpen} onClick={() => setKeyOpen((v) => !v)}>
+              Key
+            </button>
+          )}
           <button type="button" className="bar-btn" onClick={() => setAboutOpen(true)}>
             About
           </button>
-        </nav>
+        </div>
       </header>
 
-      <main className={`stage${selection ? ' has-panel' : ''}`}>
+      <main className={`stage${selection ? ' has-panel' : ''}`} hidden={page !== 'map'}>
         <canvas
           ref={canvas}
           className="map"
           tabIndex={0}
           role="application"
-          aria-label="Map of the tree of science. Drag to move, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom, zero for the whole map. Search finds a card by name."
+          aria-label="Map of the tree of science. Drag to move, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom, zero for the whole map. Hold Alt for a magnifier. Search finds a card by name; the index lists every card."
         />
 
         {intro && (
@@ -268,6 +315,9 @@ function Explorer({ graph }: { graph: Graph }) {
                 );
               })}
             </div>
+            <p className="intro-more">
+              Prefer a list? <a href="#/index">Browse the index</a> by field, kind or era.
+            </p>
           </section>
         )}
 
@@ -283,9 +333,10 @@ function Explorer({ graph }: { graph: Graph }) {
 
         {selection && (
           <Panel
-            key={selection.type === 'node' ? selection.id : `edge-${selection.index}`}
+            key={selection.type === 'edge' ? `edge-${selection.index}` : `${selection.type}-${selection.id}`}
             graph={graph}
             selection={selection}
+            group={group}
             mode={mode}
             trace={trace}
             portraitBase={`${BASE}portraits/`}
@@ -300,6 +351,10 @@ function Explorer({ graph }: { graph: Graph }) {
         {!narrow && <Minimap controller={controller} graph={graph} trace={trace} />}
         <Tooltip controller={controller} />
       </main>
+
+      {indexOpened && (
+        <IndexPage graph={graph} groups={groups} list={indexList} hidden={page !== 'index'} portraitBase={`${BASE}portraits/`} />
+      )}
 
       {aboutOpen && <About graph={graph} dataBase={`${BASE}data/`} onClose={() => setAboutOpen(false)} />}
     </div>

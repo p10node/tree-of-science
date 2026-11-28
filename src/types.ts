@@ -86,7 +86,12 @@ export interface Credit {
 }
 
 /** What the reader has picked on the map. */
-export type Selection = { type: 'node'; id: string } | { type: 'edge'; index: number } | null;
+export type Selection =
+  | { type: 'node'; id: string }
+  | { type: 'edge'; index: number }
+  /** A whole category (a field, a kind of card, an era …); `id` is the group's id, see lib/groups.ts. */
+  | { type: 'group'; id: string }
+  | null;
 
 /** How far the highlight reaches from a selected card. */
 export type TraceMode = 'direct' | 'roots' | 'fruits';

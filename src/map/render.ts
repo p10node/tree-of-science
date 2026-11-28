@@ -44,11 +44,29 @@ export interface Frame {
   traceAge: number;
   hoverNode: number;
   hoverEdge: number;
+  /** The magnifier, when it is out. */
+  lens?: LensSpec;
+  /** Set while drawing inside the magnifier: how much larger its rulers are than the map's. */
+  rulerScale?: number;
+}
+
+/** A square in which the map is drawn again, larger. Position and size in canvas pixels. */
+export interface LensSpec {
+  x: number;
+  y: number;
+  size: number;
+  /** Map coordinates of the square's top-left corner, and the zoom inside it. */
+  cam: Camera;
+  rulerScale: number;
+  /** A hairline across the square marking where the pointer is on the ruler: at `guideAt` px from its left (x) or top (y). */
+  guide: 'none' | 'x' | 'y';
+  guideAt: number;
 }
 
 type Box = readonly [number, number, number, number];
 
 const HEADER_FILL = '#F9FAFB';
+const GUIDE = '#2546D2';
 const ERA_RULE = '#AEB7C2';
 const WAVE_FADE = 260;
 
@@ -83,6 +101,8 @@ export class Renderer {
   readonly paths: StaticPaths;
   private readonly rank: number[];
   private readonly lanePos = new Map<string, number>();
+  /** The stretch of the time ruler that belongs to each column: from its label boxes to the next column's. */
+  private readonly slotSpan: [number, number][];
   private readonly widths = new Map<string, number>();
   private readonly images = new Map<string, HTMLImageElement>();
   private readonly loaded = new Set<string>();
@@ -98,6 +118,10 @@ export class Renderer {
       .map((_, i) => i)
       .sort((p, q) => scene.nodes[p].tier - scene.nodes[q].tier || graph.degree[q] - graph.degree[p]);
     scene.lanes.forEach((lane, i) => this.lanePos.set(lane.id, i));
+    this.slotSpan = scene.slots.map((s, i) => {
+      const next = scene.slots[i + 1];
+      return [s.gx, next && next.era === s.era ? next.gx : scene.eras[s.era].x1];
+    });
   }
 
   /** Cached text widths are stale once a typeface arrives. */
@@ -106,6 +130,23 @@ export class Renderer {
   }
 
   draw(f: Frame): void {
+    const { ctx, dpr } = f;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = PAPER;
+    ctx.fillRect(0, 0, f.width, f.height);
+    this.world(f, 0, 0);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    this.names(f);
+    this.rulers(f);
+    if (f.lens) this.lens(f, f.lens);
+  }
+
+  /**
+   * Everything that lives in map coordinates, drawn into the f.width × f.height rectangle whose top-left
+   * corner is at (ox, oy) on the canvas. The caller clips when that is not the whole canvas.
+   */
+  private world(f: Frame, ox: number, oy: number): void {
     const { ctx, dpr, width: W, height: H, cam, hidden, trace } = f;
     const { scene, edgeBox } = this.graph;
     const k = cam.k;
@@ -114,11 +155,8 @@ export class Renderer {
     const dim = trace !== null;
     const lod = clamp01((k - 0.05) / 0.2);
 
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.setTransform(dpr * k, 0, 0, dpr * k, (ox - cam.x * k) * dpr, (oy - cam.y * k) * dpr);
     ctx.globalAlpha = 1;
-    ctx.fillStyle = PAPER;
-    ctx.fillRect(0, 0, W, H);
-    ctx.setTransform(dpr * k, 0, 0, dpr * k, -cam.x * k * dpr, -cam.y * k * dpr);
     ctx.lineJoin = 'round';
     ctx.lineCap = 'butt';
 
@@ -228,7 +266,7 @@ export class Renderer {
         const a = alphaAt(depth);
         if (a <= 0) continue;
         ctx.globalAlpha = a;
-        this.liveNode(ctx, i, i === trace.focus || trace.focus < 0 ? 7 : 0, px, k);
+        this.liveNode(ctx, i, !trace.quiet && (i === trace.focus || trace.focus < 0) ? 7 : 0, px, k);
       }
     }
 
@@ -245,11 +283,49 @@ export class Renderer {
       ctx.globalAlpha = 1;
       this.liveNode(ctx, f.hoverNode, 3, px, k);
     }
-
     ctx.globalAlpha = 1;
+    ctx.setLineDash([]);
+  }
+
+  /**
+   * The magnifier: the map drawn a second time inside a square, at a zoom where its text can be read,
+   * with rulers of its own (larger than the map's) that give the years and the field of what it shows.
+   */
+  private lens(f: Frame, lens: LensSpec): void {
+    const { ctx, dpr } = f;
+    const { x, y, size, cam, rulerScale: s } = lens;
+    ctx.save();
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    this.names(f);
-    this.rulers(f);
+    ctx.globalAlpha = 1;
+    ctx.shadowColor = 'rgba(18, 22, 28, 0.34)';
+    ctx.shadowBlur = 28 * dpr;
+    ctx.shadowOffsetY = 8 * dpr;
+    ctx.fillStyle = PAPER;
+    ctx.fillRect(x, y, size, size);
+    ctx.shadowColor = 'transparent';
+    ctx.shadowBlur = 0;
+    ctx.shadowOffsetY = 0;
+    ctx.beginPath();
+    ctx.rect(x, y, size, size);
+    ctx.clip();
+    const inner: Frame = { ...f, width: size, height: size, cam, lens: undefined, rulerScale: s };
+    this.world(inner, x, y);
+    ctx.setTransform(dpr * s, 0, 0, dpr * s, x * dpr, y * dpr);
+    this.rulers({ ...inner, width: size / s, height: size / s, cam: { x: cam.x, y: cam.y, k: cam.k / s } });
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (lens.guide !== 'none') {
+      ctx.globalAlpha = 0.85;
+      ctx.fillStyle = GUIDE;
+      if (lens.guide === 'x') ctx.fillRect(x + lens.guideAt - 0.75, y, 1.5, size);
+      else ctx.fillRect(x, y + lens.guideAt - 0.75, size, 1.5);
+    }
+    ctx.restore();
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.globalAlpha = 1;
+    ctx.setLineDash([]);
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = INK;
+    ctx.strokeRect(x, y, size, size);
   }
 
   // ───────────────────────── world space ─────────────────────────
@@ -303,7 +379,7 @@ export class Renderer {
     if (ref * k < 6.5) return;
     const size = Math.min(ref, 13 * px);
     const refFont = `600 ${ref}px ${SANS}`;
-    const sticky = view[0] + (RAIL_W + 14) * px;
+    const sticky = view[0] + (RAIL_W * (f.rulerScale ?? 1) + 14) * px;
     for (const b of scene.bands) {
       if (b.y0 > view[3] || b.y0 + 26 < view[1]) continue;
       const era = scene.eras[b.era];
@@ -597,22 +673,29 @@ export class Renderer {
     const yearFont = `400 10.5px ${MONO}`;
     ctx.textAlign = 'center';
     let right = RAIL_W;
-    for (const s of scene.slots) {
+    scene.slots.forEach((s, i) => {
+      const a = Math.max(RAIL_W, sx(this.slotSpan[i][0]));
+      const b = Math.min(W, sx(this.slotSpan[i][1]));
+      if (b <= a) return;
       const cx = sx(s.x + s.w / 2);
-      if (cx < RAIL_W - 60 || cx > W + 60) continue;
       const bc = s.from < 0 && s.to < 0;
       const label = s.from === s.to ? formatYear(s.from) : bc ? `${-s.from}–${-s.to} BC` : `${formatYear(s.from)}–${formatYear(s.to)}`;
       const half = this.width(ctx, yearFont, label) / 2;
-      if (cx > RAIL_W) {
+      if (cx > RAIL_W && cx < W) {
         ctx.fillStyle = ERA_RULE;
         ctx.fillRect(Math.round(cx), RULER_H - 6, 1, 5);
       }
-      if (cx - half < right + 12) continue;
+      // With room, the years stay inside the visible part of their column, so they do not scroll away
+      // with its centre. Far out they sit on the centre and give way to their neighbour.
+      let x = cx;
+      if (b - a >= 2 * half + 14) x = Math.min(Math.max(cx, a + half + 7), b - half - 7);
+      else if (cx < RAIL_W || cx > W) return;
+      if (x - half < right + 12) return;
       ctx.font = yearFont;
       ctx.fillStyle = INK_2;
-      ctx.fillText(label, cx, 30);
-      right = cx + half;
-    }
+      ctx.fillText(label, x, 30);
+      right = x + half;
+    });
 
     // fields, down the left
     ctx.fillStyle = HEADER_FILL;

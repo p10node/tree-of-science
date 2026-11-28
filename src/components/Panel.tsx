@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react';
 import { formatYear, relationsOf, type Graph, type Trace } from '../lib/graph';
+import { SECTION_NAME, type Group } from '../lib/groups';
 import { KIND_STYLE, LINK_STYLE } from '../theme';
 import type { Selection, TraceMode } from '../types';
 import { KindGlyph, LinkSample } from './Glyphs';
@@ -7,6 +8,8 @@ import { KindGlyph, LinkSample } from './Glyphs';
 interface Props {
   graph: Graph;
   selection: NonNullable<Selection>;
+  /** The category, when one is selected. */
+  group: Group | null;
   mode: TraceMode;
   trace: Trace | null;
   portraitBase: string;
@@ -23,7 +26,9 @@ const MODES: { mode: TraceMode; label: string }[] = [
 ];
 
 export function Panel(props: Props) {
-  return props.selection.type === 'node' ? <NodePanel {...props} /> : <LinkPanel {...props} />;
+  if (props.selection.type === 'node') return <NodePanel {...props} />;
+  if (props.selection.type === 'edge') return <LinkPanel {...props} />;
+  return props.group ? <GroupPanel {...props} group={props.group} /> : null;
 }
 
 /** Name of the era a card stands in, when the era has a name and not just a span of years. */
@@ -190,6 +195,59 @@ function LinkPanel({ graph, selection, onSelect, onShow, onClose }: Props) {
           </button>
         </div>
         {e.unsure && <p className="rel-hint">Historians still argue about this link, or about its date.</p>}
+      </div>
+    </aside>
+  );
+}
+
+/** A whole category lit on the map: what it is, and its cards as a list to step through. */
+function GroupPanel({ graph, group, onSelect, onShow, onClose }: Props & { group: Group }) {
+  const { scene } = graph;
+  return (
+    <aside className="panel" aria-label={`Category: ${group.label}`}>
+      <header className="panel-head" style={{ '--kind': 'var(--ink)', '--kind-fill': '#F9FAFB' } as CSSProperties}>
+        <p className="panel-kind">
+          {group.kind && <KindGlyph kind={group.kind} />}
+          <span>{SECTION_NAME[group.section]}</span>
+          <span className="panel-field">
+            {group.nodes.length} {group.nodes.length === 1 ? 'card' : 'cards'}
+          </span>
+        </p>
+        <button type="button" className="icon-btn" aria-label="Close details" onClick={onClose}>
+          ×
+        </button>
+      </header>
+      <div className="panel-body">
+        <h2 className="group-title">{group.label}</h2>
+        {group.note && <p className="panel-sub">{group.note}</p>}
+        <div className="panel-actions">
+          <button type="button" className="btn" onClick={onShow}>
+            Show on map
+          </button>
+          <a className="btn" href={`#/index/${group.id}`}>
+            Open in the index
+          </a>
+        </div>
+        <section className="rel">
+          <h3>
+            Cards <span className="count">{group.nodes.length}</span>
+          </h3>
+          <ul>
+            {group.nodes.map((i) => {
+              const n = scene.nodes[i];
+              return (
+                <li key={n.id} style={{ '--link': KIND_STYLE[n.kind].stroke } as CSSProperties}>
+                  <button type="button" className="rel-item" onClick={() => onSelect({ type: 'node', id: n.id })}>
+                    <span className="rel-top">
+                      <span className="rel-name">{n.short}</span>
+                      <span className="rel-year">{formatYear(n.year)}</span>
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
       </div>
     </aside>
   );

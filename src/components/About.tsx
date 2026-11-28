@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Graph } from '../lib/graph';
+import { CONTACT_EMAIL } from '../site';
 import type { Credit } from '../types';
 
 type Credits = { status: 'loading' } | { status: 'error' } | { status: 'ready'; rows: Credit[] };
@@ -67,6 +68,11 @@ export function About({ graph, dataBase, onClose }: { graph: Graph; dataBase: st
             judgement: a map this size leaves most of history out.
           </li>
         </ul>
+
+        <h3>Contact</h3>
+        <p>
+          Found a wrong date, or a link that should be here? Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+        </p>
 
         <h3>Portraits</h3>
         <p>
