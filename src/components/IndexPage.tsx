@@ -3,7 +3,7 @@ import { formatYear, type Graph } from '../lib/graph';
 import { SECTION_NAME, type Group, type Groups } from '../lib/groups';
 import { ALL } from '../lib/route';
 import { fold } from '../lib/search';
-import { CONTACT_EMAIL } from '../site';
+import { CONTACT_EMAIL, SITE } from '../site';
 import { KindGlyph } from './Glyphs';
 
 interface Props {
@@ -52,7 +52,11 @@ export function IndexPage({ graph, groups, list, hidden, portraitBase }: Props) 
         )}
         <footer className="ix-foot">
           <p>
-            Found a wrong date, or a link that should be here? Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+            Found a wrong date, or a link that should be here? Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+            , or change it yourself in the <a href={SITE.repository}>open source</a>.
+          </p>
+          <p>
+            Each card also has a <a href="./browse/">plain page</a> to read or share.
           </p>
         </footer>
       </div>

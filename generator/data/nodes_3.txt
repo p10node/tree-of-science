@@ -1,0 +1,226 @@
+# KIND|id|year|band|tier|title|sub            (P adds |life|wikipedia title)
+# KIND: P person · W work · D discovery/theory · F superseded theory · X key experiment/observation
+#       I invention/instrument · M institutional milestone · E context event
+# year = where the node sits on the time axis (negative = BC). People sit at the year of their main contribution.
+
+P|biruni|1025|earth.geo|3|al-Biruni|Ghazni · measured the Earth's radius by trigonometry|973–~1050|Al-Biruni
+P|shen_kuo|1088|earth.geo|3|Shen Kuo|Northern Song · Dream Pool Essays (1088): magnetic declination, fossils, erosion|1031–1095|Shen Kuo
+F|young_earth|1650|earth.geo|3|Earth is ~6,000 years old (Ussher, 1650)|chronology computed from the Bible
+D|strata|1669|earth.geo|2|Principles of stratigraphy (Steno, 1669)|lower layers are older; fossils were living things
+P|hutton|1788|earth.geo|2|James Hutton|Edinburgh|1726–1797|James Hutton
+W|theory_earth|1788|earth.geo|2|Theory of the Earth (1788)|"deep time": no vestige of a beginning
+D|extinction|1796|earth.geo|3|Extinction is real (Cuvier, 1796)|comparative anatomy of mammoths
+P|humboldt|1807|earth.geo|3|Alexander von Humboldt|American expedition 1799–1804 · plant geography|1769–1859|Alexander von Humboldt
+W|smith_map|1815|earth.geo|3|Geological map of England (William Smith, 1815)|strata identified by their fossils
+P|anning|1823|earth.geo|3|Mary Anning|Lyme Regis · ichthyosaur 1811, plesiosaur 1823|1799–1847|Mary Anning
+P|lyell|1830|earth.geo|2|Charles Lyell|London|1797–1875|Charles Lyell
+W|principles_geology|1830|earth.geo|1|Principles of Geology (1830–33)|the present is the key to the past
+D|ice_age|1840|earth.geo|3|Ice-age theory (Agassiz, 1837–40)|
+F|kelvin_age|1862|earth.geo|3|Kelvin: Earth is 20–400 million years old (1862)|from its cooling rate; radioactivity unknown
+D|greenhouse|1896|earth.geo|2|Greenhouse effect|Fourier 1824 · Foote 1856 · Tyndall 1859 · Arrhenius 1896
+D|radiometric|1907|earth.geo|2|Radiometric dating (Rutherford 1905; Boltwood 1907)|
+P|wegener|1912|earth.geo|2|Alfred Wegener|Marburg · meteorologist|1880–1930|Alfred Wegener
+D|drift|1912|earth.geo|2|Continental drift (1912; book 1915)|rejected for lack of a mechanism
+D|milankovitch|1941|earth.geo|3|Milankovitch cycles (1920–41)|orbit paces the ice ages; confirmed 1976
+X|age_earth|1956|earth.geo|2|Age of the Earth: 4.55 billion years (Patterson, 1956)|lead isotopes in meteorites
+P|tharp|1957|earth.geo|2|Marie Tharp|Lamont (Columbia) · women were barred from research ships|1920–2006|Marie Tharp
+X|ocean_map|1957|earth.geo|2|Map of the Atlantic floor (Tharp & Heezen, 1957)|rift valley along the mid-ocean ridge
+X|keeling|1958|earth.geo|2|Keeling curve (from 1958)|atmospheric CO₂ rises year after year
+D|seafloor|1962|earth.geo|2|Sea-floor spreading (Hess, 1962)|
+X|magnetic_stripes|1963|earth.geo|3|Symmetric magnetic stripes (Vine & Matthews; Morley, 1963)|
+D|plate_tectonics|1967|earth.geo|1|Plate tectonics (1965–68)|Wilson, McKenzie, Morgan, Le Pichon
+D|ozone|1974|earth.geo|3|CFCs destroy ozone (Molina & Rowland, 1974)|Antarctic ozone hole found 1985
+D|alvarez|1980|earth.geo|2|K–Pg impact hypothesis (Alvarez, 1980)|iridium layer; Chicxulub crater confirmed 1991
+M|ipcc|1988|earth.geo|3|IPCC (1988)|
+W|historia_animalium|-340|bio.evo|2|Historia Animalium (Aristotle, c. 340 BC)|observes and classifies ~500 species
+F|fixed_species|-330|bio.evo|3|"Great chain of being": fixed species|from Aristotle to natural theology
+P|linnaeus|1735|bio.evo|2|Carl Linnaeus|Uppsala|1707–1778|Carl Linnaeus
+W|systema|1735|bio.evo|2|Systema Naturae (1735; 10th ed. 1758)|binomial names, nested classification
+W|malthus|1798|bio.evo|3|An Essay on the Principle of Population (Malthus, 1798)|population outruns food supply
+F|lamarck|1809|bio.evo|3|Philosophie zoologique (Lamarck, 1809)|evolution by inheritance of acquired traits
+X|beagle|1831|bio.evo|2|Voyage of HMS Beagle (1831–36)|South America, Galápagos, Australia
+P|darwin|1858|bio.evo|1|Charles Darwin|Down House, Kent|1809–1882|Charles Darwin
+P|wallace|1858|bio.evo|2|Alfred Russel Wallace|Malay Archipelago|1823–1913|Alfred Russel Wallace
+X|linnean1858|1858|bio.evo|3|Joint paper at the Linnean Society (1 July 1858)|
+W|origin|1859|bio.evo|1|On the Origin of Species (1859)|evolution by natural selection
+D|modern_synthesis|1937|bio.evo|2|Modern Synthesis (1930–42)|Fisher, Haldane, Wright → Dobzhansky, Mayr
+W|silent_spring|1962|bio.evo|3|Silent Spring (Rachel Carson, 1962)|DDT in the food chain → environmental movement
+P|margulis|1967|bio.evo|3|Lynn Margulis|Boston · paper rejected by ~15 journals|1938–2011|Lynn Margulis
+D|endosymbiosis|1967|bio.evo|3|Endosymbiosis theory (1967)|mitochondria and chloroplasts were once bacteria
+D|archaea|1977|bio.evo|3|Three domains of life (Woese & Fox, 1977)|inferred from rRNA sequences
+F|spontaneous|-330|bio.cell|3|Spontaneous generation|life arises from non-living matter
+P|hooke|1665|bio.cell|2|Robert Hooke|Royal Society · curator of experiments|1635–1703|Robert Hooke
+W|micrographia|1665|bio.cell|2|Micrographia (1665)|names the "cell", seen in a slice of cork
+X|redi|1668|bio.cell|3|Redi's experiment (1668)|covered meat breeds no maggots
+P|leeuwenhoek|1676|bio.cell|2|Antonie van Leeuwenhoek|Delft · draper who ground his own lenses|1632–1723|Antonie van Leeuwenhoek
+X|animalcules|1676|bio.cell|2|"Animalcules" – microbes (1674–83)|protozoa, bacteria, sperm cells
+D|photosynthesis|1779|bio.cell|3|Photosynthesis (Priestley 1771; Ingenhousz 1779)|plants need light to "restore" the air
+D|cell_theory|1839|bio.cell|1|Cell theory (Schleiden 1838; Schwann 1839)|all living things are made of cells
+D|virchow|1855|bio.cell|3|"Omnis cellula e cellula" (Remak; Virchow, 1855)|cells come only from cells
+X|swan_neck|1861|bio.cell|2|Pasteur's swan-neck flasks (1859–61)|
+D|mitosis|1882|bio.cell|3|Mitosis and chromosomes (Flemming, 1879–82)|
+D|neuron|1888|bio.cell|3|Neuron doctrine (Ramón y Cajal, 1888)|made visible by Golgi's silver stain (1873)
+D|enzymes|1897|bio.cell|3|Cell-free fermentation (Buchner, 1897)|the beginning of biochemistry
+D|virus|1898|bio.cell|3|Viruses (Ivanovsky 1892; Beijerinck 1898)|an agent that passes bacterial filters
+D|ips|2006|bio.cell|3|Induced pluripotent stem cells (Yamanaka, 2006)|
+P|mendel|1866|bio.gen|2|Gregor Mendel|Brno · Augustinian friar|1822–1884|Gregor Mendel
+W|mendel1866|1866|bio.gen|1|Versuche über Pflanzen-Hybriden (1866)|discrete hereditary factors, 3:1 ratios
+D|nuclein|1869|bio.gen|3|Nuclein – DNA (Miescher, 1869)|
+X|rediscovery|1900|bio.gen|2|Rediscovery of Mendel (1900)|de Vries, Correns, Tschermak
+D|chromosome_theory|1902|bio.gen|3|Chromosome theory (Sutton; Boveri, 1902–03)|
+P|morgan|1910|bio.gen|2|Thomas Hunt Morgan|Columbia · the "Fly Room"|1866–1945|Thomas Hunt Morgan
+X|drosophila|1910|bio.gen|2|White-eyed fruit fly (1910)|genes sit on chromosomes; first gene map 1913
+X|griffith|1928|bio.gen|3|Transformation in pneumococci (Griffith, 1928)|
+X|avery|1944|bio.gen|2|DNA is the genetic material (Avery, MacLeod, McCarty, 1944)|
+W|what_is_life|1944|bio.gen|3|What Is Life? (Schrödinger, 1944)|the gene as an "aperiodic crystal" carrying a code
+P|mcclintock|1950|bio.gen|3|Barbara McClintock|Cold Spring Harbor · jumping genes (1948–50); Nobel 1983|1902–1992|Barbara McClintock
+D|chargaff|1950|bio.gen|3|Chargaff's rules (1950)|A = T, G = C
+X|hershey_chase|1952|bio.gen|3|Hershey–Chase experiment (1952)|
+P|franklin_r|1952|bio.gen|2|Rosalind Franklin|King's College London · died at 37, before the 1962 Nobel|1920–1958|Rosalind Franklin
+X|photo51|1952|bio.gen|2|Photo 51 (May 1952)|X-ray diffraction of B-form DNA
+P|crick|1953|bio.gen|2|Francis Crick|Cavendish Laboratory|1916–2004|Francis Crick
+P|watson|1953|bio.gen|2|James Watson|Cavendish Laboratory|1928–2025|James Watson
+D|double_helix|1953|bio.gen|1|DNA double helix (Apr 1953)|
+D|central_dogma|1958|bio.gen|3|Central dogma (Crick, 1958)|DNA → RNA → protein
+X|meselson_stahl|1958|bio.gen|3|Meselson–Stahl experiment (1958)|semi-conservative replication
+D|mrna|1961|bio.gen|3|mRNA and the operon (Jacob, Monod, Brenner, 1961)|
+D|genetic_code|1961|bio.gen|2|Cracking the genetic code (Nirenberg & Matthaei, 1961–66)|
+D|restriction|1970|bio.gen|3|Restriction enzymes (1968–70), reverse transcriptase (1970)|
+I|recombinant|1973|bio.gen|2|Recombinant DNA (Cohen & Boyer, 1973)|
+I|sanger_seq|1977|bio.gen|2|DNA sequencing (Sanger, 1977)|
+I|pcr|1983|bio.gen|2|PCR (Mullis, 1983)|
+M|hgp|2003|bio.gen|2|Human Genome Project (1990–2003)|draft 2001; gapless sequence 2022
+P|doudna|2012|bio.gen|3|Jennifer Doudna|Berkeley|1964–|Jennifer Doudna
+P|charpentier|2012|bio.gen|3|Emmanuelle Charpentier|Umeå|1968–|Emmanuelle Charpentier
+I|crispr|2012|bio.gen|1|CRISPR-Cas9 gene editing (2012)|
+P|hippocrates|-400|med.body|2|Hippocrates|Kos · disease has natural causes, not divine ones|~460–~370 BC|Hippocrates
+F|humors|-400|med.body|3|Four humours|blood, phlegm, yellow bile, black bile
+W|sushruta|-300|med.body|3|Sushruta Samhita (India, date ?)|surgery, reconstruction of the nose
+P|galen|170|med.body|2|Galen|Pergamon → Rome · dissected apes and pigs|129–~216|Galen
+P|razi|900|med.germ|3|al-Razi (Rhazes)|Rayy, Baghdad · told smallpox from measles|~865–~925|Abu Bakr al-Razi
+P|ibn_sina|1025|med.body|2|Ibn Sina (Avicenna)|Persia|~980–1037|Avicenna
+W|qanun|1025|med.body|2|al-Qānūn fī al-Ṭibb – Canon of Medicine (1025)|medical textbook in Europe until the 17th century
+D|pulmonary|1242|med.body|3|Pulmonary circulation (Ibn al-Nafis, 1242)|blood passes through the lungs, not the heart wall
+F|miasma|1350|med.germ|3|Miasma theory|epidemics come from "bad air"
+P|vesalius|1543|med.body|2|Andreas Vesalius|Padua|1514–1564|Andreas Vesalius
+W|fabrica|1543|med.body|2|De humani corporis fabrica (1543)|human anatomy from dissection; corrects ~200 errors of Galen
+P|harvey|1628|med.body|2|William Harvey|London · trained in Padua|1578–1657|William Harvey
+W|de_motu|1628|med.body|1|De Motu Cordis (1628)|the heart pumps blood round a closed circuit
+X|capillaries|1661|med.body|3|Capillaries (Malpighi, 1661)|the missing link in Harvey's circuit
+X|variolation|1721|med.germ|3|Variolation|China, India, Ottomans → England 1721 (Lady Montagu)
+X|lind|1747|med.body|3|Controlled trial on scurvy (Lind, 1747)|
+P|jenner|1796|med.germ|2|Edward Jenner|Berkeley, Gloucestershire|1749–1823|Edward Jenner
+I|vaccine|1796|med.germ|1|Smallpox vaccine (1796)|
+I|anesthesia|1846|med.body|2|Ether anaesthesia (Morton, 1846)|
+X|semmelweis|1847|med.germ|3|Semmelweis: handwashing cuts childbed fever (1847)|rejected by the profession
+P|snow|1854|med.germ|3|John Snow|London|1813–1858|John Snow
+X|broad_street|1854|med.germ|2|Broad Street cholera map (1854)|the birth of epidemiology
+P|pasteur|1857|med.germ|2|Louis Pasteur|Lille, Paris|1822–1895|Louis Pasteur
+P|nightingale|1858|med.body|3|Florence Nightingale|Crimean death statistics → hospital reform|1820–1910|Florence Nightingale
+D|germ_theory|1865|med.germ|1|Germ theory of disease (1860s–80s)|microbes cause fermentation, decay and disease
+I|antisepsis|1867|med.germ|2|Antiseptic surgery (Lister, 1867)|
+P|koch|1882|med.germ|2|Robert Koch|Berlin|1843–1910|Robert Koch
+D|koch_tb|1882|med.germ|2|Tubercle bacillus and Koch's postulates (1882)|anthrax 1876 · cholera 1883
+D|immunology|1890|med.germ|3|Immunology (1882–1900)|phagocytes (Metchnikoff), antitoxins (Behring, Kitasato), Ehrlich
+I|xray_med|1896|med.body|3|Diagnostic X-rays (1896)|
+D|blood_groups|1901|med.body|3|ABO blood groups (Landsteiner, 1901)|
+I|insulin|1922|med.body|2|Insulin (Banting, Best, Collip, Macleod, 1921–22)|
+P|fleming|1928|med.germ|2|Alexander Fleming|St Mary's, London|1881–1955|Alexander Fleming
+X|penicillin|1928|med.germ|1|Penicillin (1928)|
+I|penicillin_prod|1941|med.germ|2|Penicillin becomes a drug (Florey, Chain, Heatley, 1940–41)|mass-produced in the US, 1943–45
+X|rct|1948|med.body|2|Randomised controlled trial (MRC, 1948)|streptomycin for tuberculosis; Bradford Hill
+X|hela|1951|med.body|3|HeLa cell line (1951)|taken from Henrietta Lacks without consent
+I|polio|1955|med.germ|2|Polio vaccines (Salk 1955; Sabin 1961)|
+P|tu|1972|med.germ|3|Tu Youyou|Beijing · artemisinin for malaria (1972), a clue from an ancient text|1930–|Tu Youyou
+I|imaging|1973|med.body|3|CT (1971) and MRI (1973–77)|
+I|monoclonal|1975|med.germ|3|Monoclonal antibodies (Köhler & Milstein, 1975)|
+M|smallpox_erad|1980|med.germ|2|Smallpox eradicated (WHO, 1980)|last natural case: 1977
+D|hiv|1983|med.germ|3|HIV (Barré-Sinoussi & Montagnier, 1983)|combination antiretroviral therapy 1996
+P|kariko|2005|med.germ|3|Katalin Karikó|Pennsylvania · years without grant funding|1955–|Katalin Karikó
+D|mod_mrna|2005|med.germ|2|Nucleoside-modified mRNA (Karikó & Weissman, 2005)|
+I|mrna_vaccine|2020|med.germ|2|COVID-19 mRNA vaccines (Dec 2020)|
+I|crispr_therapy|2023|med.body|3|First approved CRISPR therapy (Casgevy, 2023)|for sickle-cell disease
+I|pascaline|1642|cs.hw|3|Mechanical calculators: Pascal (1642), Leibniz (1673)|
+I|jacquard|1804|cs.hw|3|Jacquard loom (1804)|controlled by punched cards
+P|babbage|1837|cs.hw|2|Charles Babbage|London|1791–1871|Charles Babbage
+I|analytical|1837|cs.hw|2|Analytical Engine (designed 1837)|memory, processor, branching; never built
+P|lovelace|1843|cs.theory|2|Ada Lovelace|London|1815–1852|Ada Lovelace
+W|lovelace_notes|1843|cs.theory|2|Notes on the Analytical Engine (1843)|first program; a machine could handle symbols, not just numbers
+P|boole|1854|cs.theory|3|George Boole|Cork · self-taught|1815–1864|George Boole
+W|laws_thought|1854|cs.theory|2|An Investigation of the Laws of Thought (1854)|logic becomes an algebra of 0 and 1
+P|turing|1936|cs.theory|2|Alan Turing|Cambridge → Bletchley → Manchester|1912–1954|Alan Turing
+W|turing1936|1936|cs.theory|1|On Computable Numbers (1936)|universal Turing machine; halting problem
+D|church|1936|cs.theory|3|Lambda calculus (Church, 1936)|Church–Turing thesis
+P|shannon|1937|cs.theory|2|Claude Shannon|MIT → Bell Labs|1916–2001|Claude Shannon
+W|shannon1937|1937|cs.theory|2|A Symbolic Analysis of Relay and Switching Circuits (1937)|circuits carry out Boolean algebra
+D|mcculloch|1943|cs.theory|3|Artificial neuron (McCulloch & Pitts, 1943)|
+M|bletchley|1943|cs.hw|2|Bletchley Park: Bombe (1940), Colossus (1943–44)|breaking Enigma and Lorenz
+I|eniac|1945|cs.hw|2|ENIAC (1945)|electronic, general-purpose; Eckert & Mauchly
+P|von_neumann|1945|cs.hw|2|John von Neumann|Budapest → Princeton|1903–1957|John von Neumann
+W|edvac|1945|cs.hw|2|First Draft of a Report on the EDVAC (1945)|stored-program architecture
+I|transistor|1947|cs.hw|1|Transistor (Bell Labs, Dec 1947)|Bardeen, Brattain, Shockley
+W|shannon1948|1948|cs.theory|1|A Mathematical Theory of Communication (1948)|bit, entropy, channel capacity
+W|turing1950|1950|cs.theory|3|Computing Machinery and Intelligence (1950)|"can machines think?"
+P|hopper|1952|cs.hw|3|Grace Hopper|US Navy · A-0 compiler (1952), COBOL|1906–1992|Grace Hopper
+M|dartmouth|1956|cs.theory|2|Dartmouth workshop (1956)|names the field "artificial intelligence"
+I|perceptron|1958|cs.theory|3|Perceptron (Rosenblatt, 1958)|
+I|ic|1958|cs.hw|2|Integrated circuit (Kilby 1958; Noyce 1959)|
+D|packet|1964|cs.hw|3|Packet switching (Baran 1964; Davies 1965)|
+D|moore|1965|cs.hw|3|Moore's law (1965)|
+I|arpanet|1969|cs.hw|2|ARPANET (1969)|
+I|microprocessor|1971|cs.hw|2|Intel 4004 microprocessor (1971)|
+D|np|1971|cs.theory|3|NP-completeness (Cook 1971; Karp 1972; Levin)|
+I|tcpip|1974|cs.hw|2|TCP/IP (Cerf & Kahn, 1974)|ARPANET switches over on 1 Jan 1983
+D|public_key|1977|cs.theory|2|Public-key cryptography|Diffie–Hellman 1976 · RSA 1977
+P|hinton|1986|cs.theory|3|Geoffrey Hinton|Toronto|1947–|Geoffrey Hinton
+D|backprop|1986|cs.theory|2|Backpropagation (Rumelhart, Hinton, Williams, 1986)|
+I|www|1989|cs.hw|1|World Wide Web (Berners-Lee, CERN, 1989–91)|
+D|shor|1994|cs.theory|3|Shor's algorithm (1994)|a quantum computer could break RSA
+X|imagenet|2009|cs.theory|3|ImageNet (Fei-Fei Li, 2009)|
+X|alexnet|2012|cs.theory|2|AlexNet (2012)|deep learning + GPUs win ImageNet by a wide margin
+X|alphago|2016|cs.theory|3|AlphaGo beats Lee Sedol (2016)|
+W|transformer|2017|cs.theory|2|Attention Is All You Need (2017)|the Transformer architecture
+X|alphafold|2020|cs.theory|1|AlphaFold 2 (2020)|protein structures predicted to near-experimental accuracy
+I|llm|2022|cs.theory|2|Large language models|GPT-3 2020 · ChatGPT 2022
+I|antikythera|-100|tools.obs|3|Antikythera mechanism (2nd–1st c. BC)|gears compute the positions of the heavens
+I|paper|105|tools.tech|2|Paper (Cai Lun, c. 105)|reaches the Islamic world in the 8th c., Europe in the 12th
+I|astrolabe|800|tools.obs|3|Astrolabe (Greek → Islamic, 8th c. on)|measures star altitude, time, latitude
+I|gunpowder|850|tools.tech|3|Gunpowder (China, 9th c.)|
+I|movable_type|1040|tools.tech|3|Bi Sheng's movable type (c. 1040)|
+I|compass|1088|tools.obs|3|Magnetic compass (China 11th c.; Europe c. 1190)|
+I|eyeglasses|1286|tools.obs|3|Eyeglasses (Italy, c. 1286)|the lens-grinding trade is born
+I|printing|1450|tools.tech|1|Gutenberg's printing press (c. 1450)|
+I|telescope|1608|tools.obs|1|Telescope (Lipperhey 1608; Galileo 1609)|
+I|microscope|1620|tools.obs|1|Microscope (c. 1590–1620)|compound: Janssen?, Drebbel · single lens: Leeuwenhoek
+I|barometer|1643|tools.obs|3|Mercury barometer (Torricelli, 1643)|a vacuum can be made
+I|pendulum|1656|tools.obs|2|Pendulum clock (Huygens, 1656)|error falls from ~15 minutes to ~15 seconds a day
+I|air_pump|1659|tools.obs|2|Air pump (Guericke 1650; Boyle & Hooke 1659)|
+I|newcomen|1712|tools.tech|2|Newcomen steam engine (1712)|pumps water out of mines
+I|leyden|1745|tools.obs|3|Leyden jar (1745–46)|stores electric charge
+I|chronometer|1761|tools.obs|2|Marine chronometer H4 (Harrison, 1761)|
+I|watt|1769|tools.tech|1|Watt's steam engine (idea 1765; patent 1769)|separate condenser: ~75% less coal
+I|voltaic|1800|tools.tech|2|Voltaic pile (1800)|the first steady electric current
+I|achromatic|1830|tools.obs|3|Achromatic microscope (J. J. Lister, 1830)|no colour fringes, sharp images
+I|vacuum_tube|1857|tools.obs|2|Discharge tubes: Geissler (1857), Crookes (1870s)|
+I|spectroscope|1859|tools.obs|2|Spectroscope|Fraunhofer lines 1814 · Kirchhoff & Bunsen 1859–60
+I|interferometer|1881|tools.obs|3|Michelson interferometer (1881)|
+I|radio|1895|tools.tech|3|Wireless telegraphy (Marconi, 1895–1901)|
+I|triode|1906|tools.tech|3|Triode vacuum tube (De Forest, 1906)|amplification → electronics
+I|cloud_chamber|1911|tools.obs|3|Wilson cloud chamber (1911)|makes single particle tracks visible
+I|xray_cryst|1912|tools.obs|2|X-ray crystallography (Laue 1912; the Braggs 1913)|
+I|hooker|1917|tools.obs|3|100-inch Hooker telescope, Mount Wilson (1917)|
+I|sonar|1925|tools.obs|3|Echo sounding – sonar (1914–25)|
+I|cyclotron|1931|tools.obs|2|Cyclotron (Lawrence, 1930–32)|Cockcroft & Walton split the nucleus, 1932
+I|electron_micro|1931|tools.obs|2|Electron microscope (Ruska & Knoll, 1931)|
+I|radio_astro|1932|tools.obs|2|Radio astronomy (Jansky 1932; Reber 1937)|
+I|radar|1940|tools.tech|2|Radar and the cavity magnetron (1935–40)|
+I|v2|1944|tools.tech|3|V-2 rocket (1944)|
+I|nmr|1946|tools.obs|3|Nuclear magnetic resonance (Rabi 1938; Bloch, Purcell 1946)|
+I|radiocarbon|1949|tools.obs|3|Radiocarbon dating (Libby, 1949)|
+I|laser|1960|tools.tech|2|Maser (Townes, 1954) → laser (Maiman, 1960)|
+I|ccd|1969|tools.obs|3|CCD image sensor (Boyle & Smith, 1969)|
+I|gps|1978|tools.tech|3|GPS (1978–95)|
+I|hst|1990|tools.obs|2|Hubble Space Telescope (1990)|
+I|ngs|2005|tools.obs|3|Next-generation sequencing (2005–)|a genome falls from $100 million to ~$1,000
+I|lhc|2008|tools.obs|2|Large Hadron Collider (CERN, 2008)|
+I|jwst|2021|tools.obs|2|James Webb Space Telescope (launched 25 Dec 2021)|

@@ -1,0 +1,254 @@
+# TYPE|from|to|label
+# au author · pre prerequisite · inf influence · tool enabling instrument · data data for
+# ctx+ context that pushed · ctx- context that hindered · ref refutes/replaces (new -> old)
+# uni unifies/generalises · men teacher -> student · col collaborators · sim simultaneous / priority dispute
+# a "?" after TYPE marks a disputed link (drawn dashed, label ends with ?)
+
+inf|shen_kuo|compass|earliest account of the needle and its deviation from true north
+pre|strata|theory_earth|rock layers record time
+pre|strata|smith_map|the same order of strata over wide areas
+pre|strata|extinction|each layer has its own set of fossils
+au|hutton|theory_earth|
+ref|theory_earth|young_earth|cycles of erosion and uplift need almost limitless time
+ref|extinction|fixed_species|species can vanish for good
+data|anning|origin|ancient sea reptiles: life was once very different
+pre|theory_earth|principles_geology|processes seen today suffice to explain the past
+pre|smith_map|principles_geology|dating rock layers by fossils
+au|lyell|principles_geology|
+inf|principles_geology|beagle|Darwin takes volume 1 aboard
+inf|humboldt|beagle|the "Personal Narrative" makes Darwin long to travel
+pre|principles_geology|origin|deep time + gradual change, applied to living things
+pre|ice_age|greenhouse|Arrhenius wants to explain the ice ages
+pre|ice_age|milankovitch|ice ages are real → look for an astronomical rhythm
+au|wegener|drift|
+pre|radiometric|age_earth|the uranium–lead method
+pre|radiometric|radiocarbon|same principle, for organic remains under 50,000 years
+tool|sonar|ocean_map|millions of depth soundings
+au|tharp|ocean_map|
+pre|drift|seafloor|the mechanism Wegener lacked
+data|ocean_map|seafloor|a rift valley runs along the ridge
+pre|seafloor|magnetic_stripes|if the floor spreads, the rock must record magnetic reversals
+data|magnetic_stripes|plate_tectonics|the sea floor is a magnetic tape moving both ways
+pre|seafloor|plate_tectonics|crust is born at ridges and sinks at trenches
+uni|drift|plate_tectonics|drift + spreading + earthquakes and volcanoes
+pre|greenhouse|keeling|need for precise, continuous CO₂ measurements
+data|keeling|ipcc|evidence that humans are raising CO₂
+pre|extinction|alvarez|mass extinctions need a cause
+tool|slow_neutrons|alvarez|neutron activation detects iridium at parts per billion
+au|aristotle|historia_animalium|
+inf|historia_animalium|fixed_species|each species has a fixed "essence"
+pre|historia_animalium|systema|classification by shared characters
+inf|fixed_species|systema|Linnaeus: species were created and do not change
+au|linnaeus|systema|
+pre|systema|origin|the nested system looks like a family tree
+ref|lamarck|fixed_species|species change over time
+inf|lamarck|origin|the idea of evolution came first; the mechanism was wrong
+inf|malthus|darwin|read in 1838: struggle for existence → selection
+inf|malthus|wallace|recalls Malthus during a malarial fever (1858)
+data|beagle|darwin|five years of observing: Galápagos, South American fossils
+tool|chronometer|beagle|22 chronometers on board to fix longitudes
+sim|darwin|wallace|both arrive at natural selection
+au|darwin|linnean1858|
+au|wallace|linnean1858|
+pre|linnean1858|origin|Wallace's letter forces Darwin to write fast
+au|darwin|origin|
+ref|origin|fixed_species|species share ancestors and change gradually
+uni|origin|modern_synthesis|Darwin + Mendel + population mathematics
+pre|drosophila|modern_synthesis|small Mendelian mutations: raw material for selection
+pre|statistics|modern_synthesis|population genetics (Fisher, 1930)
+ref|modern_synthesis|lamarck|acquired characters are not inherited
+au|margulis|endosymbiosis|
+tool|electron_micro|endosymbiosis|mitochondria have a double membrane and their own DNA
+inf|genetic_code|archaea|molecular sequences become an evolutionary clock
+tool|microscope|micrographia|improved compound microscope, ~50×
+au|hooke|micrographia|
+inf?|micrographia|leeuwenhoek|saw Hooke's book in London (1668)
+au|leeuwenhoek|animalcules|
+tool|microscope|animalcules|self-made single lens magnifying ~270×
+ref|redi|spontaneous|maggots hatch from flies' eggs, not from meat
+pre|oxygen|photosynthesis|plants give off the "good air": oxygen
+pre|microscope|achromatic|chromatic and spherical aberration removed
+tool|achromatic|cell_theory|the cell nucleus seen clearly
+pre|micrographia|cell_theory|Hooke's "cell", 170 years on, becomes the unit of life
+pre|cell_theory|virchow|where do new cells come from?
+ref|virchow|spontaneous|cells arise only from cells
+ref|virchow|humors|disease lies in cells, not in humours
+au|pasteur|swan_neck|
+ref|swan_neck|spontaneous|sterilised broth stays free of microbes
+pre|virchow|mitosis|the act of cell division itself observed
+pre|cell_theory|neuron|the brain too is made of separate cells
+ref|enzymes|vitalism|fermentation is just chemistry: no "vital force" needed
+pre|swan_neck|enzymes|Pasteur: fermentation needs living cells; Buchner shows otherwise
+pre|germ_theory|virus|an agent smaller than any bacterium
+pre|recombinant|ips|four genes inserted into adult cells
+inf|doppler|mendel|studied physics under Doppler in Vienna: experiment, counting, ratios
+au|mendel|mendel1866|
+pre|mendel1866|rediscovery|ignored for 34 years
+pre|rediscovery|chromosome_theory|Mendel's factors behave exactly like chromosomes
+pre|mitosis|chromosome_theory|chromosomes are shared out equally at division
+pre|chromosome_theory|drosophila|experimental proof sought in flies
+au|morgan|drosophila|
+pre|drosophila|mcclintock|cytogenetics, carried out on maize
+pre|drosophila|avery|genes are real objects on chromosomes: made of what?
+pre|griffith|avery|the hunt for the "transforming principle"
+pre|nuclein|avery|DNA known since 1869 but thought too simple
+inf|what_is_life|crick|draws physicists into biology
+inf|what_is_life|watson|read as a student: resolved to find the gene's secret
+pre|avery|chargaff|if DNA is the gene, its composition must differ between species
+pre|avery|hershey_chase|checked again with bacteriophage
+pre|virus|hershey_chase|bacteriophage as the experimental model
+tool|cyclotron|hershey_chase|isotopes ³²P and ³⁵S label DNA and protein
+tool|xray_cryst|photo51|X-ray diffraction from DNA fibres
+au|franklin_r|photo51|
+pre|avery|double_helix|DNA is worth solving
+data|photo51|double_helix|an X pattern ⇒ a helix; shown to Watson without Franklin's knowledge
+data|chargaff|double_helix|A = T, G = C ⇒ base pairing
+au|crick|double_helix|
+au|watson|double_helix|
+au|crick|central_dogma|
+pre|double_helix|meselson_stahl|do the two strands separate as templates?
+pre|double_helix|central_dogma|the base sequence is the information
+pre|central_dogma|mrna|a messenger molecule is needed
+pre|central_dogma|genetic_code|which base triplet means which amino acid?
+pre|mrna|genetic_code|synthetic poly-U RNA → phenylalanine
+inf|shannon1948|genetic_code|the language of "code" and "information" (Gamow, 1954)
+pre|genetic_code|recombinant|a universal code: one species' gene works in another
+tool|restriction|recombinant|DNA "scissors" + ligase
+pre|recombinant|sanger_seq|cloned DNA to read
+pre|recombinant|pcr|synthetic primers and polymerases already to hand
+pre|sanger_seq|hgp|reading sequences → reading a whole genome
+tool|pcr|hgp|copies the stretch of DNA to be read
+tool|ic|hgp|automated sequencers + computers to assemble the reads
+pre|sanger_seq|ngs|millions of fragments read in parallel
+pre|hgp|ngs|a reference genome to align short reads against
+pre|sanger_seq|crispr|sequencing bacteria reveals the CRISPR repeats
+inf|restriction|crispr|both are bacterial immune systems against phage
+au|doudna|crispr|
+au|charpentier|crispr|
+pre|crispr|crispr_therapy|edits the patient's own blood stem cells
+tool|xray_cryst|alphafold|170,000 experimental structures (PDB) as training data
+pre|hgp|alphafold|hundreds of millions of protein sequences reveal co-evolution
+au|hippocrates|humors|
+inf|four_elements|humors|4 elements ↔ 4 humours
+pre|humors|galen|systematised into standard medicine
+inf|hippocrates|galen|Galen saw himself as Hippocrates' heir
+inf|sushruta|razi|Indian medical texts translated into Arabic (8th–9th c.)
+inf|razi|ibn_sina|tradition of clinical case observation
+pre|galen|qanun|Galenic medicine + Persian and Indian pharmacy
+inf|aristotle|ibn_sina|Aristotle's natural philosophy
+au|ibn_sina|qanun|
+ref|pulmonary|galen|blood does not seep through the heart wall
+inf?|pulmonary|de_motu|via Servetus and Colombo at Padua
+pre|galen|fabrica|Galen's books are the standard to check against
+au|vesalius|fabrica|
+ref|fabrica|galen|Galen dissected apes, not humans
+inf|fabrica|harvey|Padua's anatomical tradition (Fabricius: valves in veins)
+au|harvey|de_motu|
+ref|de_motu|galen|the heart pumps the same blood round; the liver does not keep making it
+pre|de_motu|capillaries|where do arteries join veins?
+tool|microscope|capillaries|looking at a frog's lung
+pre|variolation|vaccine|known: a mild attack gives lifelong protection
+au|jenner|vaccine|
+pre|vaccine|immunology|why does vaccination work?
+pre|vaccine|smallpox_erad|vaccine + ring-vaccination strategy
+pre|vaccine|polio|the principle of vaccination extended to other diseases
+pre|fixed_air|anesthesia|gas chemistry: N₂O (Davy, 1799), ether
+pre|anesthesia|antisepsis|longer operations → infection becomes the main barrier
+inf|semmelweis|germ_theory|right numbers, but no theory to make people believe them
+au|snow|broad_street|
+ref|broad_street|miasma|cholera spreads in water, not "bad air"
+inf|nightingale|antisepsis|sanitary reform of hospitals
+au|pasteur|germ_theory|
+pre|swan_neck|germ_theory|microbes come from the air; they do not arise by themselves
+tool|achromatic|germ_theory|bacteria can be seen clearly
+ref|germ_theory|miasma|specific microbes cause disease, not "air"
+pre|germ_theory|antisepsis|Lister reads Pasteur → carbolic spray
+pre|germ_theory|koch_tb|one disease, one germ: hunt them one by one
+au|koch|koch_tb|
+sim|pasteur|koch|Franco-German rivals after the war of 1870
+pre|koch_tb|immunology|bacterial toxins and how the body resists them
+pre|immunology|blood_groups|antigen–antibody clumping reactions
+pre|immunology|monoclonal|each B cell makes a single antibody
+pre|enzymes|insulin|biochemistry: extracting active substances from tissue
+pre|koch_tb|penicillin|technique of culturing on agar plates
+au|fleming|penicillin|
+pre|penicillin|penicillin_prod|neglected for more than ten years
+pre|penicillin_prod|rct|the antibiotic age: drugs must be tested properly
+pre|lind|rct|comparing treated groups with controls
+pre|statistics|rct|Fisher's randomisation
+pre|virus|polio|polio is caused by a virus (Landsteiner, 1908)
+tool|hela|polio|virus grown in human cells to test the vaccine
+pre|xray_med|imaging|from projection to cross-sectional imaging
+tool|nmr|imaging|NMR → MRI
+tool|ic|imaging|computers reconstruct the slices
+pre|restriction|hiv|reverse transcriptase: a retrovirus can be recognised
+au|kariko|mod_mrna|
+pre|mrna|mod_mrna|foreign mRNA inflames → swap uridine for pseudouridine
+pre|mod_mrna|mrna_vaccine|mRNA no longer destroyed by the immune system
+tool|ngs|mrna_vaccine|virus sequence published on 11 January 2020
+pre|pascaline|analytical|calculating with gears
+ctx+|industrial|jacquard|patterned silk weaving calls for automation
+tool|jacquard|analytical|punched cards as the program
+au|babbage|analytical|
+col|babbage|lovelace|in correspondence from 1833
+pre|analytical|lovelace_notes|translation of and notes on Menabrea's paper
+au|lovelace|lovelace_notes|
+au|boole|laws_thought|
+pre|laws_thought|shannon1937|the 0/1 algebra matches switches on/off
+au|shannon|shannon1937|
+au|shannon|shannon1948|
+au|turing|turing1936|
+sim|turing1936|church|two definitions of "computable" that turn out equal
+inf|turing1936|mcculloch|the neuron as a logic gate
+inf|turing|bletchley|designed the Bombe
+pre|bletchley|turing1950|experience of machines that "reason" at code-breaking
+au|turing|turing1950|
+inf|lovelace_notes|turing1950|"Lady Lovelace's objection": machines originate nothing
+tool|triode|eniac|17,468 vacuum tubes
+pre|turing1936|edvac|universal machine: programs are data too
+pre|shannon1937|edvac|design of digital logic circuits
+pre|mcculloch|edvac|von Neumann borrows neuron notation to describe circuits
+pre|eniac|edvac|the Eckert–Mauchly team's idea; only von Neumann's name on the report
+au|von_neumann|edvac|
+pre|edvac|hopper|stored-program machines → need for software
+tool|triode|radar|sending and receiving powerful radio pulses
+tool|triode|radio_astro|receivers that amplify signals from the sky
+tool|radar|nmr|radio and microwave techniques
+tool|radar|transistor|pure germanium and silicon crystals for radar detectors
+pre|band_theory|transistor|understanding semiconductors, doping, junctions
+pre|transistor|ic|many transistors on one piece of semiconductor
+pre|ic|moore|components per chip double at a steady rate
+pre|ic|microprocessor|a whole processor on one chip
+pre|turing1950|dartmouth|the question becomes a research programme
+inf|shannon1948|dartmouth|Shannon is a co-organiser
+pre|mcculloch|perceptron|an artificial neuron with learnable weights
+inf|dartmouth|perceptron|the first wave of AI
+pre|perceptron|backprop|one layer cannot learn XOR → several layers needed
+pre|calculus|backprop|the chain rule
+au|hinton|backprop|
+au|hinton|alexnet|
+pre|packet|arpanet|data cut into packets that find their own route
+pre|arpanet|tcpip|joining different networks together
+pre|tcpip|www|the Internet as infrastructure
+tool|laser|www|optical fibre carries the Internet
+pre|turing1936|np|the Turing machine as a yardstick of difficulty
+pre|np|public_key|one-way functions: easy to multiply, hard to factor
+pre|disquisitiones|public_key|modular arithmetic
+pre|public_key|www|encryption → commerce online
+pre|public_key|shor|RSA rests on the difficulty of factoring
+tool|www|imagenet|images from the web, labelled by crowd workers
+data|imagenet|alexnet|1.2 million labelled images
+pre|backprop|alexnet|trains a network of 8 layers and 60 million parameters
+tool|microprocessor|alexnet|GPUs: matrix multiplication in parallel
+pre|alexnet|alphago|deep networks evaluate board positions
+pre|alexnet|transformer|the deep-learning boom of 2012–17
+pre|transformer|llm|pre-training on enormous amounts of text
+tool|www|llm|web text as training data
+pre|shannon1948|llm|a probabilistic model that predicts the next symbol
+pre|transformer|alphafold|the attention mechanism
+pre|alphago|alphafold|DeepMind turns from games to science
+tool|paper|printing|a cheap material to print on, replacing parchment
+inf?|movable_type|printing|did East Asian printing techniques reach Europe
+tool|pendulum|greenwich|clocks accurate enough to time star transits
+pre|pendulum|chronometer|a pendulum fails at sea → a new mechanism
+tool|ccd|hst|digital cameras replace film

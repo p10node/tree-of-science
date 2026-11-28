@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Check and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: .bun-version
+
+      - run: bun install --frozen-lockfile
+
+      # The layout must keep its promises (no overlap, no shared track), and the generated files in
+      # public/data must be what generator/data produces.
+      - name: Check the data
+        run: |
+          python3 --version
+          bun run data:check
+
+      - name: Type-check and build
+        run: bun run build
+
+      - name: Check the links of the build
+        run: bun run scripts/check-links.ts
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: dist
+          if-no-files-found: error
+          retention-days: 14
+
+  deploy:
+    name: Deploy to Cloudflare Pages
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      PAGES_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT || 'science-p10node' }}
+    steps:
+      # Without the two secrets the job ends here, green, with a warning: a fork or a fresh clone of the
+      # repository can run CI without a Cloudflare account.
+      - name: Look for the Cloudflare secrets
+        id: cloudflare
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning title=Not deployed::The secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are not set. See README, Deploying."
+          fi
+
+      - uses: actions/download-artifact@v8
+        if: steps.cloudflare.outputs.ready == 'true'
+        with:
+          name: site
+          path: dist
+
+      - name: Create the Pages project if it is not there yet
+        if: steps.cloudflare.outputs.ready == 'true'
+        run: npx --yes wrangler@4 pages project create "$PAGES_PROJECT" --production-branch main || echo "The project exists already."
+
+      - name: Deploy
+        if: steps.cloudflare.outputs.ready == 'true'
+        run: npx --yes wrangler@4 pages deploy dist --project-name "$PAGES_PROJECT" --branch main --commit-hash "$GITHUB_SHA"

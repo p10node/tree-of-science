@@ -1,0 +1,163 @@
+# KIND|id|year|band|tier|title|sub            (P adds |life|wikipedia title)
+# KIND: P person · W work · D discovery/theory · F superseded theory · X key experiment/observation
+#       I invention/instrument · M institutional milestone · E context event
+# year = where the node sits on the time axis (negative = BC). People sit at the year of their main contribution.
+
+E|writing|-3200|ctx.ev|2|Writing appears (c. 3200 BC)|Sumer, Egypt: knowledge outlives its authors
+E|state_needs|-2000|ctx.ev|3|Needs of farming states|calendars, taxes, land survey, building
+M|academy|-387|ctx.inst|3|Plato's Academy (c. 387 BC)|Aristotle's Lyceum (c. 335 BC)
+M|alexandria|-300|ctx.inst|2|Mouseion & Library of Alexandria (3rd c. BC)|research centre of the Hellenistic world
+M|house_wisdom|820|ctx.inst|2|Bayt al-Hikma, Baghdad (9th c.)|translation movement: Greek, Indian, Persian → Arabic
+M|toledo|1150|ctx.inst|2|Toledo translators (12th c.)|Arabic → Latin: Gerard of Cremona
+M|universities|1200|ctx.inst|2|Medieval universities|Bologna 1088 · Paris c. 1150 · Oxford c. 1167
+E|mongol|1258|ctx.ev|3|Mongols take Baghdad (1258)|libraries destroyed; Hülegü then funds astronomy
+E|black_death|1347|ctx.ev|2|Black Death (1347–51)|Europe loses a third to half of its people
+E|renaissance|1420|ctx.ev|3|Italian Renaissance (15th–16th c.)|humanism, perspective, recovery of ancient texts
+E|constantinople|1453|ctx.ev|2|Fall of Constantinople (1453)|Greek scholars and manuscripts move to Italy
+E|exploration|1492|ctx.ev|2|Ocean voyages|Columbus 1492 · da Gama 1498 · Magellan 1519–22
+E|reformation|1517|ctx.ev|3|Reformation (1517)|intellectual authority is no longer single
+E|patronage|1575|ctx.ev|3|Court patronage (16th–17th c.)|Frederick II of Denmark, Rudolf II, the Medici
+M|gregorian|1582|ctx.inst|3|Gregorian calendar reform (1582)|the Church needs accurate astronomy
+E|galileo_trial|1633|ctx.ev|2|Trial of Galileo (1633)|forced to recant; house arrest for life
+M|royal_society|1660|ctx.inst|1|Royal Society (1660)|"Nullius in verba" · Philosophical Transactions 1665
+E|plague1665|1665|ctx.ev|3|Great Plague of London (1665–66)|Cambridge University closes
+M|acad_sciences|1666|ctx.inst|3|Académie royale des sciences (1666)|the state pays salaries to scientists
+M|greenwich|1675|ctx.inst|3|Paris (1667) and Greenwich (1675) observatories|Greenwich founded to find longitude at sea
+M|longitude_act|1714|ctx.inst|3|Longitude Act (1714)|prize of up to £20,000
+E|encyclopedie|1751|ctx.ev|3|Enlightenment: the Encyclopédie (1751–72)|Diderot, d'Alembert
+E|industrial|1770|ctx.ev|1|Industrial Revolution (c. 1760–1840)|coal, steam, textiles, iron
+E|french_rev|1789|ctx.ev|2|French Revolution (1789)|privileges abolished, measures standardised
+M|polytechnique|1794|ctx.inst|3|École Polytechnique (1794)|trains engineers steeped in mathematics
+M|metric|1799|ctx.inst|3|Metric system (1795–99)|units taken from nature, shared by all
+M|berlin_univ|1810|ctx.inst|3|University of Berlin (1810)|Humboldt's model: teaching joined to research
+M|nobel|1901|ctx.inst|2|First Nobel Prizes (1901)|
+E|ww1|1914|ctx.ev|2|World War I (1914–18)|poison gas (Haber); Moseley, Schwarzschild die
+M|bell_labs|1925|ctx.inst|2|Bell Labs (1925)|the largest industrial research laboratory
+M|solvay1927|1927|ctx.inst|2|Fifth Solvay Conference (1927)|Bohr and Einstein debate quantum theory
+E|nazi1933|1933|ctx.ev|2|1933: purge of German universities|a wave of Jewish scientists emigrates
+E|ww2|1939|ctx.ev|1|World War II (1939–45)|radar, codes, penicillin, the atomic bomb
+E|einstein_letter|1939|ctx.ev|3|Einstein–Szilárd letter to Roosevelt (Aug 1939)|
+M|manhattan|1942|ctx.inst|1|Manhattan Project (1942–46)|~130,000 people; Los Alamos, Oak Ridge, Hanford
+W|endless_frontier|1945|ctx.inst|2|Science, the Endless Frontier (V. Bush, 1945)|federal funding of basic research → NSF 1950
+E|cold_war|1947|ctx.ev|2|Cold War (1947–91)|arms race and space race
+M|cern|1954|ctx.inst|2|CERN (1954)|12 West European states share one accelerator lab
+M|igy|1957|ctx.inst|3|International Geophysical Year (1957–58)|67 countries measure the Earth together
+E|sputnik|1957|ctx.ev|2|Sputnik 1 (4 Oct 1957)|
+M|nasa_arpa|1958|ctx.inst|3|NASA and ARPA (1958)|
+M|asilomar|1975|ctx.inst|3|Asilomar Conference (1975)|scientists set their own biosafety rules
+E|covid|2020|ctx.ev|2|COVID-19 pandemic (2020–)|
+M|nobel2024|2024|ctx.inst|3|2024 Nobel Prizes for AI|Physics: Hopfield, Hinton · Chemistry: Baker, Hassabis, Jumper
+D|babylon_math|-1800|math.alg|3|Babylonian base-60 arithmetic (c. 1800 BC)|multiplication tables, Pythagorean triples (Plimpton 322)
+D|egypt_math|-1550|math.geo|3|Rhind papyrus (Egypt, c. 1550 BC)|fractions, areas, volumes
+P|pythagoras|-530|math.geo|3|Pythagoras|Croton · "all is number"|~570–~495 BC|Pythagoras
+P|euclid|-300|math.geo|2|Euclid|Alexandria|fl. ~300 BC|Euclid
+W|elements|-300|math.geo|1|Stoicheia – Elements (c. 300 BC)|13 books; the model of proof for 2,000 years
+P|archimedes|-250|math.geo|2|Archimedes|Syracuse · exhaustion, π, lever, buoyancy|~287–212 BC|Archimedes
+P|apollonius|-200|math.geo|3|Apollonius of Perga||~240–~190 BC|Apollonius of Perga
+W|conics|-200|math.geo|3|Kōnika – Conics (c. 200 BC)|ellipse, parabola, hyperbola
+P|aryabhata|499|math.alg|3|Aryabhata|India · Āryabhaṭīya (499): sine table, place value|476–550|Aryabhata
+P|brahmagupta|628|math.alg|2|Brahmagupta|India|~598–~668|Brahmagupta
+W|brahmasphuta|628|math.alg|2|Brāhmasphuṭasiddhānta (628)|rules for computing with zero and negatives
+P|khwarizmi|820|math.alg|2|al-Khwarizmi|Baghdad · his name gives us "algorithm"|~780–~850|Al-Khwarizmi
+W|aljabr|820|math.alg|1|al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr wal-muqābala (c. 820)|systematic solving of equations → "algebra"
+P|fibonacci|1202|math.alg|2|Fibonacci (Leonardo of Pisa)|learned Hindu–Arabic numerals in North Africa|~1170–~1250|Fibonacci
+W|liber_abaci|1202|math.alg|2|Liber Abaci (1202)|brings Hindu–Arabic numerals into European trade
+W|ars_magna|1545|math.alg|3|Ars Magna (Cardano, 1545)|cubic (del Ferro, Tartaglia) and quartic (Ferrari) solved
+D|logarithm|1614|math.alg|2|Logarithms (Napier, 1614)|multiplication becomes addition; Bürgi independently
+P|descartes|1637|math.geo|2|René Descartes|French, lived in Holland · mechanical philosophy|1596–1650|René Descartes
+W|geometrie|1637|math.geo|2|La Géométrie (1637)|analytic geometry: a curve is an equation
+P|fermat|1654|math.alg|3|Pierre de Fermat|Toulouse · number theory, maxima and minima|~1607–1665|Pierre de Fermat
+P|pascal|1654|math.alg|3|Blaise Pascal|Paris · probability, pressure, calculating machine|1623–1662|Blaise Pascal
+D|probability|1654|math.alg|2|Probability theory (Pascal–Fermat letters, 1654)|the problem of points; Huygens' book 1657
+P|leibniz|1684|math.geo|2|Gottfried Wilhelm Leibniz|Hanover · the notation dx, ∫|1646–1716|Gottfried Wilhelm Leibniz
+D|calculus|1687|math.geo|1|Calculus|Newton c. 1665–66 (published late) · Leibniz 1675 (printed 1684)
+W|ars_conjectandi|1713|math.alg|3|Ars Conjectandi (Jacob Bernoulli, 1713)|law of large numbers
+P|euler|1748|math.geo|2|Leonhard Euler|Basel → St Petersburg, Berlin|1707–1783|Leonhard Euler
+D|bayes|1763|math.alg|3|Bayes' theorem (published 1763)|reasoning back from effects to causes
+W|mecanique|1788|math.geo|3|Mécanique analytique (Lagrange, 1788)|mechanics rewritten entirely as analysis
+P|laplace|1799|math.alg|2|Pierre-Simon Laplace|Paris · celestial mechanics, probability|1749–1827|Pierre-Simon Laplace
+P|gauss|1801|math.alg|1|Carl Friedrich Gauss|Göttingen|1777–1855|Carl Friedrich Gauss
+W|disquisitiones|1801|math.alg|2|Disquisitiones Arithmeticae (1801)|modern number theory, modular arithmetic
+D|least_squares|1805|math.alg|3|Least squares (Legendre 1805; Gauss 1809)|handling errors of observation
+P|fourier|1822|math.geo|2|Joseph Fourier|Grenoble, Paris|1768–1830|Joseph Fourier
+W|fourier_heat|1822|math.geo|2|Théorie analytique de la chaleur (1822)|any function is a sum of sine waves
+P|galois|1832|math.alg|2|Évariste Galois|Paris · killed in a duel at 20|1811–1832|Évariste Galois
+D|group_theory|1832|math.alg|2|Group theory (Galois, 1830–32; printed 1846)|Abel 1824: the quintic has no formula in radicals
+P|lobachevsky|1829|math.geo|3|Nikolai Lobachevsky|Kazan|1792–1856|Nikolai Lobachevsky
+P|bolyai|1832|math.geo|3|János Bolyai|Hungary|1802–1860|János Bolyai
+D|noneuclid|1832|math.geo|2|Non-Euclidean geometry|Lobachevsky 1829 · Bolyai 1832 · Gauss unpublished
+P|riemann|1854|math.geo|2|Bernhard Riemann|Göttingen|1826–1866|Bernhard Riemann
+W|riemann_hab|1854|math.geo|1|Über die Hypothesen, welche der Geometrie zu Grunde liegen (1854)|geometry of curved n-dimensional space
+P|cantor|1874|math.alg|2|Georg Cantor|Halle|1845–1918|Georg Cantor
+D|set_theory|1874|math.alg|2|Set theory (1874–97)|there are different sizes of infinity
+W|begriffsschrift|1879|math.alg|3|Begriffsschrift (Frege, 1879)|formal predicate logic
+P|poincare|1890|math.geo|2|Henri Poincaré|Paris · topology, three-body problem|1854–1912|Henri Poincaré
+D|statistics|1900|math.alg|3|Modern statistics (c. 1890–1935)|Galton, K. Pearson, Fisher: correlation, testing
+P|hilbert|1900|math.alg|2|David Hilbert|Göttingen|1862–1943|David Hilbert
+M|hilbert23|1900|math.alg|2|Hilbert's 23 problems (1900)|an agenda for 20th-century mathematics
+D|russell_paradox|1901|math.alg|3|Russell's paradox (1901)|naive set theory contradicts itself
+W|pm|1910|math.alg|3|Principia Mathematica (Whitehead & Russell, 1910–13)|attempt to reduce mathematics to logic
+P|noether|1918|math.alg|2|Emmy Noether|Göttingen · taught unpaid for years because she was a woman|1882–1935|Emmy Noether
+D|noether_thm|1918|math.alg|2|Noether's theorem (1918)|each continuous symmetry ↔ a conserved quantity
+P|godel|1931|math.alg|2|Kurt Gödel|Vienna → Princeton|1906–1978|Kurt Gödel
+D|incompleteness|1931|math.alg|1|Incompleteness theorems (1931)|any strong enough system has true but unprovable statements
+D|chaos|1963|math.geo|3|Deterministic chaos (Lorenz, 1963)|sensitive dependence on initial conditions
+D|four_color|1976|math.alg|3|Four-colour theorem (Appel & Haken, 1976)|first major proof that needed a computer
+D|wiles|1995|math.alg|3|Fermat's Last Theorem (Wiles, 1994–95)|open for 358 years
+X|babylon_astro|-700|astro.sol|3|Babylonian astronomical diaries (from c. 750 BC)|eclipse cycles (saros)
+F|geocentric|-340|astro.sol|2|Geocentric model|Eudoxus, Aristotle → Ptolemy: spheres, epicycles
+P|aristarchus|-270|astro.sol|3|Aristarchus of Samos|proposed the Sun at the centre|~310–~230 BC|Aristarchus of Samos
+X|eratosthenes|-240|astro.sol|3|Eratosthenes measures the Earth (c. 240 BC)|shadows at Syene and Alexandria
+P|hipparchus|-130|astro.sol|3|Hipparchus|Rhodes · precession, star catalogue, trigonometry|~190–~120 BC|Hipparchus
+P|zhang_heng|120|astro.cos|3|Zhang Heng|Eastern Han · water-driven armillary sphere, seismoscope (132)|78–139|Zhang Heng
+P|ptolemy|150|astro.sol|2|Claudius Ptolemy|Alexandria|~100–~170|Ptolemy
+W|almagest|150|astro.sol|1|Mathēmatikē Syntaxis – Almagest (c. 150)|quantitative geocentric model, used for 1,400 years
+P|tusi|1259|astro.sol|3|Nasir al-Din al-Tusi|Persia · the "Tusi couple" (1247)|1201–1274|Nasir al-Din al-Tusi
+M|maragha|1259|astro.sol|3|Maragha observatory (1259)|criticises and repairs Ptolemy's models
+P|copernicus|1543|astro.sol|2|Nicolaus Copernicus|Frombork, Poland|1473–1543|Nicolaus Copernicus
+W|de_rev|1543|astro.sol|1|De revolutionibus orbium coelestium (1543)|Sun at the centre; Earth is a planet
+P|tycho|1576|astro.sol|2|Tycho Brahe|Hven → Prague|1546–1601|Tycho Brahe
+M|uraniborg|1576|astro.sol|3|Uraniborg (1576)|largest observatory before the telescope
+X|tycho_data|1577|astro.sol|2|Tycho's observations (1572–97)|accurate to ~1′; nova 1572, comet 1577
+P|galileo|1604|astro.sol|1|Galileo Galilei|Padua → Florence|1564–1642|Galileo Galilei
+P|kepler|1609|astro.sol|2|Johannes Kepler|Graz → Prague|1571–1630|Johannes Kepler
+W|astronomia_nova|1609|astro.sol|1|Astronomia nova (1609)|laws 1 and 2: elliptical orbits, equal areas
+W|sidereus|1610|astro.sol|2|Sidereus Nuncius (1610)|mountains on the Moon, four moons of Jupiter
+X|venus_phases|1610|astro.sol|3|Phases of Venus (Galileo, 1610)|
+W|harmonices|1619|astro.sol|3|Harmonices Mundi (1619)|third law: T² ∝ a³
+W|rudolphine|1627|astro.sol|3|Tabulae Rudolphinae (1627)|planetary tables far more accurate than any before
+W|dialogo|1632|astro.sol|2|Dialogo sopra i due massimi sistemi del mondo (1632)|written in Italian for the public
+P|halley|1684|astro.sol|3|Edmond Halley|London|1656–1742|Edmond Halley
+X|halley_comet|1758|astro.sol|3|Halley's comet returns (1758)|as predicted in 1705
+P|herschel|1781|astro.cos|2|William Herschel|Bath · worked with his sister Caroline Herschel|1738–1822|William Herschel
+D|uranus|1781|astro.sol|3|Uranus (1781)|first planet found with a telescope
+W|mec_celeste|1799|astro.sol|3|Traité de mécanique céleste (Laplace, 1799–1825)|the solar system is stable under perturbations
+X|parallax|1838|astro.cos|3|Parallax of 61 Cygni (Bessel, 1838)|first distance to a star
+D|doppler|1842|astro.cos|3|Doppler effect (1842)|
+D|neptune|1846|astro.sol|2|Neptune (1846)|computed by Le Verrier and Adams; found by Galle
+X|mercury|1859|astro.sol|3|Anomaly in Mercury's perihelion (Le Verrier, 1859)|extra precession Newton cannot explain
+D|star_chem|1860|astro.cos|2|Chemical composition of the Sun (1859–61)|helium seen in the solar spectrum, 1868
+P|leavitt|1912|astro.cos|2|Henrietta Swan Leavitt|Harvard · a "computer" paid 30 cents an hour|1868–1921|Henrietta Swan Leavitt
+D|period_lum|1912|astro.cos|2|Period–luminosity relation of Cepheids (1912)|a yardstick for cosmic distances
+X|eddington1919|1919|astro.cos|2|Eclipse of 29 May 1919 (Eddington, Dyson)|starlight bent ~1.75″ near the Sun
+P|hubble|1924|astro.cos|2|Edwin Hubble|Mount Wilson|1889–1953|Edwin Hubble
+X|andromeda|1924|astro.cos|2|Cepheids in Andromeda (1923–24)|the "spiral nebulae" are other galaxies
+P|payne|1925|astro.cos|3|Cecilia Payne-Gaposchkin|Harvard · 1925 thesis: stars are mostly hydrogen and helium|1900–1979|Cecilia Payne-Gaposchkin
+P|lemaitre|1927|astro.cos|3|Georges Lemaître|Leuven · priest; "primeval atom" (1931)|1894–1966|Georges Lemaître
+D|expanding|1927|astro.cos|2|Expanding-universe solutions|Friedmann 1922 · Lemaître 1927
+D|hubble_law|1929|astro.cos|1|Hubble–Lemaître law (1929)|the farther a galaxy, the faster it recedes
+D|chandra|1931|astro.cos|3|Chandrasekhar limit (1930–31)|white dwarfs above ~1.4 M☉ must collapse
+D|stellar_fusion|1939|astro.cos|2|Stars shine by nuclear fusion (Bethe, 1939)|
+D|bbn|1948|astro.cos|3|Big Bang nucleosynthesis (Alpher, Gamow, 1948)|Alpher & Herman predict relic radiation at ~5 K
+W|b2fh|1957|astro.cos|3|Synthesis of the Elements in Stars – B²FH (1957)|heavy elements are forged inside stars
+X|cmb|1965|astro.cos|1|Cosmic microwave background (Penzias & Wilson, 1964–65)|
+P|bell_burnell|1967|astro.cos|3|Jocelyn Bell Burnell|Cambridge · graduate student; the 1974 Nobel went to her supervisor|1943–|Jocelyn Bell Burnell
+X|pulsar|1967|astro.cos|3|Pulsars (1967)|rotating neutron stars
+P|rubin|1970|astro.cos|3|Vera Rubin|Carnegie Institution|1928–2016|Vera Rubin
+D|black_holes|1971|astro.cos|3|Black holes|Schwarzschild 1916 → Oppenheimer–Snyder 1939 → Cygnus X-1 (1971)
+D|dark_matter|1978|astro.cos|2|Dark matter|Zwicky 1933 · Rubin & Ford: rotation curves (1970–80)
+D|inflation|1981|astro.cos|3|Cosmic inflation (Guth, 1981)|
+X|exoplanet|1995|astro.sol|2|51 Pegasi b (Mayor & Queloz, 1995)|first exoplanet around a Sun-like star
+X|accel|1998|astro.cos|2|Accelerating expansion (1998)|type Ia supernovae → "dark energy"
+X|ligo|2015|astro.cos|2|Gravitational waves GW150914 (LIGO, 14 Sep 2015)|
+X|eht|2019|astro.cos|3|Image of the black hole M87* (EHT, 2019)|

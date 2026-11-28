@@ -1,0 +1,307 @@
+# TYPE|from|to|label
+# au author · pre prerequisite · inf influence · tool enabling instrument · data data for
+# ctx+ context that pushed · ctx- context that hindered · ref refutes/replaces (new -> old)
+# uni unifies/generalises · men teacher -> student · col collaborators · sim simultaneous / priority dispute
+# a "?" after TYPE marks a disputed link (drawn dashed, label ends with ?)
+
+ctx+|writing|babylon_math|bookkeeping tablets → number tables
+ctx+|writing|babylon_astro|observations recorded for centuries
+ctx+|state_needs|egypt_math|fields re-surveyed after each Nile flood
+ctx+|state_needs|babylon_astro|the court needs calendars and omens
+ctx+|academy|aristotle|20 years as Plato's student
+ctx+|academy|elements|tradition of deductive proof (Eudoxus, Theaetetus)
+ctx+|alexandria|euclid|taught here, with the royal library at hand
+ctx+|alexandria|eratosthenes|he was the chief librarian
+ctx+|alexandria|ptolemy|400 years of accumulated observations
+tool|paper|house_wisdom|Baghdad paper mill (c. 794): books get cheap
+inf|elements|house_wisdom|translated into Arabic (al-Hajjaj, c. 800)
+inf|almagest|house_wisdom|translated into Arabic (c. 827) as "al-Majisti"
+ctx+|house_wisdom|khwarizmi|patronage of Caliph al-Ma'mun
+ctx+|house_wisdom|razi|Hunayn ibn Ishaq puts Galen into Arabic
+ctx+|house_wisdom|alhazen|Euclid's and Ptolemy's optics available in Arabic
+ctx+|house_wisdom|biruni|inherits Greek and Indian mathematics and astronomy
+ctx+|house_wisdom|toledo|Greek science in Arabic, with commentaries, ready to translate
+inf|qanun|toledo|Gerard of Cremona translates it into Latin
+inf|aljabr|toledo|Robert of Chester translates it into Latin (1145)
+ctx+|toledo|universities|curriculum: Aristotle, Euclid, Ptolemy, Avicenna
+ctx+|universities|impetus|Paris: Aristotle's physics lectured on and disputed
+ctx+|universities|copernicus|studied at Kraków, Bologna, Padua
+ctx+|universities|vesalius|Padua allows public dissections
+ctx+|mongol|maragha|Hülegü pays for al-Tusi's observatory
+ctx+|black_death|miasma|plague hardens belief in "bad air"
+ctx+?|black_death|fabrica|Galenic medicine fails against plague → doubt
+inf|manazir|renaissance|Latin "Perspectiva" → linear perspective
+ctx+|renaissance|fabrica|woodcuts from Titian's workshop
+tool|printing|de_rev|400–500 copies spread across Europe
+tool|printing|fabrica|identical illustrations in every copy
+tool|printing|reformation|Luther's pamphlets in hundreds of thousands
+tool|printing|royal_society|printed journals: priority and peer review
+tool|compass|exploration|sailing out of sight of land and stars
+tool|astrolabe|exploration|latitude measured at sea
+ctx+|exploration|de_magnete|pilots need to know how the compass varies
+ctx+|exploration|systema|specimens pour in from every continent
+ctx+|exploration|longitude_act|ships wrecked for want of longitude
+data|de_rev|gregorian|Prutenic Tables (1551) give the length of the year
+pre|dialogo|galileo_trial|defends Copernicus despite the 1616 warning
+ctx-|galileo_trial|geometrie|Descartes suppresses "Le Monde"; prints only the mathematics
+ctx+|patronage|uraniborg|Frederick II grants the island of Hven and funds
+ctx+|patronage|kepler|Rudolf II pays him as Imperial Mathematician
+ctx+|patronage|sidereus|naming the "Medicean stars" wins Medici patronage
+ctx+|plague1665|newton|Cambridge closed → 18 months at Woolsthorpe
+ctx+|royal_society|micrographia|commissioned and printed by the Society
+ctx+|royal_society|animalcules|publishes ~190 of Leeuwenhoek's letters
+ctx+|royal_society|principia|licensed by the Society; Halley pays the printer
+ctx+|acad_sciences|traite_lumiere|Louis XIV pays Huygens to work in Paris
+data|greenwich|principia|Flamsteed's data on the Moon and comets
+ctx+|longitude_act|chronometer|Harrison pursues the prize for 40 years
+tool|watt|industrial|power for factories, away from rivers
+ctx+|industrial|carnot1824|France lags Britain in steam → seek the maximum efficiency
+ctx+|industrial|smith_map|canal and coal-mine cuttings expose the strata
+ctx+|industrial|mauve|coal tar: waste from gas lighting
+ctx+|industrial|analytical|navigation and insurance tables full of human error
+ctx+|industrial|keeling|burning fossil fuels → CO₂ rises
+ctx+|encyclopedie|french_rev|spreads reason and criticism of privilege
+ctx+|french_rev|metric|sweeps away hundreds of local units
+ctx+|french_rev|polytechnique|the republic needs engineers for its armies
+ctx-|french_rev|lavoisier|guillotined 8 May 1794 as a former tax farmer
+ctx+|polytechnique|fourier|taught the first classes
+ctx+|polytechnique|carnot|graduate
+ctx+|polytechnique|fresnel|Fresnel: graduate, then road engineer
+ctx+|berlin_univ|cell_theory|Schwann worked in Müller's laboratory
+ctx+|berlin_univ|planck|chair of theoretical physics
+inf|xrays|nobel|Röntgen wins the first physics prize
+tool|haber_bosch|ww1|synthetic nitrate keeps blockaded Germany in explosives
+ctx+|ww1|sonar|hunting submarines → underwater echo ranging
+ctx+|ww1|eddington1919|a Briton tests a German's theory just after the war
+ctx+|bell_labs|radio_astro|Jansky hunts static on radiotelephone links
+ctx+|bell_labs|transistor|programme to replace the vacuum tube
+ctx+|bell_labs|shannon1948|the problem of signalling over noisy lines
+ctx+|bell_labs|cmb|satellite-communication horn antenna at Holmdel
+ctx+|bell_labs|ccd|invented in an afternoon's brainstorming
+inf|wave_eq|solvay1927|what does the wave function mean?
+inf|uncertainty|solvay1927|the Copenhagen interpretation goes public
+pre|solvay1927|epr|Einstein keeps arguing: quantum theory is incomplete
+ctx-|nazi1933|meitner|flees to Sweden (July 1938), losing her laboratory
+ctx+|nazi1933|einstein_letter|Szilárd, Wigner, Teller, Einstein: all refugees
+ctx+|nazi1933|manhattan|Bethe, Fermi, Frisch, Peierls… build the bomb for the Allies
+ctx+|nazi1933|penicillin_prod|Ernst Chain, refugee from Berlin, joins Florey in Oxford
+ctx+|nazi1933|what_is_life|Schrödinger leaves Berlin and ends up in Dublin
+pre|fission|einstein_letter|fission + chain reaction = a bomb is possible
+ctx+|einstein_letter|manhattan|Roosevelt sets up the Uranium Committee
+ctx+|ww2|manhattan|fear that Germany gets the bomb first
+ctx+|ww2|radar|British air defence; MIT Rad Lab, 4,000 staff
+ctx+|ww2|bletchley|German radio traffic must be read
+ctx+|ww2|eniac|firing tables for artillery
+ctx+|ww2|penicillin_prod|US industry scales up in time for D-Day
+ctx+|ww2|v2|Germany's "vengeance weapon"
+ctx+|ww2|silent_spring|DDT used everywhere after the war
+ctx+|manhattan|trinity|Los Alamos designs; Hanford makes plutonium
+pre|manhattan|edvac|implosion calculations need fast computing
+ctx+|manhattan|endless_frontier|proof of what large-scale science can do
+ctx+|endless_frontier|nasa_arpa|model of federal funding for research
+ctx+|endless_frontier|genetic_code|Nirenberg at NIH, its budget soaring after the war
+ctx+|cold_war|cern|Western Europe pools resources to keep its physicists
+ctx+|cold_war|sputnik|race to build ballistic missiles
+ctx+|cold_war|ocean_map|US Navy funds sea-floor surveys for submarines
+ctx+|cold_war|magnetic_stripes|submarine-hunting magnetometers towed across the oceans
+ctx+|cold_war|packet|a network that survives nuclear attack (Baran, RAND)
+ctx+|cold_war|smallpox_erad|proposed by the USSR; funded by both superpowers
+ctx+|cold_war|gps|positioning for submarines and missiles
+ctx+|igy|keeling|IGY money for the Mauna Loa station
+ctx+|igy|sputnik|both the US and USSR promise a satellite for the IGY
+tool|v2|sputnik|the R-7 rocket descends from V-2 technology
+ctx+|sputnik|nasa_arpa|the "Sputnik shock"
+ctx+|nasa_arpa|arpanet|ARPA funds a network linking research computers
+ctx+|nasa_arpa|hst|built and launched by NASA
+ctx+|cern|wz|SPS proton–antiproton collider
+ctx+|cern|www|thousands of physicists need to share documents
+ctx+|cern|lhc|27 km tunnel, more than 20 member states
+pre|recombinant|asilomar|safety fears → a voluntary pause
+ctx+|covid|mrna_vaccine|from viral sequence to vaccine in 11 months
+inf|alphafold|nobel2024|Chemistry prize
+inf|backprop|nobel2024|Physics prize
+inf|babylon_math|pythagoras|"Pythagorean" triples known ~1,000 years earlier
+inf?|egypt_math|pythagoras|said to have learned geometry in Egypt
+pre|pythagoras|elements|the theorem + the ideal of proof
+au|euclid|elements|
+inf|aristotle|elements|deductive logic → axiomatic structure
+pre|elements|archimedes|geometric toolkit + Eudoxus' method of exhaustion
+au|apollonius|conics|
+pre|elements|conics|rigorous geometry applied to curves
+pre|elements|almagest|geometry as the language of astronomy
+pre|babylon_math|almagest|base 60: degrees, minutes, seconds
+pre|conics|astronomia_nova|the ellipse and its properties were ready to use
+inf|aryabhata|brahmagupta|place-value notation, Indian trigonometry
+au|brahmagupta|brahmasphuta|
+pre|brahmasphuta|khwarizmi|Arabic "Sindhind" (c. 770) brings Indian numerals
+au|khwarizmi|aljabr|
+inf|elements|aljabr|a geometric proof for each type of equation
+pre|aljabr|liber_abaci|algebra and Arabic numerals via North African ports
+au|fibonacci|liber_abaci|
+pre|liber_abaci|ars_magna|Italian "abacus schools" breed equation solvers
+pre|ars_magna|geometrie|algebra strong enough to describe curves
+pre|ars_magna|group_theory|question: is there a formula for the quintic?
+tool|logarithm|rudolphine|planetary tables computed many times faster
+au|descartes|geometrie|
+pre|conics|geometrie|Pappus' problem on conics as the test case
+sim|descartes|fermat|coordinate geometry: invented independently
+au|fermat|probability|
+au|pascal|probability|
+pre|geometrie|calculus|tangents and areas become algebra problems
+inf|archimedes|calculus|exhaustion → sums of infinitely many small parts
+au|leibniz|calculus|
+au|newton|calculus|
+sim|newton|leibniz|priority dispute, 1699–1716
+pre|calculus|principia|fluxions behind the geometric proofs
+pre|calculus|euler|Leibniz's notation; taught by Johann Bernoulli
+pre|probability|ars_conjectandi|from games of chance to laws of frequency
+pre|ars_conjectandi|bayes|from frequencies back to probable causes
+pre|bayes|laplace|generalised by Laplace (1774–1812)
+pre|euler|mecanique|Euler–Lagrange calculus of variations
+pre|principia|mecanique|Newton's mechanics rewritten without diagrams
+inf|mecanique|wave_eq|Hamilton–Jacobi formalism → wave equation
+inf|euler|disquisitiones|number theory of Fermat, Euler, Lagrange
+au|gauss|disquisitiones|
+au|gauss|least_squares|
+pre|least_squares|statistics|foundation of regression
+pre|probability|statistics|probability as the basis of inference from samples
+pre|euler|fourier_heat|trigonometric series (Euler, D. Bernoulli)
+au|fourier|fourier_heat|
+pre|fourier_heat|set_theory|Cantor starts from convergence of Fourier series
+inf|fourier_heat|greenhouse|Fourier (1824): the atmosphere keeps the Earth warm
+pre|fourier_heat|kelvin_age|the heat-conduction equation
+au|galois|group_theory|
+pre|group_theory|noether_thm|the language of symmetry (via Lie, Klein)
+pre|elements|noneuclid|2,000 years of failed proofs of the parallel postulate
+au|lobachevsky|noneuclid|
+au|bolyai|noneuclid|
+sim|lobachevsky|bolyai|independent; Gauss had the idea but hid it
+men|gauss|riemann|Gauss chose the topic and examined the 1854 lecture
+pre|noneuclid|riemann_hab|geometry is no longer unique
+au|riemann|riemann_hab|
+pre|riemann_hab|gr1915|curvature tensor; Grossmann points Einstein to it
+au|cantor|set_theory|
+pre|set_theory|russell_paradox|"the set of all sets that do not contain themselves"
+inf|leibniz|laws_thought|dream of a "calculus of reasoning"
+inf|laws_thought|begriffsschrift|logic as a symbolic calculus
+pre|begriffsschrift|russell_paradox|Frege's system collapses on this paradox
+pre|russell_paradox|pm|foundations rebuilt with a theory of types
+au|hilbert|hilbert23|
+pre|set_theory|hilbert23|problem 1: the continuum hypothesis
+pre|hilbert23|incompleteness|problem 2: is arithmetic consistent?
+pre|pm|incompleteness|the formal system Gödel encodes in numbers
+au|godel|incompleteness|
+pre|incompleteness|turing1936|encoding trick + self-reference
+pre|hilbert23|turing1936|Entscheidungsproblem (Hilbert, 1928)
+men|hilbert|noether|invited to Göttingen though women could not lecture
+au|noether|noether_thm|
+pre|gr1915|noether_thm|Hilbert asks her to resolve the energy puzzle in general relativity
+pre|noether_thm|standard_model|gauge symmetries fix the form of the forces
+pre|poincare|chaos|three-body problem: orbits sensitive to starting conditions
+tool|edvac|chaos|computers iterate weather models thousands of steps
+tool|ic|four_color|1,200 hours of computer time check 1,936 cases
+pre|fermat|wiles|a marginal note of 1637
+inf|origin|statistics|Galton measures variation and inheritance → correlation
+inf|pythagoras|harmonices|"music of the spheres"
+data|babylon_astro|hipparchus|centuries of eclipse records → precession
+inf?|hipparchus|antikythera|Hipparchus' lunar theory built into the gears
+au|aristotle|aristotle_physics|
+pre|aristotle_physics|geocentric|the heavy Earth rests at the centre
+data|hipparchus|almagest|star catalogue, models of Sun and Moon
+au|ptolemy|almagest|
+uni|geocentric|almagest|spheres + epicycles + equant become a computable model
+inf|eratosthenes|biruni|same problem, a new method
+inf|zhang_heng|shen_kuo|tradition of the Chinese imperial observatory
+inf|almagest|astrolabe|Ptolemy's stereographic projection
+pre|almagest|tusi|read in Arabic; the equant criticised
+au|tusi|maragha|
+tool|astrolabe|maragha|large angle-measuring instruments
+inf?|maragha|de_rev|the "Tusi couple" reappears in Copernicus
+inf|aristarchus|copernicus|knew the ancient heliocentric precedent
+pre|almagest|de_rev|keeps the mathematics, moves the centre
+au|copernicus|de_rev|
+ref|de_rev|geocentric|Sun at the centre; retrograde motion becomes an illusion
+inf|de_rev|tycho|prompts new measurements; Tycho chooses a hybrid model
+au|tycho|uraniborg|
+au|tycho|tycho_data|
+tool|uraniborg|tycho_data|huge instruments, years of repeated measurements
+ref|tycho_data|aristotle_physics|nova 1572, comet 1577: the heavens do change
+men|tycho|kepler|hires him as assistant in Prague (1600)
+data|tycho_data|astronomia_nova|Mars data → elliptical orbit
+data|tycho_data|rudolphine|20 years of data turned into tables
+pre|de_rev|astronomia_nova|the Sun as physical centre of motion
+inf|de_magnete|astronomia_nova|the Sun "pulls" planets like a magnet
+inf|manazir|kepler|"Ad Vitellionem" (1604): Kepler's optics builds on Alhazen
+au|kepler|astronomia_nova|
+au|kepler|harmonices|
+au|kepler|rudolphine|
+tool|telescope|sidereus|home-made telescope magnifying 20×
+au|galileo|inclined|
+au|galileo|sidereus|
+au|galileo|venus_phases|
+au|galileo|dialogo|
+au|galileo|discorsi|
+ref|sidereus|geocentric|not everything circles the Earth
+ref|venus_phases|geocentric|full set of phases only if Venus circles the Sun
+pre|sidereus|dialogo|evidence from the telescope
+pre|de_rev|dialogo|the heliocentric system argued before the public
+pre|astronomia_nova|principia|area law ⇒ a central force
+pre|harmonices|principia|T² ∝ a³ ⇒ force ∝ 1/r²
+pre|discorsi|principia|inertia + free fall → laws I and II
+inf|halley|principia|asks about 1/r² orbits (1684), urges, pays for printing
+au|halley|halley_comet|
+pre|principia|halley_comet|comet orbit computed from gravitation
+pre|principia|mec_celeste|Newtonian gravity applied to the whole planetary system
+au|laplace|mec_celeste|
+tool|telescope|uranus|home-ground 16 cm reflector
+au|herschel|uranus|
+data|uranus|neptune|Uranus strays from its computed orbit
+pre|mec_celeste|neptune|perturbation theory → position of the unseen planet
+inf|neptune|mercury|Le Verrier tries again: the hunt for "Vulcan"
+data|mercury|gr1915|general relativity gives exactly 43″ per century
+tool|telescope|parallax|Fraunhofer's heliometer
+pre|parallax|period_lum|parallax: first rung of the distance ladder
+tool|spectroscope|star_chem|dark lines = elements in the Sun's atmosphere
+pre|star_chem|blackbody|Kirchhoff (1859): thermal radiation is a universal function
+pre|star_chem|payne|stellar spectra + Saha equation → stars are hydrogen
+au|leavitt|period_lum|
+pre|period_lum|andromeda|Cepheids as "standard candles"
+tool|telescope|hooker|ever larger mirrors
+tool|hooker|andromeda|2.5 m mirror resolves single stars
+au|hubble|andromeda|
+au|hubble|hubble_law|
+pre|andromeda|hubble_law|distances to the galaxies
+pre|doppler|hubble_law|redshift = recession velocity (Slipher, 1912–)
+pre|gr1915|eddington1919|predicts twice Newton's deflection
+uni|principia|gr1915|Newton becomes the weak-field, low-speed limit
+pre|gr1915|expanding|field equations applied to the whole universe
+au|lemaitre|expanding|
+inf|expanding|hubble_law|Lemaître (1927) had already derived v ∝ d
+pre|hubble_law|bbn|an expanding universe was once hot and dense
+pre|payne|stellar_fusion|stars have the hydrogen fuel
+pre|emc2|stellar_fusion|mass defect → energy
+pre|neutron|stellar_fusion|1930s nuclear physics: pp chain, CNO cycle
+pre|stellar_fusion|b2fh|from hydrogen burning to chains that build heavy elements
+pre|bbn|cmb|predicted relic radiation (then forgotten)
+tool|radio_astro|cmb|ultra-low-noise microwave receiver
+data|cmb|inflation|why is the CMB so uniform?
+pre|chandra|black_holes|above the limit: collapse to neutron star or black hole
+pre|gr1915|black_holes|Schwarzschild solution (1916)
+pre|neutron|pulsar|Baade & Zwicky (1934) predict neutron stars
+tool|radio_astro|pulsar|a 4.5-acre antenna array at Cambridge
+au|bell_burnell|pulsar|
+au|rubin|dark_matter|
+tool|spectroscope|dark_matter|rotation speeds from Doppler-shifted lines
+pre|hubble_law|accel|expansion rate measured over cosmic time
+pre|chandra|accel|type Ia supernovae explode at one mass → standard candles
+tool|ccd|accel|mass harvesting of distant supernovae
+tool|hst|accel|measures the most distant supernovae
+pre|doppler|exoplanet|the star wobbles: radial velocity
+tool|ccd|exoplanet|spectrographs resolve shifts of ~10 m/s
+pre|gr1915|ligo|Einstein predicts gravitational waves (1916)
+tool|interferometer|ligo|Michelson's interferometer principle
+tool|laser|ligo|4 km laser arms
+pre|black_holes|ligo|two black holes merging
+pre|black_holes|eht|predicted "shadow" around the event horizon
+tool|radio_astro|eht|Earth-sized radio interferometer
+pre|hst|jwst|successor in the infrared

@@ -1,0 +1,13 @@
+{
+  "name": "The Tree of Science",
+  "short_name": "Tree of Science",
+  "description": "An explorable map of who built on what in science.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#EEF1F3",
+  "theme_color": "#EEF1F3",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

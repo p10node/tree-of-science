@@ -1,0 +1,102 @@
+# Edges of the extra context nodes
+ctx+|ionian|pythagoras|Samos: an Ionian island of traders and craftsmen
+ctx+|ionian|atomism|Leucippus came from Miletus
+ctx+|ionian|hippocrates|the Ionian habit of natural explanation, applied to disease
+ctx+|alexander|alexandria|his general Ptolemy founds the dynasty and the Mouseion
+ctx+|alexander|hipparchus|Babylonian eclipse records become available in Greek
+ctx+|han_court|paper|Cai Lun was a court official in charge of workshops
+ctx+|han_court|zhang_heng|Zhang Heng held the post of court astronomer
+ctx+|gupta|aryabhata|worked at Kusumapura, near the Gupta capital
+ctx-|rome_fall|toledo|why translation was needed: Latin Europe had lost Greek science
+ctx+?|justinian|house_wisdom|Greek learning moves east into Syriac and Persian
+ctx+|arab_conquests|house_wisdom|Persian, Indian and Greek traditions meet in one empire
+ctx+?|talas|house_wisdom|papermaking reaches Samarkand, then Baghdad
+ctx+|carolingian|universities|cathedral schools grow into the first universities
+ctx+|cordoba|toledo|Andalusian libraries are what the translators inherit
+ctx+|toledo_falls|toledo|the city is taken with its books and Arabic-speaking scholars
+ctx+|song|movable_type|huge demand for printed books and examination texts
+ctx+|song|shen_kuo|a scholar-official's career: surveys, calendar, engineering
+ctx+?|condemnation|impetus|forbidding Aristotle's "necessities" frees speculation
+pre|mongol|pax_mongolica|one empire across Eurasia
+ctx+|pax_mongolica|black_death|plague travels west along the caravan routes
+ctx+|reformation|trent|Rome's answer to Luther
+ctx+|trent|gregorian|the council orders the calendar to be fixed
+ctx+|trent|index1616|Scripture may be read only as the Church Fathers read it
+ctx-|index1616|dialogo|Galileo may discuss Copernicus only as a hypothesis
+pre|index1616|galileo_trial|charged with breaking the injunction of 1616
+ctx+|dutch_golden|telescope|the spectacle makers of Middelburg
+ctx+|dutch_golden|geometrie|Descartes lives and publishes in tolerant Holland
+ctx+|dutch_golden|leeuwenhoek|Delft cloth trade: lenses for counting threads
+ctx+|dutch_golden|huygens|a wealthy, well-connected family of diplomats
+ctx-|thirty_years|rudolphine|Kepler flees besieged Linz; printing delayed to 1627
+ctx+|civil_war|royal_society|the Oxford experimental club (Wilkins, Boyle, Wren, Hooke) is its core
+ctx+|nantes|newcomen|Papin, a Huguenot exile, builds the first piston steam engine (1690)
+ctx+|smallpox_c18|variolation|a killer of kings and children alike
+ctx+|smallpox_c18|vaccine|the disease everyone feared
+ctx+|lunar_society|watt|Boulton's money and factory turn the patent into engines
+ctx+|lunar_society|oxygen|Priestley's patrons and instrument makers
+ctx+|cook|humboldt|Georg Forster, Cook's naturalist, becomes Humboldt's mentor
+ctx+|cook|beagle|the model for Navy surveying voyages with a naturalist aboard
+ctx+|egypt_exp|fourier|Fourier governs Lower Egypt; turns to heat on his return
+ctx+|royal_institution|electrochem|Davy's giant battery in the basement
+ctx+|royal_institution|faraday|his laboratory and lecture theatre for 50 years
+ctx+|jena|berlin_univ|Humboldt's reform: rebuild the state through education
+ctx+|cholera|broad_street|the Soho outbreak of 1854 kills 600
+ctx+|cholera|germ_theory|cities need to know how epidemics spread
+ctx+|potato_famine|germ_theory|Berkeley (1846): a mould causes the blight, not the weather
+ctx+|crimean|nightingale|Scutari hospital: disease kills far more than wounds
+ctx+|franco_prussian|koch_tb|the new Imperial Health Office gives Koch a laboratory (1880)
+ctx+|second_industrial|ptr|the electrical industry needs precise standards
+ctx+|ptr|blackbody|German lamp makers want an absolute standard of light
+ctx+|second_industrial|radio|telegraph companies fund wireless
+ctx+|second_industrial|bell_labs|corporations start their own research laboratories
+ctx+|meiji|immunology|Kitasato, sent to Koch's laboratory, co-discovers antitoxin
+inf|maxwell|cavendish_lab|first Cavendish Professor; designs the laboratory
+ctx+|cavendish_lab|electron|Thomson's cathode-ray experiments
+ctx+|cavendish_lab|neutron|Rutherford's school of nuclear physics
+ctx+|cavendish_lab|double_helix|its MRC unit for X-ray analysis of biological molecules
+ctx+|eugenics|statistics|correlation and regression invented to measure inheritance
+pre|germ_theory|pasteur_institute|fame of the rabies vaccine brings donations from around the world
+ctx+|pasteur_institute|immunology|Metchnikoff, Roux and Yersin work there
+ctx+|pasteur_institute|hiv|the virus is isolated here in 1983
+ctx+|kwg|gr1915|a Berlin post with no teaching duties (1914)
+ctx+|kwg|fission|Hahn and Meitner's institute in Dahlem
+ctx+|ww1|penicillin|Fleming saw antiseptics fail on infected war wounds
+ctx+|flu1918|griffith|pneumonia after influenza: Britain types pneumococcus strains
+ctx+|rockefeller|nature_bond|grants to Pauling at Caltech
+ctx+|rockefeller|penicillin_prod|grant to Florey's laboratory (1939)
+ctx+|rockefeller|double_helix|funds X-ray work on proteins and DNA
+ctx+|ww2|shannon1948|wartime work on cryptography and fire control
+ctx+|ww2|rct|scarce postwar streptomycin makes random allocation fair
+pre|trinity|hiroshima|three weeks from test to use
+pre|hiroshima|cold_war|the US monopoly ends when the USSR tests in 1949
+inf|hiroshima|asilomar|the physicists' regret is the biologists' warning
+pre|v2|paperclip|captured rockets and their engineers
+ctx+|paperclip|nasa_arpa|von Braun's team later builds the Saturn V
+ctx+|nuremberg|rct|consent and oversight become part of trial design
+pre|trinity|ivy_mike|a fission bomb is the trigger
+ctx+|cold_war|ivy_mike|arms race after the Soviet test of 1949
+data|ivy_mike|b2fh|new heavy elements in the fallout show rapid neutron capture
+ctx+|nasa_arpa|apollo|Kennedy's goal: a man on the Moon before 1970
+ctx+|apollo|moore|the guidance computer takes 60% of US chip output (1963)
+ctx+|vietnam_war|tu|Project 523: China seeks a malaria drug for North Vietnam
+tool|haber_bosch|green_revolution|the new varieties need heavy nitrogen fertiliser
+pre|modern_synthesis|green_revolution|plant breeding guided by genetics
+pre|silent_spring|earth_day|a bestseller turns pollution into politics
+ctx+|earth_day|montreal|pollution becomes a subject for law
+data|ozone|montreal|the CFC theory + the ozone hole of 1985
+inf|montreal|ipcc|a working precedent for a climate treaty
+ctx+|war_on_cancer|recombinant|tumour-virus labs (Berg, SV40) splice the first hybrid DNA
+ctx+|war_on_cancer|hiv|retrovirus expertise built for cancer finds HIV within two years
+pre|recombinant|biotech|genes become products
+ctx+|biotech|pcr|invented at Cetus, a California biotech company
+ctx+|biotech|hgp|automated sequencers from Applied Biosystems
+ctx+|aids|hiv|clusters of rare pneumonia in young men, Los Angeles 1981
+pre|microprocessor|pc_revolution|a computer cheap enough to own
+ctx+|pc_revolution|www|millions of desktop computers waiting to be connected
+ctx+|ssc|lhc|the LHC becomes the only machine able to reach the Higgs
+ctx+|genome_race|hgp|competition brings the finish forward by years
+ctx+|sars|mrna_vaccine|the coronavirus spike had been studied and stabilised by 2016
+data|ipcc|paris2015|assessment reports set the 1.5–2 °C target
+pre|crispr|he_jiankui|embryo editing becomes technically easy
+ctx-|he_jiankui|crispr_therapy|regulators draw the line: body cells yes, embryos no

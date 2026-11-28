@@ -1,0 +1,58 @@
+# Extra context: historical events and institutions that pushed or blocked the science (English edition only)
+E|ionian|-600|ctx.ev|3|Ionian trading cities (6th c. BC)|Miletus, Samos: nature explained without gods
+E|alexander|-330|ctx.ev|3|Alexander's conquests (334–323 BC)|Greek, Egyptian and Babylonian learning in one world
+E|han_court|100|ctx.ev|3|Han imperial court (206 BC–220 AD)|salaried officials as astronomers and engineers
+E|gupta|400|ctx.ev|3|Gupta India (c. 320–550)|courts patronise astronomy and mathematics
+E|rome_fall|476|ctx.ev|3|Western Roman Empire falls (476)|the Latin West loses most of Greek science
+E|justinian|529|ctx.ev|3|Justinian closes Athens' schools (529)|pagan philosophers scatter eastward
+E|arab_conquests|700|ctx.ev|2|Arab conquests (632–750)|one empire and one language from Spain to Samarkand
+E|talas|751|ctx.ev|3|Battle of Talas (751)|Chinese papermakers captured, by tradition
+E|carolingian|800|ctx.ev|3|Carolingian school reform (c. 800)|cathedral schools copy and teach the Latin texts
+E|cordoba|960|ctx.ev|3|Caliphate of Córdoba (929–1031)|a library said to hold 400,000 volumes
+E|song|1000|ctx.ev|3|Song China's commercial boom (960–1279)|printing, civil-service exams, state workshops
+E|toledo_falls|1085|ctx.ev|3|Castile takes Toledo (1085)|Arabic libraries pass intact into Christian hands
+E|condemnation|1277|ctx.ev|3|Paris condemnation of 1277|the bishop forbids 219 Aristotelian theses
+E|pax_mongolica|1280|ctx.ev|3|Pax Mongolica (c. 1250–1350)|safe trade routes from China to Europe
+E|trent|1563|ctx.ev|3|Council of Trent (1545–63)|Counter-Reformation: the Church alone interprets Scripture
+E|dutch_golden|1600|ctx.ev|2|Dutch Golden Age (c. 1588–1672)|lens grinding, printing, religious tolerance
+E|index1616|1616|ctx.ev|3|Copernicanism condemned (1616)|De revolutionibus suspended; Galileo warned
+E|thirty_years|1618|ctx.ev|3|Thirty Years' War (1618–48)|central Europe devastated
+E|civil_war|1648|ctx.ev|3|English Civil War and Interregnum (1642–60)|displaced scholars form experimental clubs
+E|nantes|1685|ctx.ev|3|Edict of Nantes revoked (1685)|200,000 Huguenots flee France
+E|smallpox_c18|1700|ctx.ev|3|Smallpox in 18th-century Europe|kills roughly 400,000 people a year
+M|lunar_society|1765|ctx.inst|3|Lunar Society of Birmingham (c. 1765–1813)|Boulton, Watt, Priestley, Wedgwood, Erasmus Darwin
+E|cook|1768|ctx.ev|3|Cook's Pacific voyages (1768–79)|naval expeditions carry astronomers and naturalists
+E|egypt_exp|1798|ctx.ev|3|Napoleon's Egyptian expedition (1798–1801)|167 scholars travel with the army
+M|royal_institution|1799|ctx.inst|3|Royal Institution (1799)|a laboratory paid for by public lectures
+E|jena|1806|ctx.ev|3|Prussia's defeat at Jena (1806)|humiliation triggers reform of the state
+E|cholera|1831|ctx.ev|3|Cholera pandemics reach Europe (1831–54)|
+E|potato_famine|1845|ctx.ev|3|Irish potato famine (1845–52)|a million dead
+E|crimean|1853|ctx.ev|3|Crimean War (1853–56)|more soldiers die of disease than of wounds
+E|meiji|1868|ctx.ev|3|Meiji Restoration (1868)|Japan sends students to Western laboratories
+E|second_industrial|1870|ctx.ev|2|Second Industrial Revolution (c. 1870–1914)|electricity, chemicals, steel; corporate laboratories
+E|franco_prussian|1871|ctx.ev|3|Franco-Prussian War; German unification (1870–71)|science becomes a matter of national prestige
+M|cavendish_lab|1874|ctx.inst|2|Cavendish Laboratory (1874)|Cambridge's laboratory for experimental physics
+E|eugenics|1883|ctx.ev|3|Eugenics movement (1883–1945)|Galton's programme to "improve" human heredity
+M|ptr|1887|ctx.inst|3|Physikalisch-Technische Reichsanstalt (1887)|imperial standards laboratory, backed by Siemens
+M|pasteur_institute|1888|ctx.inst|3|Institut Pasteur (1888)|built by public subscription after the rabies vaccine
+M|kwg|1911|ctx.inst|3|Kaiser Wilhelm Society (1911)|research institutes free of teaching, Berlin-Dahlem
+E|flu1918|1918|ctx.ev|2|Influenza pandemic (1918–19)|some 50 million dead
+M|rockefeller|1933|ctx.inst|3|Rockefeller Foundation's biology programme (1933–)|Warren Weaver coins "molecular biology" (1938)
+E|hiroshima|1945|ctx.ev|2|Hiroshima and Nagasaki (Aug 1945)|
+E|paperclip|1945|ctx.ev|3|Operation Paperclip (1945–)|von Braun's rocket team taken to the United States
+E|nuremberg|1947|ctx.ev|3|Nuremberg Code (1947)|informed consent, after the Nazi doctors' trial
+E|ivy_mike|1952|ctx.ev|3|First hydrogen bomb test (1952)|
+E|apollo|1961|ctx.ev|2|Apollo programme (1961–72)|
+E|vietnam_war|1965|ctx.ev|3|Vietnam War (1955–75)|malaria disables more troops than combat
+E|green_revolution|1966|ctx.ev|3|Green Revolution (1960s)|dwarf wheat and rice double yields
+E|earth_day|1970|ctx.ev|3|Earth Day; US environmental laws (1970)|
+E|war_on_cancer|1971|ctx.ev|3|US "War on Cancer" (1971)|large funds for tumour-virus research
+E|biotech|1980|ctx.ev|3|Biotech boom (1980)|Bayh–Dole Act; Genentech goes public
+E|aids|1981|ctx.ev|3|AIDS epidemic recognised (1981)|
+E|pc_revolution|1981|ctx.ev|3|Personal-computer revolution (1977–84)|Apple II, IBM PC: a computer on every desk
+M|montreal|1987|ctx.inst|3|Montreal Protocol (1987)|first global treaty to phase out a class of chemicals
+E|ssc|1993|ctx.ev|3|US cancels the Superconducting Super Collider (1993)|
+E|genome_race|1998|ctx.ev|3|Genome race (1998–2000)|Celera's private effort challenges the public project
+E|sars|2003|ctx.ev|3|SARS (2003) and MERS (2012) outbreaks|
+M|paris2015|2015|ctx.inst|3|Paris Agreement (2015)|
+E|he_jiankui|2018|ctx.ev|3|He Jiankui's gene-edited babies (2018)|condemned worldwide; jailed in China

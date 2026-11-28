@@ -1,0 +1,260 @@
+# TYPE|from|to|label
+# au author · pre prerequisite · inf influence · tool enabling instrument · data data for
+# ctx+ context that pushed · ctx- context that hindered · ref refutes/replaces (new -> old)
+# uni unifies/generalises · men teacher -> student · col collaborators · sim simultaneous / priority dispute
+# a "?" after TYPE marks a disputed link (drawn dashed, label ends with ?)
+
+ref|philoponus|aristotle_physics|heavy and light bodies fall almost together
+inf|philoponus|impetus|an "impressed force" in thrown bodies, via Avicenna
+ref|impetus|aristotle_physics|a projectile needs no air to push it
+inf|impetus|discorsi|forerunner of the idea of inertia
+data|inclined|discorsi|s ∝ t²
+tool|gunpowder|discorsi|artillery poses the problem of trajectories
+ref|discorsi|aristotle_physics|fall is independent of weight; motion needs no sustaining force
+inf|discorsi|barometer|Torricelli was Galileo's last pupil
+pre|discorsi|pendulum|the pendulum keeps equal time
+au|newton|prism|
+au|newton|principia|
+au|newton|opticks|
+sim|hooke|newton|dispute: who thought of the inverse-square law
+ref|principia|aristotle_physics|one set of laws for heaven and Earth
+pre|principia|cavendish_exp|gravity measured between two lead spheres
+pre|young|interferometer|interference used as a ruler
+tool|interferometer|michelson_morley|sensitive to 1 part in 100 million
+pre|maxwell1865|michelson_morley|waves need a medium? → measure the ether wind
+ref|michelson_morley|ether|no motion of the Earth through the ether
+pre|michelson_morley|lorentz|length contraction proposed to save the ether
+pre|maxwell1865|lorentz|Maxwell's equations keep their form under this transformation
+pre|lorentz|sr1905|the formulas existed; Einstein gives them new meaning
+pre|maxwell1865|sr1905|c is the same in every inertial frame
+inf|poincare|sr1905|relativity principle, clock synchronisation
+au|einstein|sr1905|
+au|einstein|emc2|
+au|einstein|photon|
+au|einstein|brownian|
+au|einstein|gr1915|
+au|einstein|stim_emission|
+ref|sr1905|ether|the ether becomes superfluous
+pre|sr1905|emc2|consequence: mass is a form of energy
+pre|sr1905|minkowski|time becomes the fourth dimension
+pre|minkowski|gr1915|4-dimensional spacetime as the stage
+sim?|hilbert|gr1915|Hilbert finds the field equations almost simultaneously
+pre|gr1915|gps|uncorrected, satellite clocks drift 38 µs a day
+pre|elements|manazir|geometrical optics: rays are straight lines
+inf|ptolemy|manazir|Ptolemy's "Optics": sight rays leave the eye (refuted)
+au|alhazen|manazir|
+inf?|manazir|eyeglasses|Latin version (c. 1200): theory of refraction, lenses
+tool|eyeglasses|telescope|Dutch spectacle makers combine two lenses
+tool|eyeglasses|microscope|finely ground convex lenses
+au|gilbert|de_magnete|
+tool|compass|de_magnete|compass needles and the "terrella" model
+inf|de_magnete|franklin|separates electricity from magnetism; coins "electricus"
+au|huygens|pendulum|
+au|huygens|traite_lumiere|
+pre|prism|spectroscope|dispersion of light into a spectrum
+data|prism|opticks|30 years of colour experiments collected
+sim|traite_lumiere|opticks|wave (Huygens) versus particle (Newton)
+pre|traite_lumiere|young|Huygens' principle
+ref|young|opticks|interference fringes: light is a wave
+pre|young|fresnel|interference and diffraction made mathematical
+pre|fresnel|ether|transverse waves need an elastic medium
+tool|leyden|franklin|a capacitor for spark experiments
+tool|leyden|galvani|electrostatic machine beside the dissecting table
+pre|galvani|voltaic|Volta rejects "animal electricity": two metals make the current
+tool|voltaic|oersted|a continuous current to experiment with
+pre|oersted|ampere|electricity makes magnetism → force between two currents
+pre|oersted|induction|the reverse question: can magnetism make electricity?
+inf|electrochem|faraday|Davy takes Faraday on as assistant (1813)
+au|faraday|induction|
+au|faraday|field|
+pre|induction|maxwell1865|a changing magnetic field makes an electric field
+pre|field|maxwell1865|lines of force → field equations
+pre|ampere|maxwell1865|Ampère's law + displacement current
+uni|fresnel|maxwell1865|wave optics absorbed into electromagnetism
+au|maxwell|maxwell1865|
+au|maxwell|treatise|
+pre|maxwell1865|treatise|rewritten as a complete textbook
+pre|maxwell1865|hertz|predicts electromagnetic waves
+pre|treatise|hertz|Helmholtz sets Hertz the problem of testing Maxwell
+pre|hertz|radio|Hertzian waves → wireless telegraphy
+data|hertz|photon|Hertz stumbles on the photoelectric effect (1887)
+pre|hertz|radar|radio waves bounce off metal
+pre|radio|triode|weak signals need amplifying
+ref|rumford|caloric|inexhaustible heat → heat is motion
+tool|air_pump|newcomen|atmospheric pressure can do work (Papin)
+tool|newcomen|watt|Watt repairs a model Newcomen engine; knows Black's latent heat
+tool|watt|carnot1824|the steam engine is the object analysed
+inf|caloric|carnot1824|Carnot still pictures caloric "falling" from hot to cold
+au|carnot|carnot1824|
+data|joule|first_law|1 calorie ≈ 4.2 joules of mechanical work
+ref|first_law|caloric|heat and work convert into each other
+pre|first_law|second_law|energy is conserved, yet heat flows only one way
+pre|carnot1824|second_law|Clausius and Kelvin reconcile Carnot with Joule
+pre|second_law|kelvin_age|the Earth is cooling, not eternal
+pre|second_law|chem_thermo|entropy decides the direction of reactions
+pre|second_law|stat_mech|entropy needs a microscopic explanation
+pre|maxwell|stat_mech|distribution of molecular speeds (1860)
+pre|probability|stat_mech|probability describes billions of molecules
+au|boltzmann|stat_mech|
+pre|stat_mech|quantum|Planck resorts to Boltzmann's counting of states
+data|blackbody|quantum|far-infrared data force a new formula
+au|planck|quantum|
+pre|quantum|photon|takes the quantum as real, not a calculating trick
+pre|stat_mech|brownian|statistical fluctuations made visible
+pre|new_system|brownian|the atomic hypothesis awaits direct proof
+pre|quantum|bohr_atom|Planck's constant enters the atom
+pre|nucleus|bohr_atom|a "planetary" atom is unstable under Maxwell's laws
+data|spectroscope|bohr_atom|Balmer series (1885) of hydrogen lines
+men|rutherford|bohr|Bohr works in Manchester in 1912
+au|bohr|bohr_atom|
+pre|bohr_atom|stim_emission|electrons jump levels, emitting or absorbing photons
+pre|photon|matter_waves|light is both wave and particle ⇒ so are electrons?
+pre|bohr_atom|exclusion|why don't all electrons drop to the lowest shell?
+data|periodic|exclusion|the pattern 2, 8, 18, 32 demands an explanation
+pre|bohr_atom|matrix_mech|keep only observables: line frequencies and intensities
+men|bohr|heisenberg|Copenhagen, 1924–27
+au|heisenberg|matrix_mech|
+au|heisenberg|uncertainty|
+pre|matter_waves|wave_eq|find the equation for de Broglie's waves
+au|schrodinger|wave_eq|
+au|schrodinger|what_is_life|
+sim|matrix_mech|wave_eq|two formalisms, proved equivalent (1926)
+pre|wave_eq|born_rule||ψ|² is a probability
+pre|matrix_mech|uncertainty|x and p do not commute
+pre|wave_eq|dirac_eq|the wave equation does not fit special relativity
+pre|sr1905|dirac_eq|demand for a Lorentz-invariant equation
+au|dirac|dirac_eq|
+pre|dirac_eq|positron|negative-energy solutions = antiparticles
+tool|cloud_chamber|positron|a track curving the wrong way for an electron
+pre|wave_eq|band_theory|electron waves in a periodic crystal lattice
+pre|exclusion|band_theory|electrons fill the energy bands in order
+pre|wave_eq|nature_bond|Heitler–London (1927): the H₂ bond from wave functions
+pre|uncertainty|epr|does measuring one particle fix the other's state?
+pre|born_rule|epr|Einstein: "God does not play dice"
+pre|epr|shor|entanglement becomes a computing resource
+pre|dirac_eq|qed|relativistic electron + quantised field
+tool|radar|lamb|wartime microwave techniques
+data|lamb|qed|a precise measurement forces renormalisation
+au|feynman|qed|
+pre|qed|yang_mills|template for gauge theories
+pre|stim_emission|laser|light amplified by stimulated emission
+tool|radar|laser|microwave hardware → maser
+pre|matter_waves|electron_micro|electron wavelength ~100,000× shorter than light
+pre|exclusion|nmr|nuclear spin
+pre|photon|ccd|photoelectric effect in silicon
+tool|barometer|air_pump|Torricelli's tube: a vacuum is real
+tool|air_pump|vacuum_tube|ever better vacuums (Geissler's mercury pump)
+tool|vacuum_tube|cathode|discharge through very thin gas
+tool|induction|cathode|Ruhmkorff induction coil supplies high voltage
+pre|cathode|xrays|a screen glows while he studies cathode rays
+au|rontgen|xrays|
+pre|xrays|radioactivity|Becquerel looks for X-rays from phosphors, finds uranium
+pre|radioactivity|radium|search for other elements that emit rays
+au|curie|radium|
+pre|cathode|electron|charge-to-mass ratio of cathode rays measured
+pre|electrochem|electron|charge comes in smallest units (Faraday; Stoney 1874)
+au|thomson|electron|
+men|thomson|rutherford|Cavendish Laboratory, 1895–98
+pre|radium|gold_foil|strong alpha source to use as projectiles
+au|rutherford|gold_foil|
+au|rutherford|nucleus|
+data|gold_foil|nucleus|1 in 8,000 particles bounces back
+pre|xrays|xray_cryst|X-rays diffract from crystal lattices
+tool|xray_cryst|atomic_number|measures each element's characteristic X-ray lines
+pre|nucleus|atomic_number|nuclear charge defines the element
+pre|bohr_atom|atomic_number|frequency ∝ (Z − 1)², just as Bohr's model says
+au|moseley|atomic_number|
+uni|periodic|atomic_number|the table's order is nuclear charge, not weight
+pre|radioactivity|neutrino|continuous beta spectrum: energy seems to vanish
+pre|nucleus|cyclotron|wish to bombard nuclei with fast particles
+pre|nucleus|neutron|nuclei weigh more than their protons
+men|rutherford|chadwick|Rutherford's deputy at the Cavendish
+au|chadwick|neutron|
+pre|neutron|slow_neutrons|no charge → slips easily into nuclei
+au|fermi|slow_neutrons|
+au|fermi|cp1|
+pre|slow_neutrons|fission|uranium bombarded in search of "transuranic" elements
+au|meitner|fission|
+pre|emc2|fission|Meitner computes ~200 MeV from the mass defect
+pre|fission|cp1|each fission frees 2–3 neutrons
+pre|cp1|trinity|reactors breed plutonium
+tool|cyclotron|trinity|plutonium discovered (1940–41)
+tool|cp1|neutrino|a reactor as neutrino source (1956)
+pre|radioactivity|radiometric|decay rate = a geological clock
+ref|radioactivity|kelvin_age|a new heat source inside the Earth
+ref|radiometric|kelvin_age|rocks are billions of years old
+pre|xrays|xray_med|in clinical use within months
+au|wu|parity|
+data|parity|electroweak|the weak force acts only on left-handed particles
+pre|yang_mills|electroweak|gauge theory SU(2) × U(1)
+pre|higgs_mech|electroweak|gauge bosons gain mass without wrecking the theory
+uni|qed|electroweak|electromagnetism + weak force
+pre|electroweak|wz|predicts the W and Z masses
+pre|quarks|qcd|quarks carry "colour"
+pre|yang_mills|qcd|gauge theory SU(3)
+uni|electroweak|standard_model|the electroweak part
+uni|qcd|standard_model|the strong-force part
+pre|standard_model|higgs|the last missing piece
+pre|higgs_mech|higgs|predicts a new scalar particle
+pre|cyclotron|lhc|lineage of circular accelerators
+tool|lhc|higgs|collisions at 7–8 TeV
+pre|neutrino|neutrino_osc|missing solar and atmospheric neutrinos
+ref|neutrino_osc|standard_model|neutrinos have mass: the Standard Model is incomplete
+inf|four_elements|alchemy|change the "qualities" and one substance becomes another
+inf|alchemy|jabir|Alexandrian and Persian alchemical tradition
+inf|alchemy|gunpowder|Daoist alchemists seeking an elixir of life
+pre|alchemy|sceptical|furnaces, retorts, acids: a stock of lab technique
+inf|atomism|sceptical|corpuscular philosophy (Gassendi) → Boyle
+ref|sceptical|four_elements|elements must be found by experiment
+au|boyle|sceptical|
+au|boyle|boyle_law|
+tool|air_pump|boyle_law|air compressed and rarefied in glass tubes
+men|boyle|hooke|Hooke was his assistant and built the pump
+inf|alchemy|phlogiston|the alchemists' "principle of combustion"
+pre|boyle_law|fixed_air|gases become things to measure
+pre|fixed_air|hydrogen|there are different kinds of "air"
+pre|fixed_air|oxygen|techniques for collecting and weighing gases
+inf|phlogiston|oxygen|Scheele and Priestley read it in phlogiston terms
+au|scheele|oxygen|
+au|priestley|oxygen|
+au|priestley|photosynthesis|
+sim|scheele|priestley|both found oxygen, unknown to each other
+pre|oxygen|traite|oxygen is the key to burning and breathing
+pre|hydrogen|traite|water = hydrogen + oxygen, not an element
+au|lavoisier|traite|
+ref|traite|phlogiston|burning = combining with oxygen; weight goes up
+ref|traite|four_elements|water and air can both be taken apart
+pre|traite|new_system|conservation of mass + a list of elements
+inf|atomism|new_system|an ancient idea becomes a quantitative hypothesis
+au|dalton|new_system|
+pre|new_system|avogadro|gases react in whole-number volumes (Gay-Lussac 1808)
+pre|new_system|karlsruhe|confusion: is water HO or H₂O?
+pre|avogadro|karlsruhe|Cannizzaro revives Avogadro
+tool|voltaic|electrochem|electrolysis isolates K and Na
+pre|electrochem|ionic|charged ions in solution
+pre|electrochem|li_ion|ions shuttle between two electrodes
+ref|urea|vitalism|a substance "of life" made from an inorganic salt
+pre|urea|structure|isomers: same formula, different substance → structure
+inf|chirality|structure|molecules have three-dimensional shape
+inf|chirality|germ_theory|from tartrate crystals Pasteur moves to fermentation
+tool|mauve|koch_tb|aniline dyes make bacteria visible
+tool|mauve|mitosis|staining reveals "chromatin"
+pre|mauve|haber_bosch|BASF grew up on dyes
+pre|structure|polymers|covalent bonds link into long chains
+pre|karlsruhe|periodic|agreed atomic weights → the pattern appears
+pre|karlsruhe|meyer|at the same congress, with the same Cannizzaro pamphlet
+au|mendeleev|periodic|
+sim|mendeleev|meyer|independent; Mendeleev dared to predict
+pre|periodic|gallium|predicts eka-aluminium, eka-boron, eka-silicon
+tool|spectroscope|gallium|gallium betrayed by a violet spectral line
+tool|spectroscope|noble_gases|helium and argon recognised by their spectra
+pre|periodic|noble_gases|the table has room for a whole new group
+pre|chem_thermo|haber_bosch|equilibrium N₂ + 3H₂ ⇌ 2NH₃ needs high pressure and a catalyst
+au|haber|haber_bosch|
+pre|electron|lewis|bonding is the business of outer electrons
+pre|periodic|lewis|the octet rule
+pre|lewis|nature_bond|the shared pair computed with quantum mechanics
+au|pauling|nature_bond|
+pre|nature_bond|double_helix|Pauling: α-helix (1951), model building with hydrogen bonds
+tool|xray_cryst|hodgkin|solving the structures of large molecules
+pre|penicillin_prod|hodgkin|pure penicillin crystals to X-ray

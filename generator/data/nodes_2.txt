@@ -1,0 +1,149 @@
+# KIND|id|year|band|tier|title|sub            (P adds |life|wikipedia title)
+# KIND: P person · W work · D discovery/theory · F superseded theory · X key experiment/observation
+#       I invention/instrument · M institutional milestone · E context event
+# year = where the node sits on the time axis (negative = BC). People sit at the year of their main contribution.
+
+P|aristotle|-340|phys.mech|1|Aristotle|Athens · logic, physics, biology, cosmology|384–322 BC|Aristotle
+F|aristotle_physics|-340|phys.mech|2|Aristotelian physics|heavy bodies fall faster; motion needs a sustaining force
+P|philoponus|530|phys.mech|3|John Philoponus|Alexandria · criticised Aristotle on falling and throwing|~490–~570|John Philoponus
+D|impetus|1350|phys.mech|3|Impetus theory (Buridan, c. 1350)|forerunner of inertia
+X|inclined|1604|phys.mech|3|Inclined-plane experiments (Galileo, c. 1604)|distance ∝ t²
+W|discorsi|1638|phys.mech|2|Discorsi e dimostrazioni matematiche (1638)|free fall, inertia, parabolic trajectories
+P|newton|1672|phys.mech|1|Isaac Newton|Cambridge|1643–1727|Isaac Newton
+W|principia|1687|phys.mech|1|Philosophiæ Naturalis Principia Mathematica (1687)|three laws of motion + universal gravitation
+X|cavendish_exp|1798|phys.mech|3|Cavendish experiment (1798)|torsion balance: density of the Earth → G
+X|michelson_morley|1887|phys.mech|2|Michelson–Morley experiment (1887)|no "ether wind" detected
+D|lorentz|1904|phys.mech|3|Lorentz transformations (1892–1904)|FitzGerald, Lorentz, Poincaré
+P|einstein|1905|phys.mech|1|Albert Einstein|Bern → Zurich → Berlin → Princeton|1879–1955|Albert Einstein
+W|sr1905|1905|phys.mech|1|Zur Elektrodynamik bewegter Körper (1905)|special relativity
+D|emc2|1905|phys.mech|2|E = mc² (1905)|
+D|minkowski|1908|phys.mech|3|Minkowski spacetime (1908)|
+W|gr1915|1915|phys.mech|1|General relativity (Nov 1915)|gravity = curvature of spacetime
+P|alhazen|1015|phys.em|2|Ibn al-Haytham (Alhazen)|Basra → Cairo|~965–~1040|Ibn al-Haytham
+W|manazir|1021|phys.em|1|Kitāb al-Manāẓir – Book of Optics (c. 1011–21)|we see because light enters the eye; tested by experiment
+P|gilbert|1600|phys.em|3|William Gilbert|London · physician to Elizabeth I|1544–1603|William Gilbert (physicist)
+W|de_magnete|1600|phys.em|2|De Magnete (1600)|the Earth is a giant magnet
+P|huygens|1656|phys.em|2|Christiaan Huygens|The Hague, Paris|1629–1695|Christiaan Huygens
+X|prism|1672|phys.em|3|Prism experiments (Newton, 1666–72)|white light is a mixture of colours
+W|traite_lumiere|1690|phys.em|3|Traité de la lumière (1690)|light is a wave
+W|opticks|1704|phys.em|2|Opticks (Newton, 1704)|the particle theory of light rules the 18th century
+P|franklin|1752|phys.em|3|Benjamin Franklin|Philadelphia · positive/negative charge; lightning is electric|1706–1790|Benjamin Franklin
+X|galvani|1791|phys.em|3|"Animal electricity" (Galvani, 1780–91)|frog legs twitch when touched with metals
+X|young|1801|phys.em|2|Double-slit interference (Young, 1801–03)|
+D|fresnel|1818|phys.em|3|Fresnel's wave theory (1815–21)|diffraction, transverse waves; the "Poisson spot"
+F|ether|1820|phys.em|3|Luminiferous ether|assumed medium for light waves
+X|oersted|1820|phys.em|2|Ørsted: a current deflects a compass needle (1820)|
+D|ampere|1826|phys.em|3|Electrodynamics (Ampère, 1820–26)|
+P|faraday|1831|phys.em|2|Michael Faraday|Royal Institution · self-taught bookbinder's apprentice|1791–1867|Michael Faraday
+D|induction|1831|phys.em|1|Electromagnetic induction (1831)|a changing magnetic field drives a current
+D|field|1845|phys.em|3|The field concept (Faraday, 1845–52)|lines of force replace action at a distance
+P|maxwell|1865|phys.em|2|James Clerk Maxwell|Edinburgh, London, Cambridge|1831–1879|James Clerk Maxwell
+W|maxwell1865|1865|phys.em|1|A Dynamical Theory of the Electromagnetic Field (1865)|light is an electromagnetic wave
+W|treatise|1873|phys.em|3|A Treatise on Electricity and Magnetism (1873)|
+X|hertz|1887|phys.em|2|Hertz generates and detects radio waves (1886–88)|
+F|caloric|1780|phys.qm|3|Caloric theory|heat is a weightless fluid
+X|rumford|1798|phys.qm|3|Rumford's cannon boring (1798)|friction yields heat without limit
+P|carnot|1824|phys.qm|2|Sadi Carnot|Paris · military engineer, died at 36|1796–1832|Nicolas Léonard Sadi Carnot
+W|carnot1824|1824|phys.qm|2|Réflexions sur la puissance motrice du feu (1824)|maximum efficiency depends only on two temperatures
+X|joule|1845|phys.qm|3|Mechanical equivalent of heat (Joule, 1843–50)|
+D|first_law|1847|phys.qm|1|Conservation of energy (1842–47)|Mayer · Joule · Helmholtz
+D|second_law|1850|phys.qm|2|Second law of thermodynamics|Clausius 1850 · Kelvin 1851 · entropy 1865
+P|boltzmann|1877|phys.qm|2|Ludwig Boltzmann|Vienna, Graz|1844–1906|Ludwig Boltzmann
+D|stat_mech|1877|phys.qm|2|Statistical mechanics (1877)|S = k log W
+X|blackbody|1899|phys.qm|3|Black-body spectrum (PTR Berlin, 1899–1900)|data depart from Wien's law
+P|planck|1900|phys.qm|2|Max Planck|Berlin|1858–1947|Max Planck
+D|quantum|1900|phys.qm|1|Energy quanta E = hν (Dec 1900)|
+D|photon|1905|phys.qm|2|Light quanta (Einstein, 1905)|explains the photoelectric effect
+X|brownian|1908|phys.qm|2|Brownian motion|Einstein 1905 → Perrin 1908: atoms are real
+P|bohr|1913|phys.qm|2|Niels Bohr|Copenhagen|1885–1962|Niels Bohr
+D|bohr_atom|1913|phys.qm|2|Bohr model of the atom (1913)|quantised orbits
+D|stim_emission|1917|phys.qm|3|Stimulated emission (Einstein, 1917)|
+D|matter_waves|1924|phys.qm|2|Matter waves (de Broglie, 1924)|λ = h/p
+D|exclusion|1925|phys.qm|2|Pauli exclusion principle (1925)|plus spin (Uhlenbeck, Goudsmit)
+P|heisenberg|1925|phys.qm|2|Werner Heisenberg|Göttingen, Copenhagen|1901–1976|Werner Heisenberg
+D|matrix_mech|1925|phys.qm|2|Matrix mechanics (1925)|Heisenberg, Born, Jordan
+P|schrodinger|1926|phys.qm|2|Erwin Schrödinger|Zurich|1887–1961|Erwin Schrödinger
+D|wave_eq|1926|phys.qm|1|Schrödinger equation (1926)|
+D|born_rule|1926|phys.qm|3|Probability interpretation (Born, 1926)|
+D|uncertainty|1927|phys.qm|2|Uncertainty principle (1927)|
+P|dirac|1928|phys.qm|2|Paul Dirac|Cambridge|1902–1984|Paul Dirac
+D|dirac_eq|1928|phys.qm|2|Dirac equation (1928)|quantum theory + special relativity → antimatter
+D|band_theory|1931|phys.qm|3|Band theory of solids (Bloch 1928; Wilson 1931)|metals, semiconductors, insulators
+X|positron|1932|phys.qm|3|Positron (Anderson, 1932)|
+D|epr|1935|phys.qm|3|Quantum entanglement|EPR 1935 → Bell 1964 → Aspect 1982
+X|lamb|1947|phys.qm|3|Lamb shift (1947)|
+P|feynman|1948|phys.qm|2|Richard Feynman|Cornell → Caltech|1918–1988|Richard Feynman
+D|qed|1948|phys.qm|2|Quantum electrodynamics (1947–49)|Tomonaga, Schwinger, Feynman, Dyson
+X|cathode|1869|phys.nuc|3|Cathode rays (Hittorf 1869; Crookes 1879)|
+P|rontgen|1895|phys.nuc|2|Wilhelm Röntgen|Würzburg|1845–1923|Wilhelm Röntgen
+X|xrays|1895|phys.nuc|2|X-rays (Nov 1895)|
+X|radioactivity|1896|phys.nuc|2|Radioactivity of uranium (Becquerel, 1896)|
+P|thomson|1897|phys.nuc|2|J. J. Thomson|Cavendish Laboratory|1856–1940|J. J. Thomson
+D|electron|1897|phys.nuc|1|Electron (1897)|the first subatomic particle
+P|curie|1898|phys.nuc|2|Marie Curie|Paris · worked with Pierre Curie; two Nobel Prizes|1867–1934|Marie Curie
+D|radium|1898|phys.nuc|2|Polonium and radium (1898)|coins the word "radioactivity"
+P|rutherford|1908|phys.nuc|2|Ernest Rutherford|McGill → Manchester → Cavendish|1871–1937|Ernest Rutherford
+X|gold_foil|1909|phys.nuc|2|Alpha scattering on gold foil (Geiger & Marsden, 1909)|
+D|nucleus|1911|phys.nuc|1|Atomic nucleus (1911)|
+P|moseley|1913|phys.nuc|3|Henry Moseley|Manchester, Oxford · killed at Gallipoli, aged 27|1887–1915|Henry Moseley
+D|atomic_number|1913|phys.nuc|2|Moseley's law (1913)|atomic number = nuclear charge
+D|neutrino|1956|phys.nuc|3|Neutrino|Pauli 1930 → Fermi 1934 → Cowan & Reines 1956
+P|chadwick|1932|phys.nuc|3|James Chadwick|Cavendish Laboratory|1891–1974|James Chadwick
+D|neutron|1932|phys.nuc|2|Neutron (1932)|
+P|fermi|1934|phys.nuc|2|Enrico Fermi|Rome → Chicago|1901–1954|Enrico Fermi
+X|slow_neutrons|1934|phys.nuc|3|Artificial radioactivity (Joliot-Curie) and slow neutrons (Fermi), 1934|
+P|meitner|1938|phys.nuc|2|Lise Meitner|Berlin → Stockholm · the 1944 Nobel went to Hahn alone|1878–1968|Lise Meitner
+D|fission|1938|phys.nuc|1|Nuclear fission (Dec 1938)|measured by Hahn & Strassmann; explained by Meitner & Frisch
+X|cp1|1942|phys.nuc|2|Chicago Pile-1 (2 Dec 1942)|first self-sustaining chain reaction
+X|trinity|1945|phys.nuc|2|Trinity test (16 July 1945)|
+D|yang_mills|1954|phys.nuc|3|Yang–Mills gauge theory (1954)|
+P|wu|1957|phys.nuc|3|Chien-Shiung Wu|Columbia · the 1957 Nobel went to Lee and Yang only|1912–1997|Chien-Shiung Wu
+X|parity|1957|phys.nuc|3|Parity violation (1956–57)|
+D|quarks|1964|phys.nuc|2|Quark model (Gell-Mann; Zweig, 1964)|
+D|higgs_mech|1964|phys.nuc|3|Higgs mechanism (1964)|Brout & Englert · Higgs · Guralnik, Hagen, Kibble
+D|electroweak|1967|phys.nuc|2|Electroweak unification (1961–68)|Glashow, Weinberg, Salam
+D|qcd|1973|phys.nuc|3|Quantum chromodynamics (1973)|asymptotic freedom: Gross, Wilczek, Politzer
+D|standard_model|1975|phys.nuc|1|Standard Model (c. 1973–78)|
+X|wz|1983|phys.nuc|3|W and Z bosons (CERN, 1983)|
+X|neutrino_osc|1998|phys.nuc|3|Neutrino oscillations (Super-Kamiokande, 1998)|neutrinos have mass
+X|higgs|2012|phys.nuc|2|Higgs boson (LHC, 4 July 2012)|
+F|four_elements|-450|chem.atom|3|Four elements (Empedocles, c. 450 BC)|earth, water, air, fire
+D|atomism|-400|chem.atom|3|Atomism (Leucippus, Democritus, c. 400 BC)|a philosophical guess, no experiments yet
+F|alchemy|300|chem.react|2|Alchemy|Alexandria, China → Islamic world → Europe
+P|jabir|780|chem.react|3|Jabir ibn Hayyan (Geber)|distillation, crystallisation, classifying substances|~721–~815|Jabir ibn Hayyan
+P|boyle|1661|chem.atom|2|Robert Boyle|Oxford, London|1627–1691|Robert Boyle
+W|sceptical|1661|chem.atom|2|The Sceptical Chymist (1661)|elements must be established by experiment
+D|boyle_law|1662|chem.atom|3|Boyle's law (1662)|pV = constant
+F|phlogiston|1703|chem.react|2|Phlogiston theory (Becher 1667; Stahl 1703)|burning = release of phlogiston
+D|fixed_air|1756|chem.react|3|"Fixed air" CO₂ (Black, 1754–56)|a gas is a chemical substance that can be weighed
+D|hydrogen|1766|chem.react|3|Hydrogen (Cavendish, 1766)|water is a compound (1784)
+P|scheele|1772|chem.react|3|Carl Wilhelm Scheele|Sweden · apothecary|1742–1786|Carl Wilhelm Scheele
+P|priestley|1774|chem.react|3|Joseph Priestley|England → America · called oxygen "dephlogisticated air"|1733–1804|Joseph Priestley
+D|oxygen|1774|chem.react|2|Oxygen|Scheele c. 1771–72 (printed 1777) · Priestley 1774 · explained by Lavoisier 1775–77
+P|lavoisier|1789|chem.react|2|Antoine Lavoisier|Paris · worked with his wife, Marie-Anne Paulze|1743–1794|Antoine Lavoisier
+W|traite|1789|chem.react|1|Traité élémentaire de chimie (1789)|conservation of mass, 33 "simple substances", new nomenclature
+P|dalton|1808|chem.atom|2|John Dalton|Manchester · Quaker schoolteacher|1766–1844|John Dalton
+W|new_system|1808|chem.atom|1|A New System of Chemical Philosophy (1808)|each element has atoms of its own weight
+D|electrochem|1807|chem.react|3|Elements isolated by electrolysis (Davy, 1807–08)|K, Na, Ca, Ba; Faraday's laws of electrolysis 1833
+F|vitalism|1810|chem.react|3|Vitalism|organic compounds can only be made by living things
+D|avogadro|1811|chem.atom|2|Avogadro's hypothesis (1811)|distinguishes atoms from molecules; ignored for ~50 years
+X|urea|1828|chem.react|2|Synthesis of urea (Wöhler, 1828)|
+X|chirality|1848|chem.react|3|Pasteur separates mirror-image crystals (1848)|molecules come in left- and right-handed forms
+I|mauve|1856|chem.react|3|Mauveine dye (Perkin, 1856)|start of the organic chemical industry
+D|structure|1858|chem.react|2|Structural theory of chemistry|Kekulé, Couper 1858: carbon has valence 4 · benzene ring 1865
+M|karlsruhe|1860|chem.atom|2|Karlsruhe Congress (1860)|Cannizzaro: agreed atomic weights
+P|mendeleev|1869|chem.atom|2|Dmitri Mendeleev|St Petersburg|1834–1907|Dmitri Mendeleev
+D|periodic|1869|chem.atom|1|Periodic table (1869)|leaves gaps for undiscovered elements
+P|meyer|1870|chem.atom|3|Lothar Meyer|Germany · similar table, published 1870|1830–1895|Julius Lothar Meyer
+X|gallium|1875|chem.atom|3|Gallium 1875 · scandium 1879 · germanium 1886|match Mendeleev's predictions
+D|chem_thermo|1876|chem.react|3|Chemical thermodynamics (Gibbs, 1876–78)|free energy, phase equilibrium
+D|ionic|1887|chem.react|3|Ionic dissociation (Arrhenius, 1884–87)|
+D|noble_gases|1894|chem.atom|3|Noble gases (Rayleigh & Ramsay, 1894–98)|a whole new column of the table
+P|haber|1909|chem.react|2|Fritz Haber|Karlsruhe → Berlin|1868–1934|Fritz Haber
+I|haber_bosch|1913|chem.react|1|Haber–Bosch process (1909; plant 1913)|fixes nitrogen from air → fertiliser
+D|lewis|1916|chem.react|2|Electron-pair bond (Lewis, 1916)|
+D|polymers|1920|chem.react|3|Macromolecules (Staudinger, 1920)|Bakelite 1907 · nylon 1935
+P|pauling|1939|chem.react|2|Linus Pauling|Caltech|1901–1994|Linus Pauling
+W|nature_bond|1939|chem.react|2|The Nature of the Chemical Bond (1939)|chemical bonding derived from quantum mechanics
+P|hodgkin|1945|chem.react|3|Dorothy Hodgkin|Oxford · structures of penicillin 1945, B12 1956, insulin 1969|1910–1994|Dorothy Hodgkin
+I|li_ion|1985|chem.react|3|Lithium-ion battery (1976–91)|Whittingham, Goodenough, Yoshino

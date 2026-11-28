@@ -941,6 +941,10 @@ ul {
   color: var(--ink-2);
 }
 
+.about-body a {
+  color: var(--accent);
+}
+
 .credits {
   max-height: 300px;
   margin-top: 12px;
@@ -1252,6 +1256,10 @@ ul {
 
 .ix-foot a {
   color: var(--accent);
+}
+
+.ix-foot p + p {
+  margin-top: 6px;
 }
 
 @media (min-width: 1500px) {

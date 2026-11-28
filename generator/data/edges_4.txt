@@ -1,0 +1,40 @@
+# TYPE|from|to|label
+# au author · pre prerequisite · inf influence · tool enabling instrument · data data for
+# ctx+ context that pushed · ctx- context that hindered · ref refutes/replaces (new -> old)
+# uni unifies/generalises · men teacher -> student · col collaborators · sim simultaneous / priority dispute
+# a "?" after TYPE marks a disputed link (drawn dashed, label ends with ?)
+
+ctx+|constantinople|de_rev|Bessarion rescues the Greek Almagest → "Epitome" (1496)
+ctx+|exploration|logarithm|navigation and astronomy need masses of trigonometric calculation
+pre|fresnel|doppler|light is a wave → frequency changes with motion
+pre|exclusion|chandra|electron degeneracy pressure
+pre|sr1905|chandra|electrons in white dwarfs move near the speed of light
+pre|caloric|rumford|if heat were a substance it would run out
+pre|rumford|joule|heat is motion → measure the exchange rate
+tool|cyclotron|quarks|accelerators find hundreds of hadrons to classify
+pre|group_theory|quarks|SU(3) symmetry sorts hadrons into multiplets
+pre|yang_mills|higgs_mech|gauge bosons ought to be massless
+pre|traite|urea|elemental analysis: organic and inorganic share C, H, N, O
+pre|fresnel|chirality|polarised light (Biot, 1815) as a probe of molecules
+ctx+|patronage|strata|Steno was physician to the Medici in Florence
+pre|principles_geology|ice_age|reading landscape through present processes: Alpine glaciers
+ctx+|industrial|ozone|CFCs (1928) spread as refrigerants
+ctx+|industrial|malthus|Britain's population soars; urban poverty
+inf|discorsi|redi|Galileo's experimental spirit in Florence
+pre|cell_theory|nuclein|cell nuclei isolated for chemical analysis
+pre|koch_tb|griffith|bacteriology: typing pneumococcus strains
+pre|virus|restriction|why do phages grow on only some bacterial strains?
+pre|qanun|pulmonary|Ibn al-Nafis writes an anatomical commentary on the Canon
+ctx+|exploration|lind|scurvy kills more sailors than battle
+inf|fabrica|semmelweis|students go straight from dissection to delivery
+pre|virchow|hela|human cells kept alive outside the body
+inf|logarithm|pascaline|the urge to mechanise calculation (Schickard, 1623)
+tool|paper|movable_type|printing on paper
+pre|de_magnete|leyden|static electricity studied with friction machines
+pre|xrays|cloud_chamber|X-rays ionise air → droplets form along the track
+pre|herschel|blackbody|infrared rays (1800): heat radiation is also "light"
+inf|haber|ww1|personally directs the chlorine attack at Ypres (1915)
+men|lyell|darwin|friend and mentor; arranged the 1858 reading
+col|doudna|charpentier|met at a conference in 2011; joint paper 2012
+inf|turing|von_neumann|met at Princeton, 1936–38
+tool|radar|pulsar|radar engineers (Ryle, Hewish) build radio astronomy after the war

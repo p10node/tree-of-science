@@ -1,0 +1,32 @@
+name: Correction
+description: A wrong date, a wrong description, a link that should not be there, or one that is missing.
+title: "Correction: "
+labels: [data]
+body:
+  - type: input
+    id: card
+    attributes:
+      label: Card or link
+      description: The address of the card or link on the site, or its name.
+      placeholder: https://science.p10node.org/tree-of-science/#principia
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A book, a paper or a page that supports the correction. A correction without a source may take longer.
+    validations:
+      required: true

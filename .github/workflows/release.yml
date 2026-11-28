@@ -1,0 +1,49 @@
+name: Release
+
+# Pushing a tag vX.Y.Z publishes a GitHub release with the built site attached.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish the release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: .bun-version
+
+      - name: Check that the tag is the version in package.json
+        run: |
+          version="v$(bun -e "console.log(require('./package.json').version)")"
+          if [ "$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::The tag is $GITHUB_REF_NAME but package.json says $version."
+            exit 1
+          fi
+
+      - run: bun install --frozen-lockfile
+      - run: bun run data:check
+      - run: bun run build
+      - run: bun run scripts/check-links.ts
+
+      - name: Pack the built site
+        run: cd dist && zip -qr "../tree-of-science-$GITHUB_REF_NAME.zip" .
+
+      # The notes are this version's section of CHANGELOG.md.
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk -v version="${GITHUB_REF_NAME#v}" '
+            index($0, "## [" version "]") == 1 { on = 1; next }
+            on && index($0, "## [") == 1 { exit }
+            on { print }
+          ' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "See CHANGELOG.md." > notes.md
+          gh release create "$GITHUB_REF_NAME" "tree-of-science-$GITHUB_REF_NAME.zip" --title "$GITHUB_REF_NAME" --notes-file notes.md --verify-tag

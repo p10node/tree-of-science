@@ -1,0 +1,856 @@
+{
+ "pythagoras": {
+  "file": "pythagoras.jpg",
+  "page": "Pythagoras",
+  "image": "Pythagoras_in_the_Roman_Forum,_Colosseum.jpg",
+  "width": 250,
+  "height": 362
+ },
+ "euclid": {
+  "file": "euclid.jpg",
+  "page": "Euclid",
+  "image": "Italian_-_Euclid_-_Google_Art_Project.jpg",
+  "width": 250,
+  "height": 338
+ },
+ "archimedes": {
+  "file": "archimedes.jpg",
+  "page": "Archimedes",
+  "image": "Domenico-Fetti_Archimedes_1620.jpg",
+  "width": 250,
+  "height": 333
+ },
+ "apollonius": {
+  "file": "apollonius.jpg",
+  "page": "Apollonius of Perga",
+  "image": "Apollonii_Pergei_Opera_1537_detail.jpg",
+  "width": 248,
+  "height": 257
+ },
+ "aryabhata": {
+  "file": "aryabhata.jpg",
+  "page": "Aryabhata",
+  "image": "Aryabhatta_of_Bihar.jpg",
+  "width": 250,
+  "height": 358
+ },
+ "khwarizmi": {
+  "file": "khwarizmi.jpg",
+  "page": "Al-Khwarizmi",
+  "image": "Madrid_-_Ciudad_Universitaria,_Monumento_a_Muhammad_al-Juarismi_(cropped).jpg",
+  "width": 250,
+  "height": 333
+ },
+ "fibonacci": {
+  "file": "fibonacci.jpg",
+  "page": "Fibonacci",
+  "image": "Leonardo_Fibonacci.JPG",
+  "width": 250,
+  "height": 333
+ },
+ "descartes": {
+  "file": "descartes.jpg",
+  "page": "René Descartes",
+  "image": "Frans_Hals_-_Portret_van_René_Descartes.jpg",
+  "width": 250,
+  "height": 306
+ },
+ "fermat": {
+  "file": "fermat.jpg",
+  "page": "Pierre de Fermat",
+  "image": "Pierre_de_Fermat.jpg",
+  "width": 250,
+  "height": 334
+ },
+ "pascal": {
+  "file": "pascal.jpg",
+  "page": "Blaise Pascal",
+  "image": "Blaise_Pascal_Versailles,_circa_1690.JPG",
+  "width": 250,
+  "height": 298
+ },
+ "leibniz": {
+  "file": "leibniz.jpg",
+  "page": "Gottfried Wilhelm Leibniz",
+  "image": "Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg",
+  "width": 250,
+  "height": 309
+ },
+ "euler": {
+  "file": "euler.jpg",
+  "page": "Leonhard Euler",
+  "image": "Leonhard_Euler_-_Jakob_Emanuel_Handmann_(Kunstmuseum_Basel).jpg",
+  "width": 250,
+  "height": 323
+ },
+ "laplace": {
+  "file": "laplace.jpg",
+  "page": "Pierre-Simon Laplace",
+  "image": "Laplace,_Pierre-Simon,_marquis_de.jpg",
+  "width": 250,
+  "height": 293
+ },
+ "gauss": {
+  "file": "gauss.jpg",
+  "page": "Carl Friedrich Gauss",
+  "image": "Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+  "width": 250,
+  "height": 318
+ },
+ "fourier": {
+  "file": "fourier.jpg",
+  "page": "Joseph Fourier",
+  "image": "Fourier2_-_restoration1.jpg",
+  "width": 250,
+  "height": 316
+ },
+ "galois": {
+  "file": "galois.jpg",
+  "page": "Évariste Galois",
+  "image": "Evariste_galois.jpg",
+  "width": 250,
+  "height": 323
+ },
+ "lobachevsky": {
+  "file": "lobachevsky.jpg",
+  "page": "Nikolai Lobachevsky",
+  "image": "Lobachevsky_03_crop.jpg",
+  "width": 250,
+  "height": 355
+ },
+ "bolyai": {
+  "file": "bolyai.jpg",
+  "page": "János Bolyai",
+  "image": "Bolyai_János_(Márkos_Ferenc_festménye).jpg",
+  "width": 250,
+  "height": 399
+ },
+ "riemann": {
+  "file": "riemann.jpg",
+  "page": "Bernhard Riemann",
+  "image": "Georg_Friedrich_Bernhard_Riemann.jpeg",
+  "width": 250,
+  "height": 273
+ },
+ "cantor": {
+  "file": "cantor.jpg",
+  "page": "Georg Cantor",
+  "image": "Georg_Cantor_(Porträt).jpg",
+  "width": 250,
+  "height": 338
+ },
+ "poincare": {
+  "file": "poincare.png",
+  "page": "Henri Poincaré",
+  "image": "PSM_V82_D416_Henri_Poincare.png",
+  "width": 250,
+  "height": 320
+ },
+ "hilbert": {
+  "file": "hilbert.jpg",
+  "page": "David Hilbert",
+  "image": "Hilbert.jpg",
+  "width": 250,
+  "height": 339
+ },
+ "noether": {
+  "file": "noether.jpg",
+  "page": "Emmy Noether",
+  "image": "Emmy_Noether_(3x4_cropped).jpg",
+  "width": 250,
+  "height": 335
+ },
+ "godel": {
+  "file": "godel.jpg",
+  "page": "Kurt Gödel",
+  "image": "Kurt_gödel.jpg",
+  "width": 212,
+  "height": 270
+ },
+ "aristarchus": {
+  "file": "aristarchus.png",
+  "page": "Aristarchus of Samos",
+  "image": "Aristarco.PNG",
+  "width": 200,
+  "height": 213
+ },
+ "hipparchus": {
+  "file": "hipparchus.jpg",
+  "page": "Hipparchus",
+  "image": "Head_of_Hipparchus_(cropped).jpg",
+  "width": 250,
+  "height": 311
+ },
+ "zhang_heng": {
+  "file": "zhang_heng.jpg",
+  "page": "Zhang Heng",
+  "image": "20251004_Tomb_of_Zhang_Heng_03.jpg",
+  "width": 250,
+  "height": 375
+ },
+ "ptolemy": {
+  "file": "ptolemy.jpg",
+  "page": "Ptolemy",
+  "image": "Ptolemy_1476_with_armillary_sphere_model.jpg",
+  "width": 250,
+  "height": 368
+ },
+ "tusi": {
+  "file": "tusi.jpg",
+  "page": "Nasir al-Din al-Tusi",
+  "image": "Nasir_al-Din_Tusi.jpg",
+  "width": 250,
+  "height": 330
+ },
+ "copernicus": {
+  "file": "copernicus.jpg",
+  "page": "Nicolaus Copernicus",
+  "image": "Nikolaus_Kopernikus_MOT.jpg",
+  "width": 250,
+  "height": 312
+ },
+ "tycho": {
+  "file": "tycho.jpg",
+  "page": "Tycho Brahe",
+  "image": "Porträtt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif",
+  "width": 250,
+  "height": 308
+ },
+ "galileo": {
+  "file": "galileo.jpg",
+  "page": "Galileo Galilei",
+  "image": "Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+  "width": 250,
+  "height": 317
+ },
+ "kepler": {
+  "file": "kepler.jpg",
+  "page": "Johannes Kepler",
+  "image": "JKepler.jpg",
+  "width": 250,
+  "height": 359
+ },
+ "halley": {
+  "file": "halley.jpg",
+  "page": "Edmond Halley",
+  "image": "Edmund_Halley.jpg",
+  "width": 250,
+  "height": 304
+ },
+ "herschel": {
+  "file": "herschel.jpg",
+  "page": "William Herschel",
+  "image": "William_Herschel01.jpg",
+  "width": 250,
+  "height": 306
+ },
+ "leavitt": {
+  "file": "leavitt.jpg",
+  "page": "Henrietta Swan Leavitt",
+  "image": "Henrietta_Swan_Leavitt.jpg",
+  "width": 250,
+  "height": 332
+ },
+ "hubble": {
+  "file": "hubble.jpg",
+  "page": "Edwin Hubble",
+  "image": "Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG",
+  "width": 250,
+  "height": 316
+ },
+ "payne": {
+  "file": "payne.jpg",
+  "page": "Cecilia Payne-Gaposchkin",
+  "image": "Cecilia_Helena_Payne-Gaposchkin_(1900-1979)_-_Science_Service.jpg",
+  "width": 250,
+  "height": 193
+ },
+ "lemaitre": {
+  "file": "lemaitre.jpg",
+  "page": "Georges Lemaître",
+  "image": "GLemaitre30.jpg",
+  "width": 250,
+  "height": 374
+ },
+ "bell_burnell": {
+  "file": "bell_burnell.jpg",
+  "page": "Jocelyn Bell Burnell",
+  "image": "Launch_of_IYA_2009,_Paris_-_Grygar,_Bell_Burnell_cropped.jpg",
+  "width": 250,
+  "height": 349
+ },
+ "rubin": {
+  "file": "rubin.jpg",
+  "page": "Vera Rubin",
+  "image": "Vera_Rubin_with_antique_globes.jpg",
+  "width": 250,
+  "height": 412
+ },
+ "aristotle": {
+  "file": "aristotle.jpg",
+  "page": "Aristotle",
+  "image": "Aristotle_Altemps_Inv8575.jpg",
+  "width": 250,
+  "height": 335
+ },
+ "newton": {
+  "file": "newton.jpg",
+  "page": "Isaac Newton",
+  "image": "Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+  "width": 250,
+  "height": 301
+ },
+ "einstein": {
+  "file": "einstein.jpg",
+  "page": "Albert Einstein",
+  "image": "Albert_Einstein_Head_cleaned.jpg",
+  "width": 250,
+  "height": 309
+ },
+ "alhazen": {
+  "file": "alhazen.jpg",
+  "page": "Ibn al-Haytham",
+  "image": "Ibn_al-Haytham_crop.jpg",
+  "width": 250,
+  "height": 331
+ },
+ "gilbert": {
+  "file": "gilbert.jpg",
+  "page": "William Gilbert (physicist)",
+  "image": "William_Gilbert_45626i.jpg",
+  "width": 250,
+  "height": 332
+ },
+ "huygens": {
+  "file": "huygens.jpg",
+  "page": "Christiaan Huygens",
+  "image": "Caspar_Netscher_-_Christiaan_Huygens,_the_astronomer,_1671.jpg",
+  "width": 250,
+  "height": 328
+ },
+ "franklin": {
+  "file": "franklin.jpg",
+  "page": "Benjamin Franklin",
+  "image": "Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+  "width": 250,
+  "height": 308
+ },
+ "faraday": {
+  "file": "faraday.jpg",
+  "page": "Michael Faraday",
+  "image": "Michael_Faraday_sitting_crop.jpg",
+  "width": 250,
+  "height": 331
+ },
+ "maxwell": {
+  "file": "maxwell.jpg",
+  "page": "James Clerk Maxwell",
+  "image": "James-Clerk-Maxwell-1831-1879.jpg",
+  "width": 250,
+  "height": 313
+ },
+ "carnot": {
+  "file": "carnot.jpg",
+  "page": "Nicolas Léonard Sadi Carnot",
+  "image": "Sadi_Carnot.jpeg",
+  "width": 250,
+  "height": 336
+ },
+ "boltzmann": {
+  "file": "boltzmann.jpg",
+  "page": "Ludwig Boltzmann",
+  "image": "Boltzmann2.jpg",
+  "width": 250,
+  "height": 314
+ },
+ "planck": {
+  "file": "planck.jpg",
+  "page": "Max Planck",
+  "image": "Max_Planck_(1858-1947).jpg",
+  "width": 250,
+  "height": 351
+ },
+ "bohr": {
+  "file": "bohr.jpg",
+  "page": "Niels Bohr",
+  "image": "Niels_Bohr.jpg",
+  "width": 250,
+  "height": 352
+ },
+ "heisenberg": {
+  "file": "heisenberg.jpg",
+  "page": "Werner Heisenberg",
+  "image": "Werner_Heisenberg_Portrait_(3x4_cropped).jpg",
+  "width": 250,
+  "height": 333
+ },
+ "schrodinger": {
+  "file": "schrodinger.jpg",
+  "page": "Erwin Schrödinger",
+  "image": "Erwin_Schrödinger_-_Narodowe_Archiwum_Cyfrowe_(1-E-939).jpg",
+  "width": 250,
+  "height": 345
+ },
+ "dirac": {
+  "file": "dirac.jpg",
+  "page": "Paul Dirac",
+  "image": "Paul_Dirac,_1933.jpg",
+  "width": 250,
+  "height": 369
+ },
+ "feynman": {
+  "file": "feynman.jpg",
+  "page": "Richard Feynman",
+  "image": "Richard_Feynman_Nobel.jpg",
+  "width": 250,
+  "height": 353
+ },
+ "rontgen": {
+  "file": "rontgen.jpg",
+  "page": "Wilhelm Röntgen",
+  "image": "Wilhelm_Conrad_Röntgen_(1888-1900),_88374_p.jpg",
+  "width": 250,
+  "height": 322
+ },
+ "thomson": {
+  "file": "thomson.jpg",
+  "page": "J. J. Thomson",
+  "image": "J.J_Thomson.jpg",
+  "width": 250,
+  "height": 391
+ },
+ "curie": {
+  "file": "curie.jpg",
+  "page": "Marie Curie",
+  "image": "Marie_Curie_c._1920s.jpg",
+  "width": 250,
+  "height": 340
+ },
+ "rutherford": {
+  "file": "rutherford.jpg",
+  "page": "Ernest Rutherford",
+  "image": "Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg",
+  "width": 250,
+  "height": 338
+ },
+ "moseley": {
+  "file": "moseley.jpg",
+  "page": "Henry Moseley",
+  "image": "Henry_Moseley_(1887-1915).jpg",
+  "width": 250,
+  "height": 192
+ },
+ "chadwick": {
+  "file": "chadwick.jpg",
+  "page": "James Chadwick",
+  "image": "James_Chadwick.jpg",
+  "width": 250,
+  "height": 312
+ },
+ "fermi": {
+  "file": "fermi.jpg",
+  "page": "Enrico Fermi",
+  "image": "Enrico_Fermi_1943-49.jpg",
+  "width": 250,
+  "height": 309
+ },
+ "meitner": {
+  "file": "meitner.jpg",
+  "page": "Lise Meitner",
+  "image": "Lise_Meitner_NatGeo.jpg",
+  "width": 250,
+  "height": 326
+ },
+ "wu": {
+  "file": "wu.jpg",
+  "page": "Chien-Shiung Wu",
+  "image": "Chien-shiung_Wu_(1912-1997)_C.jpg",
+  "width": 250,
+  "height": 319
+ },
+ "jabir": {
+  "file": "jabir.jpg",
+  "page": "Jabir ibn Hayyan",
+  "image": "Man_Florence,_Ashburnham_1166_fol_12r.jpg",
+  "width": 250,
+  "height": 345
+ },
+ "boyle": {
+  "file": "boyle.jpg",
+  "page": "Robert Boyle",
+  "image": "The_Shannon_Portrait_of_the_Hon_Robert_Boyle.jpg",
+  "width": 250,
+  "height": 316
+ },
+ "scheele": {
+  "file": "scheele.png",
+  "page": "Carl Wilhelm Scheele",
+  "image": "Carl_Wilhelm_Scheele_by_Johann_Gottfried_Scheffner_(cropped).png",
+  "width": 250,
+  "height": 333
+ },
+ "priestley": {
+  "file": "priestley.jpg",
+  "page": "Joseph Priestley",
+  "image": "Joseph_Priestley_(NPG).jpg",
+  "width": 250,
+  "height": 340
+ },
+ "lavoisier": {
+  "file": "lavoisier.jpg",
+  "page": "Antoine Lavoisier",
+  "image": "David_-_Portrait_of_Monsieur_Lavoisier_(cropped)2.jpg",
+  "width": 250,
+  "height": 331
+ },
+ "dalton": {
+  "file": "dalton.jpg",
+  "page": "John Dalton",
+  "image": "John_Dalton_by_Thomas_Phillips,_1835.jpg",
+  "width": 250,
+  "height": 321
+ },
+ "mendeleev": {
+  "file": "mendeleev.jpg",
+  "page": "Dmitri Mendeleev",
+  "image": "Dmitri_Mendeleev.jpg",
+  "width": 250,
+  "height": 344
+ },
+ "meyer": {
+  "file": "meyer.jpg",
+  "page": "Lothar Meyer",
+  "image": "Lothar_Meyer_1883.jpg",
+  "width": 250,
+  "height": 373
+ },
+ "haber": {
+  "file": "haber.jpg",
+  "page": "Fritz Haber",
+  "image": "Portret_van_Professor_Fritz_Haber,_een_chemicus_uit_Duitsland_(foto_1918-_1934),_SFA002023057.jpg",
+  "width": 250,
+  "height": 335
+ },
+ "pauling": {
+  "file": "pauling.jpg",
+  "page": "Linus Pauling",
+  "image": "Linus_Pauling_in_the_1940s.jpg",
+  "width": 250,
+  "height": 358
+ },
+ "hodgkin": {
+  "file": "hodgkin.jpg",
+  "page": "Dorothy Hodgkin",
+  "image": "Dorothy_Hodgkin_Nobel.jpg",
+  "width": 250,
+  "height": 354
+ },
+ "biruni": {
+  "file": "biruni.png",
+  "page": "Al-Biruni",
+  "image": "Abū_Al-Rayḥān_Al-Bīrūnī,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+  "width": 250,
+  "height": 291
+ },
+ "shen_kuo": {
+  "file": "shen_kuo.jpg",
+  "page": "Shen Kuo",
+  "image": "Beijing_Ancient_Observatory_20090715-19_(cropped).jpg",
+  "width": 250,
+  "height": 228
+ },
+ "hutton": {
+  "file": "hutton.jpg",
+  "page": "James Hutton",
+  "image": "Sir_Henry_Raeburn_-_James_Hutton,_1726_-_1797._Geologist_-_PG_2686_-_National_Galleries_of_Scotland.jpg",
+  "width": 250,
+  "height": 299
+ },
+ "humboldt": {
+  "file": "humboldt.jpg",
+  "page": "Alexander von Humboldt",
+  "image": "Stieler,_Joseph_Karl_-_Alexander_von_Humboldt_-_1843.jpg",
+  "width": 250,
+  "height": 308
+ },
+ "anning": {
+  "file": "anning.jpg",
+  "page": "Mary Anning",
+  "image": "Mary_Anning_painting.jpg",
+  "width": 250,
+  "height": 323
+ },
+ "lyell": {
+  "file": "lyell.jpg",
+  "page": "Charles Lyell",
+  "image": "Charles_Lyell00.jpg",
+  "width": 250,
+  "height": 381
+ },
+ "wegener": {
+  "file": "wegener.jpg",
+  "page": "Alfred Wegener",
+  "image": "Alfred_Wegener_ca.1924-30.jpg",
+  "width": 250,
+  "height": 302
+ },
+ "tharp": {
+  "file": "tharp.jpg",
+  "page": "Marie Tharp",
+  "image": "Marie_Tharp_working_with_fathometer_record_(cropped).jpg",
+  "width": 250,
+  "height": 321
+ },
+ "linnaeus": {
+  "file": "linnaeus.jpg",
+  "page": "Carl Linnaeus",
+  "image": "Carl_von_Linné,_1707-1778,_botanist,_professor_(Alexander_Roslin)_-_Nationalmuseum_-_15723_(cropped).tif",
+  "width": 250,
+  "height": 304
+ },
+ "darwin": {
+  "file": "darwin.jpg",
+  "page": "Charles Darwin",
+  "image": "Charles_Darwin_seated_crop.jpg",
+  "width": 250,
+  "height": 329
+ },
+ "wallace": {
+  "file": "wallace.jpg",
+  "page": "Alfred Russel Wallace",
+  "image": "Alfred-Russel-Wallace-c1895.jpg",
+  "width": 250,
+  "height": 366
+ },
+ "margulis": {
+  "file": "margulis.jpg",
+  "page": "Lynn Margulis",
+  "image": "Lynn_Margulis.jpg",
+  "width": 250,
+  "height": 375
+ },
+ "hooke": {
+  "file": "hooke.jpg",
+  "page": "Robert Hooke",
+  "image": "Portrait_of_a_Mathematician_1680c.jpg",
+  "width": 250,
+  "height": 309
+ },
+ "leeuwenhoek": {
+  "file": "leeuwenhoek.jpg",
+  "page": "Antonie van Leeuwenhoek",
+  "image": "Anthonie_van_Leeuwenhoek_(1632-1723)._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg",
+  "width": 250,
+  "height": 296
+ },
+ "mendel": {
+  "file": "mendel.jpg",
+  "page": "Gregor Mendel",
+  "image": "Gregor_Mendel_2.jpg",
+  "width": 250,
+  "height": 339
+ },
+ "morgan": {
+  "file": "morgan.jpg",
+  "page": "Thomas Hunt Morgan",
+  "image": "Thomas_Hunt_Morgan.jpg",
+  "width": 250,
+  "height": 333
+ },
+ "mcclintock": {
+  "file": "mcclintock.jpg",
+  "page": "Barbara McClintock",
+  "image": "Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
+  "width": 250,
+  "height": 205
+ },
+ "franklin_r": {
+  "file": "franklin_r.jpg",
+  "page": "Rosalind Franklin",
+  "image": "Rosalind_Franklin_(retouched).jpg",
+  "width": 250,
+  "height": 303
+ },
+ "crick": {
+  "file": "crick.jpg",
+  "page": "Francis Crick",
+  "image": "Francis_Crick_crop.jpg",
+  "width": 250,
+  "height": 275
+ },
+ "watson": {
+  "file": "watson.jpg",
+  "page": "James Watson",
+  "image": "James_D_Watson.jpg",
+  "width": 250,
+  "height": 251
+ },
+ "doudna": {
+  "file": "doudna.jpg",
+  "page": "Jennifer Doudna",
+  "image": "Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg",
+  "width": 250,
+  "height": 361
+ },
+ "charpentier": {
+  "file": "charpentier.jpg",
+  "page": "Emmanuelle Charpentier",
+  "image": "Emmanuelle_Charpentier.jpg",
+  "width": 250,
+  "height": 237
+ },
+ "hippocrates": {
+  "file": "hippocrates.jpg",
+  "page": "Hippocrates",
+  "image": "Hippocrates.jpg",
+  "width": 250,
+  "height": 367
+ },
+ "galen": {
+  "file": "galen.jpg",
+  "page": "Galen",
+  "image": "Galenus.jpg",
+  "width": 250,
+  "height": 414
+ },
+ "razi": {
+  "file": "razi.jpg",
+  "page": "Abu Bakr al-Razi",
+  "image": "زکریای_رازی_اثر_حسین_بهزاد_(cropped).jpg",
+  "width": 250,
+  "height": 333
+ },
+ "ibn_sina": {
+  "file": "ibn_sina.jpg",
+  "page": "Avicenna",
+  "image": "Avicenna_Bust,_left_profile_(cropped).jpg",
+  "width": 250,
+  "height": 322
+ },
+ "vesalius": {
+  "file": "vesalius.jpg",
+  "page": "Andreas Vesalius",
+  "image": "Man_dressed_in_Black_by_Calcar_(Hermitage).jpg",
+  "width": 250,
+  "height": 309
+ },
+ "harvey": {
+  "file": "harvey.jpg",
+  "page": "William Harvey",
+  "image": "William_Harvey_2.jpg",
+  "width": 250,
+  "height": 295
+ },
+ "jenner": {
+  "file": "jenner.jpg",
+  "page": "Edward Jenner",
+  "image": "Edward_Jenner.jpg",
+  "width": 250,
+  "height": 316
+ },
+ "snow": {
+  "file": "snow.jpg",
+  "page": "John Snow",
+  "image": "John_Snow.jpg",
+  "width": 250,
+  "height": 367
+ },
+ "pasteur": {
+  "file": "pasteur.jpg",
+  "page": "Louis Pasteur",
+  "image": "Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg",
+  "width": 250,
+  "height": 345
+ },
+ "nightingale": {
+  "file": "nightingale.jpg",
+  "page": "Florence Nightingale",
+  "image": "Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+  "width": 250,
+  "height": 348
+ },
+ "koch": {
+  "file": "koch.jpg",
+  "page": "Robert Koch",
+  "image": "RobertKoch_cropped.jpg",
+  "width": 250,
+  "height": 351
+ },
+ "fleming": {
+  "file": "fleming.jpg",
+  "page": "Alexander Fleming",
+  "image": "Synthetic_Production_of_Penicillin_TR1468.jpg",
+  "width": 250,
+  "height": 355
+ },
+ "tu": {
+  "file": "tu.jpg",
+  "page": "Tu Youyou",
+  "image": "D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped).jpg",
+  "width": 250,
+  "height": 374
+ },
+ "kariko": {
+  "file": "kariko.jpg",
+  "page": "Katalin Karikó",
+  "image": "Katalin_Karikó_by_Christopher_Michel_in_2024_02.jpg",
+  "width": 250,
+  "height": 375
+ },
+ "babbage": {
+  "file": "babbage.jpg",
+  "page": "Charles Babbage",
+  "image": "Charles_Babbage_-_1860.jpg",
+  "width": 250,
+  "height": 391
+ },
+ "lovelace": {
+  "file": "lovelace.png",
+  "page": "Ada Lovelace",
+  "image": "Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+  "width": 250,
+  "height": 324
+ },
+ "boole": {
+  "file": "boole.png",
+  "page": "George Boole",
+  "image": "Portrait_of_George_Boole.png",
+  "width": 250,
+  "height": 335
+ },
+ "turing": {
+  "file": "turing.jpg",
+  "page": "Alan Turing",
+  "image": "Alan_turing_header.jpg",
+  "width": 250,
+  "height": 333
+ },
+ "shannon": {
+  "file": "shannon.jpg",
+  "page": "Claude Shannon",
+  "image": "C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg",
+  "width": 250,
+  "height": 375
+ },
+ "von_neumann": {
+  "file": "von_neumann.gif",
+  "page": "John von Neumann",
+  "image": "JohnvonNeumann-LosAlamos.gif",
+  "width": 250,
+  "height": 326
+ },
+ "hopper": {
+  "file": "hopper.jpg",
+  "page": "Grace Hopper",
+  "image": "Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg",
+  "width": 250,
+  "height": 333
+ },
+ "hinton": {
+  "file": "hinton.jpg",
+  "page": "Geoffrey Hinton",
+  "image": "Geoffrey_Hinton_in_2026.jpg",
+  "width": 250,
+  "height": 350
+ }
+}

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Graph } from '../lib/graph';
-import { CONTACT_EMAIL } from '../site';
+import { CONTACT_EMAIL, SITE, VERSION } from '../site';
 import type { Credit } from '../types';
 
 type Credits = { status: 'loading' } | { status: 'error' } | { status: 'ready'; rows: Credit[] };
@@ -68,6 +68,19 @@ export function About({ graph, dataBase, onClose }: { graph: Graph; dataBase: st
             judgement: a map this size leaves most of history out.
           </li>
         </ul>
+
+        <h3>Open source</h3>
+        <p>
+          The code, the cards and the links are in the open at{' '}
+          <a href={SITE.repository} target="_blank" rel="noreferrer">
+            {SITE.repository.replace('https://', '')}
+          </a>
+          . To correct a date or add a link, edit a text file there and open a pull request. Code: MIT licence. Text and
+          data: CC BY 4.0. This is version {VERSION}.
+        </p>
+        <p>
+          Every card also has a plain page, for reading without the map or for sharing: <a href="./browse/">browse them</a>.
+        </p>
 
         <h3>Contact</h3>
         <p>

@@ -124,6 +124,9 @@ function NodePanel({ graph, selection, mode, trace, portraitBase, onMode, onSele
           <button type="button" className="btn" onClick={onShow}>
             Show on map
           </button>
+          <a className="btn" href={`./cards/${n.id}/`} title="A plain page of this card, for reading or sharing">
+            Page
+          </a>
           {n.wiki && (
             <a className="btn" href={`https://en.wikipedia.org/wiki/${encodeURIComponent(n.wiki.replace(/ /g, '_'))}`} target="_blank" rel="noreferrer">
               Wikipedia ↗
