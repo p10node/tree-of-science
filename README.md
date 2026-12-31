@@ -52,7 +52,7 @@ pre|karlsruhe|periodic|agreed atomic weights → the pattern appears
 
 Change a line, run `bun run data`, open a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) has the format
 and the rules. No time for that? [Open a correction](https://github.com/p10node/tree-of-science/issues/new?template=correction.yml)
-or write to team@p10node.com.
+or write to oss@p10node.org.
 
 ## Run it
 
@@ -178,4 +178,4 @@ The [release workflow](.github/workflows/release.yml) builds the site and attach
 
 ## Contact
 
-team@p10node.com
+oss@p10node.org
